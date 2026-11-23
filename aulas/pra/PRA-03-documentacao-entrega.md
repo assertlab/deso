@@ -174,7 +174,7 @@ Anote aqui:
 
 Plataforma web para gerenciamento de reservas de espaços comunitários,
 desenvolvida em parceria com a ONG Recife Verde no contexto do projeto
-de extensão CIN0136/UFPE 2026.1.
+de extensão CIN0136/UFPE.
 
 ## Pré-requisitos
 
