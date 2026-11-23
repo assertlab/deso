@@ -1,0 +1,57 @@
+semana,data,dia,id,observacao
+01,2026-08-10,seg,FUN-01,
+01,2026-08-11,ter,FUN-02,
+01,2026-08-13,qui,,Reservado (qui): Workshop Ágil + construção do backlog com stakeholder
+02,2026-08-17,seg,PRO-01,
+02,2026-08-18,ter,PRO-02,
+02,2026-08-20,qui,,Reservado (qui): Validação do protótipo hi-fi + fechamento de escopo
+03,2026-08-24,seg,REQ-01,
+03,2026-08-25,ter,REQ-02,
+03,2026-08-27,qui,,Reservado (qui): Nivelamento JS + 1º contato com stakeholder
+04,2026-08-31,seg,QUA-01,
+04,2026-09-01,ter,QUA-02,
+04,2026-09-03,qui,,Reservado (qui): Lab qualidade aplicada + início do desenvolvimento
+SW,2026-09-07,seg,,Feriado (Independência)
+SW,2026-09-08,ter,,Sprint Week (CBSOFT): sem aula teórica
+SW,2026-09-10,qui,,Sprint Week (CBSOFT): desenvolvimento contínuo
+05,2026-09-14,seg,REQ-03,
+05,2026-09-15,ter,REQ-04,
+05,2026-09-17,qui,,Reservado (qui): Refinamento do backlog com stakeholder (U4; a planilha repete o lab de qualidade)
+06,2026-09-21,seg,ARQ-01,
+06,2026-09-22,ter,ARQ-02,
+06,2026-09-24,qui,,Reservado (qui): Lab arquitetura + Sprint 1
+07,2026-09-28,seg,ARQ-03,
+07,2026-09-29,ter,ARQ-04,
+07,2026-10-01,qui,,Reservado (qui): Workshop C4 + ADRs + Sprint 1 Review
+08,2026-10-05,seg,TES-01,
+08,2026-10-06,ter,TES-02,
+08,2026-10-08,qui,,Reservado (qui): Lab Vitest + início Sprint 2 (U5)
+09,2026-10-12,seg,,Feriado (N. Sra. Aparecida)
+09,2026-10-13,ter,,"PROVA 1 (EE1, Semanas 1–7)"
+09,2026-10-15,qui,,Reservado (qui): Lab Playwright + Sprint 2 Review
+10,2026-10-19,seg,MAN-01,
+10,2026-10-20,ter,MAN-02,
+10,2026-10-22,qui,,Reservado (qui): Lab refactoring + Sprint 3
+11,2026-10-26,seg,ARQ-05,
+11,2026-10-27,ter,MAN-03,
+11,2026-10-29,qui,,Reservado (qui): Sprint 3 Review + retrospectiva
+12,2026-11-02,seg,,Feriado (Finados)
+12,2026-11-03,ter,PRA-02,Aula única com PRA-03
+12,2026-11-03,ter,PRA-03,Aula única com PRA-02
+12,2026-11-05,qui,,Reservado (qui): Code review cruzado + Sprint 4
+13,2026-11-09,seg,OPS-01,
+13,2026-11-10,ter,OPS-02,
+13,2026-11-12,qui,,Reservado (qui): Sprint 4 Review + estabilização
+14,2026-11-16,seg,PRJ-01,
+14,2026-11-17,ter,,"PROVA 2 (semestre inteiro, PROF; a planilha diz Semanas 8–12)"
+14,2026-11-19,qui,,Reservado (qui): Entrega formal ao stakeholder (feira)
+15,2026-11-23,seg,,Sem tema na planilha
+15,2026-11-24,ter,,Sem tema na planilha
+15,2026-11-26,qui,,Planilha: 'Sprint 4 Review + Estabilização' (repete a Sem 13; confirmar)
+15,2026-11-30,seg,,Sem tema na planilha; semana sem rótulo
+15,2026-12-01,ter,,Segunda chamada
+16,2026-12-03,qui,,"Apresentações acadêmicas (planilha: Sem 16, na mesma semana de 01/12 rotulada Sem 15)"
+16,2026-12-07,seg,,PROVA FINAL
+16,2026-12-08,ter,,Sem tema na planilha
+16,2026-12-10,qui,,Sem tema na planilha
+16,2026-12-12,sab,,Último dia de atividade acadêmica 2026.2

@@ -138,43 +138,26 @@ Este README e o [plano de ensino](docs/plano-ensino.md) descrevem a estrutura e 
 ## Como navegar neste repositório
 
 ```
-cin0136-2026-1/
-│
-├── README.md                  ← Você está aqui
-├── equipes.md                 ← Equipes, stakeholders e contatos
-│
-├── docs/
-│   ├── plano-ensino.md        ← Plano de ensino completo
-│   ├── metodologia.md         ← Os 3 eixos e os ciclos de sprint em detalhe
-│   ├── avaliacao.md           ← Critérios, pesos e rubricas
-│   └── codigo-conduta.md      ← Código de Conduta e Ética
-│
-├── semanas/
-│   ├── sem01/                 ← Uma pasta por semana
-│   │   ├── README.md          ← Visão da semana (objetivos, leituras, entregáveis)
-│   │   ├── seg-material-aluno.md
-│   │   └── ter-material-aluno.md
-│   └── ...
-│
-├── projeto/
-│   ├── roteiro-primeiro-contato.md
-│   ├── formulario-feedback-stakeholder.md
-│   ├── adr-template.md
-│   └── rubrica-code-review.md
-│
-├── exercicios/
-│   ├── EI1-portfolio-git.md
-│   ├── EI2-documento-requisitos.md
-│   ├── EI3-testes-js.md
-│   └── EI4-reflexao-tecnica.md
-│
-└── exercicios-escolares/      ← Provas já aplicadas + espelhos de correção
-    ├── README.md
-    └── 2026-2/
-        ├── EE1/
-        ├── EE2/
-        └── SegundaChamada/
+deso/
+├── README.md              ← Você está aqui
+├── docs/                  ← Plano de ensino, metodologia, avaliação, código de conduta
+├── aulas/<area>/          ← Conteúdo das aulas por ID: ID-slug.md (material do aluno) + ID-slug.pdf (slides)
+├── semestres/2026-2/      ← Ordem e datas do semestre: calendário, índice e uma página por semana
+├── exemplos/              ← ADRs e Canvas de Visão de referência
+├── projeto/               ← Templates do projeto de extensão
+├── exercicios/            ← Exercícios individuais (EI1–EI4)
+└── exercicios-escolares/  ← Provas já aplicadas + espelhos de correção
 ```
+
+Para seguir o semestre, comece por [`semestres/2026-2/`](semestres/2026-2/). Para achar uma aula pelo tema, use [`aulas/`](aulas/).
+
+## Convenções
+
+- **IDs de conteúdo.** Cada aula tem um ID `AAA-NN` (ex.: `REQ-03`): prefixo de área + número. O número não indica ordem; a ordem de cada semestre vive em `semestres/<semestre>/`. ID descontinuado nunca é reaproveitado.
+- **Áreas:** `FUN` fundamentos · `PRO` processos · `REQ` requisitos e escopo · `QUA` qualidade · `ARQ` design e arquitetura · `TES` testes · `MAN` manutenção e debugging · `PRA` práticas colaborativas · `OPS` entrega e operação · `PRJ` projeto e encerramento.
+- **Nomes de arquivo:** `ID-slug.md`, com slug em minúsculas, sem acento e com hífen.
+- **Front matter.** Todo arquivo de `aulas/` começa com `id`, `titulo`, `tipo` (seg, ter, qui, apoio), `publico`, `status` (ativo, descontinuado), `semestres` e `fontes`.
+- **PDFs** não têm front matter: herdam os metadados do `.md` de mesmo nome.
 
 ---
 
@@ -205,26 +188,10 @@ cin0136-2026-1/
 - [Segunda chamada — 2026.2](exercicios-escolares/2026-2/SegundaChamada/) · Todo o conteúdo do semestre · prova (versão única, questões do EE1 e do EE2) + espelho
 
 ### Materiais por semana
-| Semana | Tema central |
-|--------|-------------|
-| [Sem 1](semestres/2026-2/semana-01.md) | Fundamentos de ES · Ecossistema · Workshop Ágil · 👤 Backlog |
-| [Sem 2](semestres/2026-2/semana-02.md) | Processos ágeis · 👤 Fechamento de escopo · ✅ Sprint 0 |
-| [Sem 3](semestres/2026-2/semana-03.md) | Requisitos · User Stories · Nivelamento JS · 👤 Stakeholder |
-| [Sem 4](semestres/2026-2/semana-05.md) | Strateegia: escopo e backlog · 👤 Refinamento |
-| [Sem 5](semestres/2026-2/semana-04.md) | 🏃 Sprint Week (evento) · Qualidade de Software |
-| [Sem 6](semestres/2026-2/semana-06.md) | Design e Arquitetura (Parte 1): camadas, APIs, princípios |
-| [Sem 7](semestres/2026-2/semana-07.md) | Arquitetura (Parte 2) · C4 · UML · ADR · 👤 ✅ Sprint 1 |
-| Sem 8 | Testes: pirâmide, cobertura, BDD · Lab Vitest |
-| [Sem 9](semestres/2026-2/semana-08.md) | ✏️ **Prova 1** · Testes de aceitação (Playwright) · 👤 ✅ Sprint 2 |
-| [Sem 10](semestres/2026-2/semana-10.md) | Refactoring · Manutenção · Dívida técnica |
-| [Sem 11](semestres/2026-2/semana-11.md) | Qualidade arquitetural · Debugging · 👤 ✅ Sprint 3 |
-| [Sem 12](semestres/2026-2/semana-12.md) | Code Review avançado · Documentação |
-| [Sem 13](semestres/2026-2/semana-14.md) | Containerização (Docker) · Estabilização · 👤 ✅ Sprint 4 |
-| [Sem 14](semestres/2026-2/semana-13.md) | Reflexão · ✏️ **Prova 2** · 👤 Entrega formal (feira) |
-| Sem 15 | 🎤 Apresentações acadêmicas · Segunda-chamada |
-| Sem 16 | ✏️ Prova Final *(sem material de aula)* |
+- 📅 [Calendário 2026.2](semestres/2026-2/) · semana, data e aula de cada encontro, com links para o material
+- 📚 [Aulas por área](aulas/) · conteúdo por ID, independente de semestre
 
-> As semanas das provas são as previstas. Elas podem mudar conforme o andamento do semestre, mas a Prova 1 cobre sempre as Semanas 1–7 e a Prova 2, todo o conteúdo do semestre. Ver [docs/avaliacao.md](docs/avaliacao.md#3-provas--40-2--20).
+> A Prova 1 cobre sempre as Semanas 1–7 e a Prova 2, todo o conteúdo do semestre. Ver [docs/avaliacao.md](docs/avaliacao.md#3-provas--40-2--20).
 
 ---
 
