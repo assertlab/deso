@@ -9,8 +9,8 @@
 
 | Dia | Data | Horário | Tema | Material |
 |-----|------|---------|------|----------|
-| 🔵 Segunda | 01/06/2026 | 18:50–20:30 | Code Review como prática profissional (revisitado) | [Aluno](./seg-material-aluno.md) · [Professor](./seg-material-professor.md) |
-| 🟢 Terça | 02/06/2026 | 17:00–18:40 | Documentação, README e preparação para entrega | [Aluno](./ter-material-aluno.md) · [Professor](./ter-material-professor.md) |
+| 🔵 Segunda | 01/06/2026 | 18:50–20:30 | Code Review como prática profissional (revisitado) | [Aluno](../../aulas/pra/PRA-02-code-review.md) · Guia do professor: privado (PRA-02) |
+| 🟢 Terça | 02/06/2026 | 17:00–18:40 | Documentação, README e preparação para entrega | [Aluno](../../aulas/pra/PRA-03-documentacao-entrega.md) · Guia do professor: privado (PRA-03) |
 | 🟠 Quinta | 04/06/2026 | 17:00–20:30 | Code Review cruzado entre equipes + Desenvolvimento Sprint 4 | *(aula prática — sem material de leitura)* |
 
 ---

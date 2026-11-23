@@ -8,8 +8,8 @@
 
 | Dia | Tema | Material do Aluno | Guia do Professor |
 |---|---|---|---|
-| 🔵 Segunda, 18/05 | Refactoring: melhorar sem quebrar | [semana_10-seg-material-aluno.md](./semana_10-seg-material-aluno.md) | [semana_10-seg-material-professor.md](./semana_10-seg-material-professor.md) |
-| 🟢 Terça, 19/05 | Manutenção, evolução e dívida técnica | [semana_10-ter-material-aluno.md](./semana_10-ter-material-aluno.md) | [semana_10-ter-material-professor.md](./semana_10-ter-material-professor.md) |
+| 🔵 Segunda, 18/05 | Refactoring: melhorar sem quebrar | [MAN-01-refactoring.md](../../aulas/man/MAN-01-refactoring.md) | Guia do professor: privado (MAN-01) |
+| 🟢 Terça, 19/05 | Manutenção, evolução e dívida técnica | [MAN-02-manutencao-divida-tecnica.md](../../aulas/man/MAN-02-manutencao-divida-tecnica.md) | Guia do professor: privado (MAN-02) |
 | 🟠 Quinta, 21/05 | Lab Refactoring + Desenvolvimento Sprint 3 | *(lab prático — sem material teórico)* | — |
 
 ---

@@ -14,8 +14,8 @@ A primeira semana tem três objetivos: criar o tom certo para o semestre, situar
 
 | Dia | Tipo | Tema | Material |
 |-----|------|------|---------|
-| Segunda | 🔵 Teórica | O mundo além do código | [→ Material do aluno](seg-material-aluno.md) |
-| Terça | 🟢 Teórica | Ecossistema de DS | [→ Material do aluno](ter-material-aluno.md) |
+| Segunda | 🔵 Teórica | O mundo além do código | [→ Material do aluno](../../aulas/fun/FUN-01-mundo-alem-do-codigo.md) |
+| Terça | 🟢 Teórica | Ecossistema de DS | [→ Material do aluno](../../aulas/fun/FUN-02-ecossistema-desenvolvimento-software.md) |
 | Quinta | 🟠 Prática | Workshop Ágil + Construção do backlog com stakeholder | [→ Roteiro 1º contato](../../projeto/roteiro-primeiro-contato.md) |
 
 > As datas e salas de cada aula estão na planilha de plano de aulas do semestre corrente.

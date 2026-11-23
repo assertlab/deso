@@ -8,8 +8,8 @@
 
 | Dia | Horário | Sala | Tema | Materiais |
 |-----|---------|------|------|-----------|
-| 🔵 Segunda | 18:50–20:30 | E132 | Introdução ao Design e Projeto de Arquitetura de Software | [Material do Aluno](./semana_06-seg-material-aluno.md) · [Guia do Professor](./semana_06-seg-material-professor.md) |
-| 🟢 Terça | 17:00–18:40 | E132 | O que são APIs + Princípios de design de software | [Material do Aluno](./semana_06-ter-material-aluno.md) · [Guia do Professor](./semana_06-ter-material-professor.md) |
+| 🔵 Segunda | 18:50–20:30 | E132 | Introdução ao Design e Projeto de Arquitetura de Software | [Material do Aluno](../../aulas/arq/ARQ-01-introducao-arquitetura-web.md) · Guia do professor: privado (ARQ-01) |
+| 🟢 Terça | 17:00–18:40 | E132 | O que são APIs + Princípios de design de software | [Material do Aluno](../../aulas/arq/ARQ-02-apis-principios-design.md) · Guia do professor: privado (ARQ-02) |
 | 🟠 Quinta | 17:00–20:30 | Grad04 | Lab (Workshop de Arquitetura): arquitetura aplicada ao projeto + Desenvolvimento Sprint 1 | *(materiais na pasta `lab`)* |
 
 ---

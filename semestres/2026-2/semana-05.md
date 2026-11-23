@@ -11,8 +11,8 @@
 
 | Dia | Horário | Tema | Materiais |
 |-----|---------|------|-----------|
-| 🔵 **Segunda** | 18:50–20:30 | **Escopo do Produto Assistido por IA** — lab prático (caso PetFood) · *zoom out* | [Material do Aluno](./semana_04-seg-material-aluno.md) · Guia do Professor *(privado)* |
-| 🟢 **Terça** | 17:00–18:40 | **Engenharia de Requisitos Assistida por IA** — lab prático (caso PetFood) · *zoom in* | [Material do Aluno](./semana_04-ter-material-aluno.md) · Guia do Professor *(privado)* |
+| 🔵 **Segunda** | 18:50–20:30 | **Escopo do Produto Assistido por IA** — lab prático (caso PetFood) · *zoom out* | [Material do Aluno](../../aulas/req/REQ-03-escopo-produto-assistido-ia.md) · Guia do Professor *(privado)* |
+| 🟢 **Terça** | 17:00–18:40 | **Engenharia de Requisitos Assistida por IA** — lab prático (caso PetFood) · *zoom in* | [Material do Aluno](../../aulas/req/REQ-04-requisitos-assistidos-ia.md) · Guia do Professor *(privado)* |
 | 🟠 **Quinta** | 17:00–20:30 | 👤 Refinamento do backlog com feedback dos stakeholders | *Sessão com stakeholder — Guia do Professor (privado)* |
 
 > ⚙️ **Mudança em relação ao plano original:** as duas dinâmicas de Strateegia (visão de escopo na segunda, backlog na terça) foram substituídas por um **arco de duas aulas assistidas por IA**. Segunda faz o *zoom out* (Canvas de Visão + fronteira do MVP); terça faz o *zoom in* (backlog de histórias com INVEST, Gherkin e MoSCoW). O output da segunda é o insumo da terça. O objetivo pedagógico é o mesmo do plano original — visão de escopo e backlog de qualidade — mas agora treinando o uso **crítico** de IA. Tudo é treinado em PetFood; o projeto real vira tarefa de transferência.

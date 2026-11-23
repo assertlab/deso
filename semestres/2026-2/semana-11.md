@@ -9,8 +9,8 @@ Sprint 3 · Semanas 10–11 · Ensaio
 
 | Dia | Tema | Material do Aluno | Material do Professor |
 |---|---|---|---|
-| 🔵 **Segunda, 25/05** | Impacto das decisões de design na qualidade | [→ material-aluno](./semana_11-seg-material-aluno.md) | [→ material-professor](./semana_11-seg-material-professor.md) |
-| 🟢 **Terça, 26/05** | Debugging, robustez e preparação para Sprint Review | [→ material-aluno](./semana_11-ter-material-aluno.md) | [→ material-professor](./semana_11-ter-material-professor.md) |
+| 🔵 **Segunda, 25/05** | Impacto das decisões de design na qualidade | [→ material-aluno](../../aulas/arq/ARQ-05-impacto-design-na-qualidade.md) | Guia do professor: privado (ARQ-05) |
+| 🟢 **Terça, 26/05** | Debugging, robustez e preparação para Sprint Review | [→ material-aluno](../../aulas/man/MAN-03-debugging-robustez.md) | Guia do professor: privado (MAN-03) |
 | 🟠 **Quinta, 28/05** | Sprint 3 Review com stakeholder + Retrospectiva | _(sessão com stakeholder — sem material escrito formal)_ | — |
 
 ---

@@ -34,8 +34,8 @@ Ao final desta semana, o aluno será capaz de:
 
 | Dia | Horário | Tema | Materiais |
 |-----|---------|------|-----------|
-| 🔵 **Segunda** | 17:00–18:40 | Requisitos funcionais, não funcionais e técnicas de elicitação | [Material do Aluno](./semana03-seg-material-aluno.md) · [Outline de Slides](./semana03-seg-outline-slides.md) |
-| 🟢 **Terça** | 18:50–20:30 | User Stories, backlog e priorização formal | [Material do Aluno](./semana03-ter-material-aluno.md) · [Outline de Slides](./semana03-ter-outline-slides.md) |
+| 🔵 **Segunda** | 17:00–18:40 | Requisitos funcionais, não funcionais e técnicas de elicitação | [Material do Aluno](../../aulas/req/REQ-01-requisitos-e-elicitacao.md) |
+| 🟢 **Terça** | 18:50–20:30 | User Stories, backlog e priorização formal | [Material do Aluno](../../aulas/req/REQ-02-user-stories-backlog-priorizacao.md) |
 | 🟠 **Quinta** | 17:00–20:30 | 👤 Validação do Protótipo Hi-Fi + Fechamento de Escopo | *Guia do Professor (privado)* |
 
 ---

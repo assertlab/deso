@@ -207,21 +207,21 @@ cin0136-2026-1/
 ### Materiais por semana
 | Semana | Tema central |
 |--------|-------------|
-| [Sem 1](semanas/sem01/) | Fundamentos de ES · Ecossistema · Workshop Ágil · 👤 Backlog |
-| [Sem 2](semanas/sem02/) | Processos ágeis · 👤 Fechamento de escopo · ✅ Sprint 0 |
-| [Sem 3](semanas/sem03/) | Requisitos · User Stories · Nivelamento JS · 👤 Stakeholder |
-| [Sem 4](semanas/sem04/) | Strateegia: escopo e backlog · 👤 Refinamento |
-| [Sem 5](semanas/sem05/) | 🏃 Sprint Week (evento) · Qualidade de Software |
-| [Sem 6](semanas/sem06/) | Design e Arquitetura (Parte 1): camadas, APIs, princípios |
-| [Sem 7](semanas/sem07/) | Arquitetura (Parte 2) · C4 · UML · ADR · 👤 ✅ Sprint 1 |
-| [Sem 8](semanas/sem09/) | Testes: pirâmide, cobertura, BDD · Lab Vitest (sem material próprio: ver Sem 9) |
-| [Sem 9](semanas/sem09/) | ✏️ **Prova 1** · Testes de aceitação (Playwright) · 👤 ✅ Sprint 2 |
-| [Sem 10](semanas/sem10/) | Refactoring · Manutenção · Dívida técnica |
-| [Sem 11](semanas/sem11/) | Qualidade arquitetural · Debugging · 👤 ✅ Sprint 3 |
-| [Sem 12](semanas/sem12/) | Code Review avançado · Documentação |
-| [Sem 13](semanas/sem14/) | Containerização (Docker) · Estabilização · 👤 ✅ Sprint 4 |
-| [Sem 14](semanas/sem13/) | Reflexão · ✏️ **Prova 2** · 👤 Entrega formal (feira) |
-| [Sem 15](semanas/sem15/) | 🎤 Apresentações acadêmicas · Segunda-chamada |
+| [Sem 1](semestres/2026-2/semana-01.md) | Fundamentos de ES · Ecossistema · Workshop Ágil · 👤 Backlog |
+| [Sem 2](semestres/2026-2/semana-02.md) | Processos ágeis · 👤 Fechamento de escopo · ✅ Sprint 0 |
+| [Sem 3](semestres/2026-2/semana-03.md) | Requisitos · User Stories · Nivelamento JS · 👤 Stakeholder |
+| [Sem 4](semestres/2026-2/semana-05.md) | Strateegia: escopo e backlog · 👤 Refinamento |
+| [Sem 5](semestres/2026-2/semana-04.md) | 🏃 Sprint Week (evento) · Qualidade de Software |
+| [Sem 6](semestres/2026-2/semana-06.md) | Design e Arquitetura (Parte 1): camadas, APIs, princípios |
+| [Sem 7](semestres/2026-2/semana-07.md) | Arquitetura (Parte 2) · C4 · UML · ADR · 👤 ✅ Sprint 1 |
+| Sem 8 | Testes: pirâmide, cobertura, BDD · Lab Vitest |
+| [Sem 9](semestres/2026-2/semana-08.md) | ✏️ **Prova 1** · Testes de aceitação (Playwright) · 👤 ✅ Sprint 2 |
+| [Sem 10](semestres/2026-2/semana-10.md) | Refactoring · Manutenção · Dívida técnica |
+| [Sem 11](semestres/2026-2/semana-11.md) | Qualidade arquitetural · Debugging · 👤 ✅ Sprint 3 |
+| [Sem 12](semestres/2026-2/semana-12.md) | Code Review avançado · Documentação |
+| [Sem 13](semestres/2026-2/semana-14.md) | Containerização (Docker) · Estabilização · 👤 ✅ Sprint 4 |
+| [Sem 14](semestres/2026-2/semana-13.md) | Reflexão · ✏️ **Prova 2** · 👤 Entrega formal (feira) |
+| Sem 15 | 🎤 Apresentações acadêmicas · Segunda-chamada |
 | Sem 16 | ✏️ Prova Final *(sem material de aula)* |
 
 > As semanas das provas são as previstas. Elas podem mudar conforme o andamento do semestre, mas a Prova 1 cobre sempre as Semanas 1–7 e a Prova 2, todo o conteúdo do semestre. Ver [docs/avaliacao.md](docs/avaliacao.md#3-provas--40-2--20).

@@ -8,8 +8,8 @@
 
 | Dia | Horário | Sala | Tema | Materiais |
 |-----|---------|------|------|-----------|
-| Segunda | 18:50–20:30 | E132 | Estilos Arquiteturais: trade-offs e decisões | [Material do Aluno](semana_07-seg-material-aluno.md) · [Guia do Professor](semana_07-seg-material-professor.md) |
-| Terça | 17:00–18:40 | E132 | C4 Model: desenhando a arquitetura do projeto | [Material do Aluno](semana_07-ter-material-aluno.md) · [Guia do Professor](semana_07-ter-material-professor.md) |
+| Segunda | 18:50–20:30 | E132 | Estilos Arquiteturais: trade-offs e decisões | [Material do Aluno](../../aulas/arq/ARQ-03-estilos-arquiteturais.md) · Guia do professor: privado (ARQ-03) |
+| Terça | 17:00–18:40 | E132 | C4 Model: desenhando a arquitetura do projeto | [Material do Aluno](../../aulas/arq/ARQ-04-c4-uml-documentacao-arquitetura.md) · Guia do professor: privado (ARQ-04) |
 | Quinta | 17:00–20:30 | Grad04 | Lab: C4 aplicado + Sprint 1 Review com stakeholder | — |
 
 ---

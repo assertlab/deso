@@ -31,8 +31,8 @@ Ao final desta semana, você será capaz de:
 
 | Dia | Tema | Material do Aluno |
 |-----|------|------------------|
-| 🔵 Segunda | Do caos ao processo: modelos de desenvolvimento de software | [material-aluno-seg.md](./material-aluno-seg.md) |
-| 🟢 Terça | Metodologias ágeis: Scrum, Kanban e a escolha do processo | [material-aluno-ter.md](./material-aluno-ter.md) |
+| 🔵 Segunda | Do caos ao processo: modelos de desenvolvimento de software | [PRO-01-modelos-de-processo.md](../../aulas/pro/PRO-01-modelos-de-processo.md) |
+| 🟢 Terça | Metodologias ágeis: Scrum, Kanban e a escolha do processo | [PRO-02-scrum-kanban-escolha-processo.md](../../aulas/pro/PRO-02-scrum-kanban-escolha-processo.md) |
 | 🟠 Quinta | Consolidação Ágil + Refinamento do Backlog *(4h, com equipe)* | — |
 
 ---

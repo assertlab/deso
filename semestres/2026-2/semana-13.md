@@ -18,8 +18,8 @@ No plano da **formação profissional**, é a semana em que a disciplina olha al
 
 | Dia | Horário | Sala | Tema | Materiais |
 |-----|---------|------|------|-----------|
-| 🔵 Segunda | 18:50–20:30 | E132 | Do código ao container: introdução ao Docker | [Material do Aluno](./semana_14-seg-material-aluno.md) · [Slides](./CIN0136-DESO-W14L41-Do-Código-ao-Container.pdf) · Guia do Professor |
-| 🟢 Terça | 17:00–18:40 | E132 | Orquestrando serviços com Docker Compose (e onde entra o Kubernetes) | [Material do Aluno](./semana_14-ter-material-aluno.md) · [Slides](./CIN0136-DESO-W14L42-Orquestrando-Serviços-com-Docker-Compose.pdf) · Guia do Professor |
+| 🔵 Segunda | 18:50–20:30 | E132 | Do código ao container: introdução ao Docker | [Material do Aluno](../../aulas/ops/OPS-01-docker.md) · [Slides](../../aulas/ops/OPS-01-docker.pdf) · Guia do Professor |
+| 🟢 Terça | 17:00–18:40 | E132 | Orquestrando serviços com Docker Compose (e onde entra o Kubernetes) | [Material do Aluno](../../aulas/ops/OPS-02-docker-compose.md) · [Slides](../../aulas/ops/OPS-02-docker-compose.pdf) · Guia do Professor |
 | 🟠 Quinta | 17:00–20:30 | Grad04 | Entrega formal ao stakeholder + Coleta de feedback real | — |
 
 ---
