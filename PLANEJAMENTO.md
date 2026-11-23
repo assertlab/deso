@@ -1,1 +1,0 @@
-Este documento foi descontinuado. O calendário do semestre agora vive na [planilha de plano de aulas](https://docs.google.com/spreadsheets/d/1rgcpwb1QJ0m0bTaMoO-hLTnpWxjB-6k3OaaMepYzWK8/edit?usp=sharing); a visão geral está no README
