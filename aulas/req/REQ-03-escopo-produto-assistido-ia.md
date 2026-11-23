@@ -1,3 +1,15 @@
+---
+id: REQ-03
+titulo: "Escopo do produto assistido por IA"
+tipo: seg
+publico: aluno
+status: ativo
+semestres: [2026.2]
+fontes:
+  - "Garcia, Engenharia de Software em Dimensões — Cap. 6 (seções 6.1–6.2): Requisitos funcionais e não funcionais, elicitação, vieses cognitivos na elicitação; Cap. 7 (seção 7.1): Da descoberta à especificação — visão de produto e escopo"
+  - "Valente, Engenharia de Software Moderna — Cap. 3 — Requisitos: MVP, definição de escopo, personas e proposta de valor"
+---
+
 # Semana 4 — Segunda-feira
 
 ## Escopo do Produto Assistido por IA — Lab prático (caso PetFood)

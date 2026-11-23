@@ -1,3 +1,15 @@
+---
+id: MAN-02
+titulo: "Manutenção, evolução e dívida técnica"
+tipo: ter
+publico: aluno
+status: ativo
+semestres: [2026.1, 2026.2]
+fontes:
+  - "Garcia, Engenharia de Software em Dimensões — Cap. 19 (seções 19.1–19.4): Manutenção, refactoring, dívida técnica, documentação"
+  - "Valente, Engenharia de Software Moderna — Cap. 9 — Refactoring: Catálogo, code smells, prática"
+---
+
 # Semana 10 — Terça-feira
 
 ## Manutenção, evolução e dívida técnica

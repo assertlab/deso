@@ -1,3 +1,15 @@
+---
+id: PRO-02
+titulo: "Metodologias ágeis: Scrum, Kanban e escolha do processo"
+tipo: ter
+publico: aluno
+status: ativo
+semestres: [2026.1, 2026.2]
+fontes:
+  - "Garcia, Engenharia de Software em Dimensões — Cap. 4 (seções 4.1–4.5): Processos de software, modelos, Scrum, Kanban"
+  - "Valente, Engenharia de Software Moderna — Cap. 2 — Processos: Manifesto Ágil, Scrum, Kanban"
+---
+
 # Semana 2 — Terça-feira
 
 ## Metodologias ágeis: Scrum, Kanban e a escolha do processo

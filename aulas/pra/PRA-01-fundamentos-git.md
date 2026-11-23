@@ -1,3 +1,13 @@
+---
+id: PRA-01
+titulo: "Por que versionar? Fundamentos de Git"
+tipo: apoio
+publico: aluno
+status: ativo
+semestres: [2026.1, 2026.2]
+fontes: []
+---
+
 # Semana 2 — Segunda-feira
 
 ## Por que versionar? Fundamentos de Git

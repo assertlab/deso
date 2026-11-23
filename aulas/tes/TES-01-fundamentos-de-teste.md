@@ -1,3 +1,15 @@
+---
+id: TES-01
+titulo: "Por que testar? Tipos de teste, pirâmide e cobertura"
+tipo: seg
+publico: aluno
+status: ativo
+semestres: [2026.1, 2026.2]
+fontes:
+  - "Garcia, Engenharia de Software em Dimensões — Cap. 9 (seções 9.1–9.4): Testes: tipos, pirâmide, cobertura, aceitação"
+  - "Valente, Engenharia de Software Moderna — Cap. 8 — Testes: Unidade, integração, sistema, cobertura, TDD"
+---
+
 # Semana 9 — Segunda-feira
 
 ## Por que testar? Tipos de teste, pirâmide e cobertura

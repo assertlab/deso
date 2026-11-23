@@ -1,3 +1,13 @@
+---
+id: OPS-02
+titulo: "Orquestrando serviços com Docker Compose"
+tipo: ter
+publico: aluno
+status: ativo
+semestres: [2026.1, 2026.2]
+fontes: []
+---
+
 # Semana 14 — Terça-feira
 
 ## Orquestrando serviços com Docker Compose

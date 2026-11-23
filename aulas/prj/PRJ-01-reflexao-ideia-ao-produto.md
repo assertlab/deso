@@ -1,3 +1,13 @@
+---
+id: PRJ-01
+titulo: "Reflexão: da ideia ao produto"
+tipo: seg
+publico: aluno
+status: ativo
+semestres: [2026.1, 2026.2]
+fontes: []
+---
+
 # Semana 13 — Segunda-feira
 
 ## Reflexão: da ideia ao produto

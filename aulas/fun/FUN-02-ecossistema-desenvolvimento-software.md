@@ -1,3 +1,15 @@
+---
+id: FUN-02
+titulo: "Ecossistema do desenvolvimento de software"
+tipo: ter
+publico: aluno
+status: ativo
+semestres: [2026.1, 2026.2]
+fontes:
+  - "Garcia, Engenharia de Software em Dimensões — Cap. 1 (seções 1.1–1.7): Fundamentos de ES, ecossistema, carreiras"
+  - "Valente, Engenharia de Software Moderna — Cap. 1 — Introdução: Contexto histórico, panorama da ES"
+---
+
 # Semana 1 — Terça-feira
 ## Ecossistema do desenvolvimento de software
 

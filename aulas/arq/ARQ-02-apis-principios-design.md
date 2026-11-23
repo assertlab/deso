@@ -1,3 +1,15 @@
+---
+id: ARQ-02
+titulo: "O que são APIs + princípios de design"
+tipo: ter
+publico: aluno
+status: ativo
+semestres: [2026.1, 2026.2]
+fontes:
+  - "Garcia, Engenharia de Software em Dimensões — Cap. 14 (seções 14.1–14.8): Arquitetura, C4 Model, qualidade arquitetural"
+  - "Valente, Engenharia de Software Moderna — Cap. 5 — Princípios de Projeto: Integridade Conceitual, Ocultamento de Informação, Coesão, Acoplamento"
+---
+
 # Semana 6 — Terça-feira
 
 ## O que são APIs + Princípios de design de software
