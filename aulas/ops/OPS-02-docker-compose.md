@@ -4,7 +4,6 @@ titulo: "Orquestrando serviços com Docker Compose"
 tipo: ter
 publico: aluno
 status: ativo
-semestres: [2026.1, 2026.2]
 fontes: []
 ---
 

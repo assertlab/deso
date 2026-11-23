@@ -4,7 +4,6 @@ titulo: "Do código ao container: introdução ao Docker"
 tipo: seg
 publico: aluno
 status: ativo
-semestres: [2026.1, 2026.2]
 fontes: []
 ---
 

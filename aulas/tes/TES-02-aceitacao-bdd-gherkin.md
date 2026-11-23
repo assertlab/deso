@@ -4,7 +4,6 @@ titulo: "Testes de aceitação, BDD e Gherkin"
 tipo: ter
 publico: aluno
 status: ativo
-semestres: [2026.1, 2026.2]
 fontes:
   - "Garcia, Engenharia de Software em Dimensões — Cap. 9 (seções 9.1–9.4): Testes: tipos, pirâmide, cobertura, aceitação"
   - "Valente, Engenharia de Software Moderna — Cap. 8 — Testes: Unidade, integração, sistema, cobertura, TDD"

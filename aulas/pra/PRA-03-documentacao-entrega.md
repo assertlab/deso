@@ -4,7 +4,6 @@ titulo: "Documentação, README e preparação para entrega"
 tipo: ter
 publico: aluno
 status: ativo
-semestres: [2026.1, 2026.2]
 fontes:
   - "Garcia, Engenharia de Software em Dimensões — Cap. 3 (seções 3.1–3.7): Versionamento, Git, PRs, Code Review, licenças Cap. 14 (seções 14.1–14.8): Arquitetura, C4 Model, qualidade arquitetural Cap. 19 (seções 19.1–19.4): Manutenção, refactoring, dívida técnica, documentação"
   - "Valente, Engenharia de Software Moderna — Cap. 9 — Refactoring: Catálogo, code smells, prática Cap. 10 — Dev: Ops: Controle de versões, integração contínua"

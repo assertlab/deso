@@ -156,7 +156,7 @@ Para seguir o semestre, comece por [`semestres/2026-2/`](semestres/2026-2/). Par
 - **IDs de conteúdo.** Cada aula tem um ID `AAA-NN` (ex.: `REQ-03`): prefixo de área + número. O número não indica ordem; a ordem de cada semestre vive em `semestres/<semestre>/`. ID descontinuado nunca é reaproveitado.
 - **Áreas:** `FUN` fundamentos · `PRO` processos · `REQ` requisitos e escopo · `QUA` qualidade · `ARQ` design e arquitetura · `TES` testes · `MAN` manutenção e debugging · `PRA` práticas colaborativas · `OPS` entrega e operação · `PRJ` projeto e encerramento.
 - **Nomes de arquivo:** `ID-slug.md`, com slug em minúsculas, sem acento e com hífen.
-- **Front matter.** Todo arquivo de `aulas/` começa com `id`, `titulo`, `tipo` (seg, ter, qui, apoio), `publico`, `status` (ativo, descontinuado), `semestres` e `fontes`.
+- **Front matter.** Todo arquivo de `aulas/` começa com `id`, `titulo`, `tipo` (seg, ter, qui, apoio), `publico`, `status` (ativo, descontinuado) e `fontes`. Em que semestres cada aula foi usada fica no calendário de cada semestre.
 - **PDFs** não têm front matter: herdam os metadados do `.md` de mesmo nome.
 
 ---

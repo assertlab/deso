@@ -4,7 +4,6 @@ titulo: "Engenharia de requisitos assistida por IA"
 tipo: ter
 publico: aluno
 status: ativo
-semestres: [2026.2]
 fontes:
   - "Garcia, Engenharia de Software em Dimensões — Cap. 6 (seções 6.1–6.2): elicitação e vieses cognitivos; Cap. 7 (seções 7.1.2–7.2.4): User Stories, backlog, INVEST, MoSCoW, WSJF"
   - "Valente, Engenharia de Software Moderna — Cap. 3 — Requisitos: Histórias de Usuário, critérios de aceitação, priorização"

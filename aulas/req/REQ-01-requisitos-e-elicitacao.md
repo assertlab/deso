@@ -4,7 +4,6 @@ titulo: "Requisitos funcionais, não funcionais e elicitação"
 tipo: seg
 publico: aluno
 status: ativo
-semestres: [2026.1, 2026.2]
 fontes:
   - "Garcia, Engenharia de Software em Dimensões — Cap. 6 (seções 6.1–6.2): Requisitos funcionais e não funcionais, elicitação Cap. 7 (seções 7.1.2–7.2.4): User Stories, backlog, MoSCoW, WSJF"
   - "Valente, Engenharia de Software Moderna — Cap. 3 — Requisitos: Histórias de Usuário, MVP, priorização"

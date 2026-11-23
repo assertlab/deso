@@ -4,7 +4,6 @@ titulo: "O que é qualidade de software? Atributos e critérios"
 tipo: seg
 publico: aluno
 status: ativo
-semestres: [2026.1, 2026.2]
 fontes:
   - "Garcia, Engenharia de Software em Dimensões — Cap. 8 (seções 8.1–8.3): Qualidade de software, critérios, medição"
   - "Valente, Engenharia de Software Moderna — Cap. 8 — Testes: por que qualidade importa; relação entre testes e qualidade"

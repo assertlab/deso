@@ -4,7 +4,6 @@ titulo: "Introdução ao design e à arquitetura de software (3 camadas)"
 tipo: seg
 publico: aluno
 status: ativo
-semestres: [2026.1, 2026.2]
 fontes:
   - "Garcia, Engenharia de Software em Dimensões — Cap. 14 (seções 14.1–14.8): Arquitetura, C4 Model, qualidade arquitetural"
   - "Valente, Engenharia de Software Moderna — Cap. 7 — Arquitetura: Camadas, MVC, trade-offs"
