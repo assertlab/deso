@@ -191,7 +191,7 @@ Para seguir o semestre, comece por [`semestres/2026-2/`](semestres/2026-2/). Par
 - 📅 [Calendário 2026.2](semestres/2026-2/) · semana, data e aula de cada encontro, com links para o material
 - 📚 [Aulas por área](aulas/) · conteúdo por ID, independente de semestre
 
-> A Prova 1 cobre sempre as Semanas 1–7 e a Prova 2, todo o conteúdo do semestre. Ver [docs/avaliacao.md](docs/avaliacao.md#3-provas--40-2--20).
+> Escopo e data de cada prova estão no [plano semanal do semestre](semestres/2026-2/plano-semanal.md#provas). Estrutura e pesos: [docs/avaliacao.md](docs/avaliacao.md#3-provas--40-2--20).
 
 ---
 

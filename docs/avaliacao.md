@@ -127,12 +127,7 @@ A equipe entrega ao parceiro: repositório com código, deploy funcional, README
 
 Duas provas escritas individuais, de consulta fechada, chamadas institucionalmente de **Exercícios Escolares** (EE1 e EE2). Em qualquer formato, as questões privilegiam raciocínio e aplicação sobre memorização: cenários concretos, decisões a analisar e consequências a prever.
 
-| Prova | Momento | Conteúdo |
-|-------|---------|-----------|
-| **Prova 1 (EE1)** | Após o ciclo de arquitetura (via de regra, Semana 8 ou 9) | Conteúdo das **Semanas 1–7**: ES · Git · Processos ágeis · Requisitos e User Stories · Qualidade de software · Princípios de design · Arquitetura · C4 Model · ADR |
-| **Prova 2 (EE2)** | Encerramento | **Todo o conteúdo do semestre**, incluindo os temas da segunda metade: Testes (Vitest e Playwright) · Refactoring · Manutenção · Dívida técnica · Qualidade arquitetural · Code review avançado · Documentação · Containerização |
-
-> **Semana de aplicação.** A semana de cada prova pode mudar conforme o andamento do semestre (feriados, eventos ou outras alterações no calendário de aulas). A regra que se mantém é a de **escopo**: a Prova 1 cobre as primeiras 7 semanas de conteúdo e a Prova 2 cobre todo o semestre. As datas exatas estão na planilha de plano de aulas do semestre corrente.
+Escopo e data de cada prova estão no plano semanal do semestre ([semestre corrente](../semestres/2026-2/plano-semanal.md#provas)).
 
 **Formato das questões.** Cada prova pode adotar um dos formatos abaixo, que é informado aos alunos antes da aplicação:
 

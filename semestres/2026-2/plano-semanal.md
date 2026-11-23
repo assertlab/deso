@@ -175,3 +175,18 @@ O semestre é organizado em **quatro fases**, conduzidas como ciclos ágeis base
 | Sprint 3 Review | Sprint 3 | ~ Semana 11 | Validar qualidade e ajustes |
 | Sprint 4 Review | Sprint 4 | ~ Semana 13 | Validar estabilização do MVP |
 | Entrega formal (feira) | Encerramento | ~ Semana 14 | Entrega do produto + feedback estruturado do demandante |
+
+## Provas
+
+Escopo e época das provas como estavam em `docs/avaliacao.md` (§3) e no plano de ensino (§1.5), movidos sem alteração:
+
+| Prova | Momento | Conteúdo |
+|-------|---------|-----------|
+| **Prova 1 (EE1)** | Após o ciclo de arquitetura (via de regra, Semana 8 ou 9) | Conteúdo das **Semanas 1–7**: ES · Git · Processos ágeis · Requisitos e User Stories · Qualidade de software · Princípios de design · Arquitetura · C4 Model · ADR |
+| **Prova 2 (EE2)** | Encerramento | **Todo o conteúdo do semestre**, incluindo os temas da segunda metade: Testes (Vitest e Playwright) · Refactoring · Manutenção · Dívida técnica · Qualidade arquitetural · Code review avançado · Documentação · Containerização |
+
+> **Semana de aplicação.** A semana de cada prova pode mudar conforme o andamento do semestre (feriados, eventos ou outras alterações no calendário de aulas). A regra que se mantém é a de **escopo**: a Prova 1 cobre as primeiras 7 semanas de conteúdo e a Prova 2 cobre todo o semestre. As datas exatas estão na planilha de plano de aulas do semestre corrente.
+
+Plano de ensino, §1.5: "Duas provas escritas individuais (previstas para as Semanas 9 e 14; a semana pode mudar conforme o calendário, mas a Prova 1 cobre sempre as Semanas 1–7 e a Prova 2, todo o semestre)".
+
+**Registro 2026.2:** a Prova 1 (EE1) foi aplicada em 13/10/2026, cobrindo as Semanas 1–7. A Prova 2 (EE2) de 2026.2 cobriu o semestre inteiro.
