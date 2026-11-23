@@ -23,7 +23,7 @@ fontes:
 
 📖 _Engenharia de Software Moderna_ (Valente) — Cap. 3, introdução _(Histórias de Usuário; MVP — disponível em engsoftmoderna.info)_
 
-Se não leu antes de vir, leia antes da terça. A aula de amanhã assume que você conhece o vocabulário básico de requisitos.
+Se não leu antes de vir, leia antes de [User Stories, backlog e priorização formal (REQ-02)](REQ-02-user-stories-backlog-priorizacao.md). Essa aula assume que você conhece o vocabulário básico de requisitos.
 
 ---
 
@@ -126,7 +126,7 @@ Categorias principais:
 
 **Do seu projeto:**
 
-Liste dois requisitos não funcionais que você acredita que o projeto vai precisar. Pode ser uma hipótese — você confirmará com o stakeholder na quinta:
+Liste dois requisitos não funcionais que você acredita que o projeto vai precisar. Pode ser uma hipótese — você confirmará com o stakeholder no laboratório:
 
 ```
 RNF1 (categoria: ____________):
@@ -216,7 +216,7 @@ Quando o parceiro rejeita algo no protótipo, ele está revelando um requisito q
 
 ## 7. As técnicas que você já usou sem saber
 
-Reflita sobre as Semanas 1 e 2:
+Reflita sobre as [FUN-01](../fun/FUN-01-mundo-alem-do-codigo.md), [FUN-02](../fun/FUN-02-ecossistema-desenvolvimento-software.md), [PRO-01](../pro/PRO-01-modelos-de-processo.md) e [PRO-02](../pro/PRO-02-scrum-kanban-escolha-processo.md):
 
 |Técnica|Você usou?|O que descobriu com ela?|
 |---|---|---|
@@ -227,7 +227,7 @@ Reflita sobre as Semanas 1 e 2:
 
 **O que você ainda não sabe sobre o problema do parceiro?**
 
-_(Anote as lacunas — elas vão guiar a sessão de quinta-feira)_
+_(Anote as lacunas — elas vão guiar a sessão de laboratório)_
 
 ```
 1.
@@ -253,7 +253,7 @@ Sua perspectiva antes do debate:
 
 ---
 
-## 9. Para a próxima aula (Terça-feira)
+## 9. Para a aula REQ-02
 
 📖 **Leitura obrigatória:** Garcia, Cap. 7, seções 7.1.2–7.2.4 + Valente, Cap. 3 (User Stories + priorização)
 

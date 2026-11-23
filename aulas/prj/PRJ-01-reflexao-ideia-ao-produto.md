@@ -29,13 +29,13 @@ Ao final desta aula, você deve ser capaz de:
 
 - Reconstruir o arco de decisões técnicas e de produto do seu projeto desde o Sprint 2
 - Identificar pelo menos uma decisão que você tomaria diferente hoje, e articular por quê
-- Conectar os conceitos estudados nas Semanas 8–12 ao que foi efetivamente construído
+- Conectar os conceitos estudados desde o Sprint 2 ao que foi efetivamente construído
 
 ---
 
 ## 1. Uma pergunta antes de começar
 
-> _"O produto que você vai apresentar na quinta-feira é o produto que você imaginou lá na Semana 5? O que mudou — e por quê mudou?"_
+> _"O produto que você vai apresentar no laboratório é o produto que você imaginou lá no início do projeto? O que mudou — e por quê mudou?"_
 
 Use este espaço para anotar sua resposta inicial antes da discussão:
 
@@ -54,17 +54,17 @@ Vamos reconstruir coletivamente o arco do semestre a partir do Sprint 2. Preench
 
 | Sprint | O que construímos | Decisão mais difícil | O que funcionou | O que não funcionou |
 |--------|-------------------|----------------------|-----------------|---------------------|
-| Sprint 2 (Sem 8–9) | | | | |
-| Sprint 3 (Sem 10–11) | | | | |
-| Sprint 4 (Sem 12–13) | | | | |
+| Sprint 2 | | | | |
+| Sprint 3 | | | | |
+| Sprint 4 | | | | |
 
 ---
 
-## 3. Revisão do arco conceitual — Semanas 8 a 12
+## 3. Revisão do arco conceitual — Sprints 2 a 4
 
 As últimas cinco semanas introduziram ou aprofundaram cinco grandes temas. Antes da discussão, marque sua autopercepção: em qual deles você se sente mais seguro? Em qual ainda tem lacunas?
 
-### Testes (Semanas 8 e 9)
+### Testes ([TES-01](../tes/TES-01-fundamentos-de-teste.md) e [TES-02](../tes/TES-02-aceitacao-bdd-gherkin.md))
 
 - Pirâmide de testes: unitários → integração → E2E
 - Vitest para testes unitários em JavaScript
@@ -90,7 +90,7 @@ Anote aqui:
 
 ---
 
-### Refactoring (Semana 10)
+### Refactoring ([MAN-01](../man/MAN-01-refactoring.md))
 
 - Code smells: sintomas de código com dívida técnica
 - Refactoring seguro: só refatorar com testes verdes
@@ -106,7 +106,7 @@ Anote aqui:
 
 ---
 
-### Manutenção e dívida técnica (Semana 10)
+### Manutenção e dívida técnica ([MAN-02](../man/MAN-02-manutencao-divida-tecnica.md))
 
 - Manutenção corretiva, adaptativa, perfectiva, preventiva
 - Dívida técnica: quando faz sentido contrair e quando cobra o preço
@@ -122,13 +122,13 @@ Anote aqui:
 
 ---
 
-### Qualidade arquitetural (Semana 11)
+### Qualidade arquitetural ([ARQ-05](../arq/ARQ-05-impacto-design-na-qualidade.md))
 
-- Impacto das decisões de design tomadas nas Semanas 6–7
+- Impacto das decisões de design tomadas no Sprint 1
 - Coesão e acoplamento na prática
 - Debugging em JavaScript: breakpoints, stack traces, error boundaries
 
-**As decisões arquiteturais da Semana 9 (C4 Model, separação em camadas) ajudaram ou complicaram o desenvolvimento dos Sprints 3 e 4?**
+**As decisões arquiteturais de [ARQ-04](../arq/ARQ-04-c4-uml-documentacao-arquitetura.md) (C4 Model, separação em camadas) ajudaram ou complicaram o desenvolvimento dos Sprints 3 e 4?**
 
 ```
 Anote aqui:
@@ -139,7 +139,7 @@ Anote aqui:
 
 ---
 
-### Code Review e Documentação (Semana 12)
+### Code Review e Documentação ([PRA-02](../pra/PRA-02-code-review.md) e [PRA-03](../pra/PRA-03-documentacao-entrega.md))
 
 - Code review profissional: checklist avançado
 - README como documentação viva
@@ -231,7 +231,7 @@ Escolha **três decisões** da trajetória do projeto — podem ser técnicas, d
 
 ## 5. O Sprint 4 Review está chegando
 
-Na quinta-feira, vocês apresentam o MVP final ao stakeholder. É o último momento formal de feedback antes da entrega.
+No laboratório, vocês apresentam o MVP final ao stakeholder. É o último momento formal de feedback antes da entrega.
 
 **Checklist de preparação — avalie o estado atual do projeto:**
 
@@ -243,7 +243,7 @@ Na quinta-feira, vocês apresentam o MVP final ao stakeholder. É o último mome
 - [ ] O deploy está funcional para a demonstração?
 - [ ] O backlog está organizado — o que foi entregue vs. o que ficou para trás está claro?
 
-**O que precisa de atenção urgente antes de quinta?**
+**O que precisa de atenção urgente antes do laboratório?**
 
 ```
 Liste aqui:
@@ -269,11 +269,11 @@ Sua resposta:
 
 ---
 
-## 7. Para a próxima aula (Terça-feira)
+## 7. Para a Prova 2
 
 ✏️ **PROVA 2**
 
-Conteúdo: **Semanas 8 a 12**
+Conteúdo: **conforme o plano de avaliação do semestre**
 
 Temas cobertos:
 - Testes de software: tipos, pirâmide, Vitest, Playwright, BDD/Gherkin
@@ -302,4 +302,4 @@ Temas cobertos:
 ---
 
 _CIN0136 — Desenvolvimento de Software | CIn-UFPE_
-_Aula de reflexão — sem referência bibliográfica nova. Conteúdo coberto: Semanas 8–12._
+_Aula de reflexão — sem referência bibliográfica nova. Conteúdo coberto: Sprints 2 a 4._

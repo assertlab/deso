@@ -1,6 +1,6 @@
 # Canvas de Visão — PetFood
 
-> **Exemplo de referência** · Entregável do lab de segunda (Semana 4) · Equipe fictícia "Grupo 3"
+> **Exemplo de referência** · Entregável de [Escopo do produto assistido por IA (REQ-03)](../aulas/req/REQ-03-escopo-produto-assistido-ia.md) · Equipe fictícia "Grupo 3"
 > Construído com apoio de IA a partir da fala do stakeholder e revisado pela equipe.
 
 ---
@@ -90,5 +90,5 @@ Substituir o "WhatsApp + planilha" por um registro único e confiável do fluxo 
 
 ---
 
-_Exemplo produzido para apoiar a condução da aula de terça (Semana 4) · CIN0136 · CIn-UFPE · 2026.1_
-_Nota didática: este canvas é o tipo de entregável esperado ao final da segunda. Ele parte da fronteira do MVP definida pela equipe (campo não-terceirizável) e alimenta diretamente a geração de histórias na terça — cada item "DENTRO do MVP" vira uma ou mais histórias de usuário._
+_Exemplo produzido para apoiar a condução de [Engenharia de requisitos assistida por IA (REQ-04)](../aulas/req/REQ-04-requisitos-assistidos-ia.md) · CIN0136 · CIn-UFPE_
+_Nota didática: este canvas é o tipo de entregável esperado ao final de REQ-03. Ele parte da fronteira do MVP definida pela equipe (campo não-terceirizável) e alimenta diretamente a geração de histórias em REQ-04 — cada item "DENTRO do MVP" vira uma ou mais histórias de usuário._

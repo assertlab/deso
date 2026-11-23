@@ -17,7 +17,7 @@ fontes: []
 
 ## Leitura Prévia
 
-Não há leitura prévia. Revise mentalmente o que vimos ontem: imagem, container, Dockerfile, ciclo de vida básico — e o `nginx.conf` do frontend, que apontava para um tal de `backend`. Hoje construímos em cima disso.
+Não há leitura prévia. Revise mentalmente o que vimos em [Do código ao container: introdução ao Docker (OPS-01)](OPS-01-docker.md): imagem, container, Dockerfile, ciclo de vida básico — e o `nginx.conf` do frontend, que apontava para um tal de `backend`. Hoje construímos em cima disso.
 
 ---
 
@@ -179,7 +179,7 @@ Dentro de uma rede Docker Compose, **cada serviço é acessível pelo seu própr
 No exemplo acima:
 
 - O backend se conecta ao banco usando o hostname `db` (não `localhost`, não um IP)
-- O nginx do frontend repassa as chamadas `/api` para `http://backend:3000` — é o `nginx.conf` de ontem, que agora funciona porque o nome `backend` existe
+- O nginx do frontend repassa as chamadas `/api` para `http://backend:3000` — é o `nginx.conf` de em OPS-01, que agora funciona porque o nome `backend` existe
 
 **Atenção a um equívoco comum:** quem chama a API não é o "container do frontend", é o **navegador**, que roda no seu computador e não conhece o nome `backend`. Por isso o React usa o caminho relativo `/api`: o navegador fala com o nginx, e o nginx (que está dentro da rede) fala com o backend.
 
@@ -305,7 +305,7 @@ Quando o mercado fala em "orquestrador", quase sempre está falando do **Kuberne
 
 **A imagem é o elo comum.** O Kubernetes não constrói imagens: ele executa as mesmas imagens que o `docker build` gera. (Você pode ter lido que "o Kubernetes abandonou o Docker": em 2022 ele trocou o motor interno que usa para rodar containers, mas as imagens continuam funcionando normalmente.)
 
-**Declarar uma vez × vigiar sempre.** O Compose aplica o estado que você descreveu, uma vez, numa máquina. O Kubernetes compara o tempo todo o que está rodando com o que foi declarado (`replicas: 3`): se um container cai, ele sobe outro; se uma máquina falha, as cópias vão para outra. Na analogia de ontem: você não diz "asse um bolo", você declara "quero sempre 3 bolos na vitrine", e o gerente da confeitaria cuida do resto.
+**Declarar uma vez × vigiar sempre.** O Compose aplica o estado que você descreveu, uma vez, numa máquina. O Kubernetes compara o tempo todo o que está rodando com o que foi declarado (`replicas: 3`): se um container cai, ele sobe outro; se uma máquina falha, as cópias vão para outra. Na analogia de em OPS-01: você não diz "asse um bolo", você declara "quero sempre 3 bolos na vitrine", e o gerente da confeitaria cuida do resto.
 
 **O que o Compose já te ensinou continua valendo:**
 

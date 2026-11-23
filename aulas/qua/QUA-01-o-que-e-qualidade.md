@@ -21,7 +21,7 @@ fontes:
 
 📖 _Engenharia de Software em Dimensões_ — Cap. 8, seções 8.1.1 a 8.1.8
 
-Se você não leu antes de vir, tudo bem — mas leia antes da próxima aula.
+Se você não leu antes de vir, tudo bem — mas leia antes da aula [Medição de qualidade e cultura de qualidade contínua (QUA-02)](QUA-02-medicao-cultura-qualidade.md).
 
 ---
 
@@ -101,7 +101,7 @@ Sua observação:
 
 ## 4. E no nosso projeto?
 
-Nas últimas semanas, vocês construíram um backlog com user stories e critérios de aceitação em Gherkin (Semana 4 no Strateegia). Agora pense: os critérios de aceitação que vocês escreveram capturam apenas a funcionalidade, ou também dizem algo sobre outros atributos de qualidade?
+Até aqui, vocês construíram um backlog com user stories e critérios de aceitação em Gherkin (ver [Engenharia de requisitos assistida por IA (REQ-04)](../req/REQ-04-requisitos-assistidos-ia.md)). Agora pense: os critérios de aceitação que vocês escreveram capturam apenas a funcionalidade, ou também dizem algo sobre outros atributos de qualidade?
 
 **Qual atributo de qualidade é mais crítico para o seu stakeholder? Por quê?**
 
@@ -147,7 +147,7 @@ Sua resposta:
 
 Um conceito central que vamos aprofundar amanhã: qualidade não é algo que se "verifica no final do projeto". É uma **postura contínua** — presente em cada decisão, cada commit, cada conversa com o stakeholder.
 
-Lembrem dos critérios de aceitação em Gherkin que vocês escreveram na Semana 4. Eles já são uma expressão de qualidade esperada: descrevem comportamentos que o software deve exibir. Se o software não atende ao critério, ele não tem qualidade naquela dimensão. Amanhã vamos explorar como medir e garantir isso de forma sistemática.
+Os critérios de aceitação em Gherkin (REQ-04) já são uma expressão de qualidade esperada: descrevem comportamentos que o software deve exibir. Se o software não atende ao critério, ele não tem qualidade naquela dimensão. Em [Medição de qualidade e cultura de qualidade contínua (QUA-02)](QUA-02-medicao-cultura-qualidade.md) vamos explorar como medir e garantir isso de forma sistemática.
 
 ---
 
@@ -167,7 +167,7 @@ Sua posição:
 
 ---
 
-## 8. Para a próxima aula (Terça-feira)
+## 8. Para a aula QUA-02
 
 📖 **Leitura obrigatória:** Cap. 8, seções 8.2 e 8.3 (Técnicas de medição; Avaliação contínua)
 

@@ -33,17 +33,17 @@ Ao final desta aula, você deve ser capaz de:
 - Distinguir os quatro níveis de teste: unitário, integração, sistema e aceitação
 - Descrever a pirâmide de testes e justificar a lógica econômica por trás da sua forma
 - Relacionar cobertura de testes com qualidade — e entender os limites dessa relação
-- Conectar a experiência prática com Vitest (Semana 8) aos conceitos formais apresentados hoje
+- Conectar a experiência prática com Vitest (laboratório) aos conceitos formais apresentados hoje
 
 ---
 
 ## 1. Da prática para a teoria
 
-Na semana passada, no lab de quinta-feira, vocês configuraram o Vitest, escreveram pelo menos 10 testes e viveram na pele o que significa ver um teste falhar — e depois passar. Hoje, vamos dar nome e estrutura ao que vocês fizeram.
+No laboratório de Vitest, a equipe configura o Vitest, escreve pelo menos 10 testes e vive na pele o que significa ver um teste falhar — e depois passar. Hoje, vamos dar nome e estrutura a essa prática.
 
 Uma pergunta para começar:
 
-> _"Dos testes que vocês escreveram na semana passada, quantos testam uma função isolada? Quantos testam a comunicação entre módulos? Quantos testam o sistema completo do ponto de vista do usuário?"_
+> _"Dos testes que vocês já escreveram no projeto, quantos testam uma função isolada? Quantos testam a comunicação entre módulos? Quantos testam o sistema completo do ponto de vista do usuário?"_
 
 ```
 Sua estimativa:
@@ -66,7 +66,7 @@ Vocês já viveram o "por que" na prática. Agora, os argumentos formais:
 
 **Confiança para evoluir.** Sem testes, cada mudança é um salto de fé. Com testes, é uma decisão informada: mudo, rodo, vejo se algo quebrou.
 
-**Comunicação de expectativas.** Testes de aceitação, em particular, falam a língua do usuário — exatamente como os cenários Gherkin que vocês escreveram na Semana 4.
+**Comunicação de expectativas.** Testes de aceitação, em particular, falam a língua do usuário — exatamente como os cenários Gherkin que vocês escreveram em [Engenharia de requisitos assistida por IA (REQ-04)](../req/REQ-04-requisitos-assistidos-ia.md).
 
 O Cap. 9 do Garcia resume: quanto mais cedo um defeito é encontrado, mais barato é corrigi-lo. Um bug descoberto em produção pode custar até 100 vezes mais que um descoberto em teste unitário.
 
@@ -76,7 +76,7 @@ O Cap. 9 do Garcia resume: quanto mais cedo um defeito é encontrado, mais barat
 
 ### Testes unitários
 
-Testam a **menor unidade isolada** — uma função, um método, um módulo. São os que vocês mais escreveram na Semana 8.
+Testam a **menor unidade isolada** — uma função, um método, um módulo. São os mais comuns no laboratório de Vitest.
 
 ```javascript
 // Exemplo: função pura
@@ -111,7 +111,7 @@ test('GET /api/produtos retorna lista com status 200', async () => {
 });
 ```
 
-Se vocês usaram `supertest` no lab da Semana 8, já escreveram testes de integração.
+Se vocês usaram `supertest` no laboratório de Vitest, escreveram testes de integração.
 
 ### Testes de sistema (end-to-end)
 
@@ -119,7 +119,7 @@ Testam o **sistema completo** — frontend conectando com backend, dados fluindo
 
 ### Testes de aceitação
 
-Testam se o **sistema atende aos critérios do usuário**. São escritos na perspectiva de quem usa, não de quem codifica. Lembra dos critérios Gherkin da Semana 4?
+Testam se o **sistema atende aos critérios do usuário**. São escritos na perspectiva de quem usa, não de quem codifica. Lembra dos critérios Gherkin de REQ-04?
 
 ```gherkin
 Dado que estou na página de listagem de produtos
@@ -158,7 +158,7 @@ A forma da pirâmide reflete uma regra econômica:
 
 ### Reflexão sobre o projeto
 
-> _Olhe para os testes que vocês escreveram na Semana 8. A distribuição lembra uma pirâmide — ou um cone de sorvete?_
+> _Olhe para os testes do projeto. A distribuição lembra uma pirâmide — ou um cone de sorvete?_
 
 ```
 Sua análise:
@@ -170,7 +170,7 @@ Sua análise:
 
 ## 5. Cobertura: o que mede e o que não mede
 
-**Cobertura de testes** é a porcentagem do código executada quando os testes rodam. Na Semana 8, vocês viram o relatório de cobertura do Vitest. Agora, a provocação:
+**Cobertura de testes** é a porcentagem do código executada quando os testes rodam. O Vitest gera um relatório de cobertura. Agora, a provocação:
 
 > _"100% de cobertura significa 100% de qualidade?"_
 
@@ -239,7 +239,7 @@ Para cada função, identifique a entrada que causa problema:
 
 O Cap. 9 do Garcia destaca que testes funcionam como "documentação executável": diferente de um documento de requisitos que pode ficar desatualizado, o teste falha se o comportamento mudar. Isso é especialmente valioso no contexto do projeto de extensão — quando vocês entregarem o sistema ao stakeholder, os testes serão a documentação mais confiável de como o software se comporta.
 
-Na Semana 5, vocês definiram o Definition of Done do projeto. Se "funcionalidade testada" faz parte desse DoD, então os testes não são opcionais — são parte da definição de "pronto".
+Em [O que é qualidade de software? Atributos e critérios (QUA-01)](../qua/QUA-01-o-que-e-qualidade.md) e [Medição de qualidade e cultura de qualidade contínua (QUA-02)](../qua/QUA-02-medicao-cultura-qualidade.md), vocês definiram o Definition of Done do projeto. Se "funcionalidade testada" faz parte desse DoD, então os testes não são opcionais — são parte da definição de "pronto".
 
 ---
 
@@ -255,11 +255,11 @@ Sua resposta:
 
 ---
 
-## 9. Para a próxima aula (Terça-feira)
+## 9. Para a aula [Testes de aceitação, BDD e Gherkin (TES-02)](TES-02-aceitacao-bdd-gherkin.md)
 
 📖 **Leitura obrigatória:** Cap. 9, seção 9.2.4 (Testes de Aceitação) + revisitar Cap. 7 (User Stories)
 
-**Traga para a aula:** o backlog do projeto com os critérios de aceitação Gherkin escritos na Semana 4. Vamos transformá-los em testes automatizáveis com Playwright.
+**Traga para a aula:** o backlog do projeto com os critérios de aceitação Gherkin escritos em REQ-04. Vamos transformá-los em testes automatizáveis com Playwright.
 
 ---
 

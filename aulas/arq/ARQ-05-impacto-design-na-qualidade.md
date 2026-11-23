@@ -24,7 +24,7 @@ _(Qualidade e Arquitetura; Impacto no sucesso do software)_
 
 📖 _Engenharia de Software Moderna_ — Cap. 5 (SOLID e outros princípios — como más decisões geram problemas) + Cap. 7, seção Microsserviços (trade-offs arquiteturais)
 
-Se você não leu antes de vir, leia antes da próxima aula — hoje o debate depende dessa base.
+Se você não leu antes de vir, leia antes da aula [Debugging e robustez (MAN-03)](../man/MAN-03-debugging-robustez.md) — hoje o debate depende dessa base.
 
 ---
 
@@ -41,7 +41,7 @@ Ao final desta aula, você deve ser capaz de:
 
 ## 1. Uma pergunta antes de começar
 
-> _"Você consegue apontar uma decisão arquitetural que sua equipe tomou nas Semanas 6 ou 7 e que hoje — semana 11 — está cobrado o preço?"_
+> _"Você consegue apontar uma decisão arquitetural que sua equipe tomou no Sprint 1 e que hoje está cobrado o preço?"_
 
 Anote antes da discussão. Seja específico: qual foi a decisão, qual é o sintoma hoje.
 
@@ -147,14 +147,14 @@ O que faria diferente:
 
 A turma vai analisar coletivamente o seguinte cenário:
 
-> Uma equipe de 4 pessoas decidiu, na Semana 6, que o backend seria um único arquivo `server.js` de ~800 linhas. Acharam que era "mais simples para começar". Na Semana 10, precisaram adicionar autenticação. Mas a lógica de negócio, o acesso ao banco e as rotas estavam misturados. Adicionar autenticação levou 3 dias e gerou 4 bugs novos.
+> Uma equipe de 4 pessoas decidiu, no Sprint 1, que o backend seria um único arquivo `server.js` de ~800 linhas. Acharam que era "mais simples para começar". No Sprint 3, precisaram adicionar autenticação. Mas a lógica de negócio, o acesso ao banco e as rotas estavam misturados. Adicionar autenticação levou 3 dias e gerou 4 bugs novos.
 
 **Questões para discussão:**
 
 1. Qual princípio SOLID foi violado pela arquitetura inicial?
 2. Qual atributo de qualidade (tabela da seção 2.1) foi mais impactado?
-3. O que a equipe poderia ter feito na Semana 6 para evitar esse custo na Semana 10?
-4. Como isso se relaciona com a ideia de "dívida técnica" discutida na Semana 10?
+3. O que a equipe poderia ter feito no Sprint 1 para evitar esse custo no Sprint 3?
+4. Como isso se relaciona com a ideia de "dívida técnica" discutida em [Manutenção, evolução e dívida técnica (MAN-02)](../man/MAN-02-manutencao-divida-tecnica.md)?
 
 ```
 Suas anotações do debate:
@@ -197,16 +197,16 @@ Sua resposta inicial:
 
 ---
 
-## 8. Para a próxima aula (Terça-feira)
+## 8. Para a aula MAN-03
 
 📖 **Leitura prévia:** Nenhuma — amanhã é uma aula predominantemente prática.
 
-**Traga para a terça:**
+**Traga para MAN-03:**
 - Acesso ao repositório do projeto (VS Code aberto e pronto)
 - Um bug ou comportamento inesperado que sua equipe não conseguiu explicar nos últimos dias
 - Notebook com o projeto rodando localmente
 
-A terça é sobre debugging real — e o melhor caso para debugar é o seu próprio.
+MAN-03 é sobre debugging real — e o melhor caso para debugar é o seu próprio.
 
 ---
 

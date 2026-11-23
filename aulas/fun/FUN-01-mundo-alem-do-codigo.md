@@ -20,7 +20,7 @@ fontes:
 
 📖 *Engenharia de Software em Dimensões* — Cap. 1, seções 1.1, 1.2 e 1.3
 
-Se você não leu antes de vir, tudo bem — mas leia antes da próxima aula.
+Se você não leu antes de vir, tudo bem — mas leia antes da aula [Ecossistema do desenvolvimento de software (FUN-02)](FUN-02-ecossistema-desenvolvimento-software.md).
 
 ---
 
@@ -123,7 +123,7 @@ Este semestre, você vai trabalhar em equipe para desenvolver um **MVP (Produto 
 - Desenvolvimento em **sprints**, com entregas incrementais e revisões a cada ciclo
 - Um **produto funcional, testado e documentado** ao final
 
-O processo é conduzido em **ciclos ágeis baseados em sprints** — você vai entender melhor como o semestre se organiza na próxima aula.
+O processo é conduzido em **ciclos ágeis baseados em sprints** — você vai entender melhor como o semestre se organiza na aula FUN-02.
 
 Os projetos disponíveis e a alocação das equipes estão em → [equipes.md](../../equipes.md)
 
@@ -137,7 +137,7 @@ Esta não tem resposta certa. É uma pergunta para carregar com você ao longo d
 
 ---
 
-## 7. Para a próxima aula (Terça-feira)
+## 7. Para a aula FUN-02
 
 📖 **Leitura obrigatória:** Cap. 1, seções 1.4 a 1.7
 

@@ -21,7 +21,7 @@ fontes:
 
 📖 _Engenharia de Software em Dimensões_ — Cap. 9, seção 9.2.4 (Testes de Aceitação) + revisitar Cap. 7 (User Stories)
 
-**Traga para a aula:** o backlog do projeto com os critérios de aceitação Gherkin escritos na Semana 4 (Strateegia).
+**Traga para a aula:** o backlog do projeto com os critérios de aceitação Gherkin escritos em [Engenharia de requisitos assistida por IA (REQ-04)](../req/REQ-04-requisitos-assistidos-ia.md) (Strateegia).
 
 ---
 
@@ -48,7 +48,7 @@ Testes de integração: "Os módulos conversam?"
 Testes de aceitação:  "O USUÁRIO consegue fazer o que precisa?"
 ```
 
-Testes de aceitação respondem: **"O software faz o que o stakeholder esperava?"** São poucos, mas são os que decidem se a entrega será aceita ou rejeitada na Sprint Review de quinta.
+Testes de aceitação respondem: **"O software faz o que o stakeholder esperava?"** São poucos, mas são os que decidem se a entrega será aceita ou rejeitada na Sprint Review do laboratório.
 
 ---
 
@@ -62,17 +62,17 @@ Requisito → Comportamento esperado → Cenário Gherkin → Código → Teste 
 
 Vocês já percorreram as primeiras etapas desse caminho:
 
-- **Semana 3:** user stories escritas
-- **Semana 4:** critérios de aceitação em Gherkin (Strateegia)
-- **Semana 5:** Definition of Done com "funcionalidade testada"
-- **Semana 8:** testes unitários e de integração com Vitest
+- **[Requisitos funcionais, não funcionais e elicitação (REQ-01)](../req/REQ-01-requisitos-e-elicitacao.md) e [User Stories, backlog e priorização formal (REQ-02)](../req/REQ-02-user-stories-backlog-priorizacao.md):** user stories escritas
+- **REQ-04:** critérios de aceitação em Gherkin (Strateegia)
+- **[O que é qualidade de software? Atributos e critérios (QUA-01)](../qua/QUA-01-o-que-e-qualidade.md) e [Medição de qualidade e cultura de qualidade contínua (QUA-02)](../qua/QUA-02-medicao-cultura-qualidade.md):** Definition of Done com "funcionalidade testada"
+- **Laboratório de Vitest:** testes unitários e de integração com Vitest
 - **Hoje:** cenários BDD formais → amanhã: testes automatizados com Playwright
 
 ---
 
-## 3. O formato Gherkin: da Semana 4 para cá
+## 3. O formato Gherkin: de REQ-04 para cá
 
-Vocês já conhecem o formato básico da Semana 4:
+Vocês já conhecem o formato básico (REQ-04):
 
 ```gherkin
 Dado que [contexto / pré-condição]
@@ -105,7 +105,7 @@ Funcionalidade: Filtro de produtos por preço
       E a mensagem "Nenhum produto encontrado nessa faixa" aparece
 ```
 
-### O que mudou desde a Semana 4
+### O que mudou desde REQ-04
 
 - **Funcionalidade** agrupa cenários relacionados
 - **Como/Quero/Para** é a user story original — a rastreabilidade é direta
@@ -116,7 +116,7 @@ Funcionalidade: Filtro de produtos por preço
 
 ## 4. Cenários de falha: a metade que faltava
 
-Na Semana 4, a maioria de vocês provavelmente escreveu apenas cenários de sucesso. Mas o BDD exige que você pense no que acontece quando algo dá errado.
+Em REQ-04, a maioria de vocês provavelmente escreveu apenas cenários de sucesso. Mas o BDD exige que você pense no que acontece quando algo dá errado.
 
 ### Exemplo: login
 
@@ -209,13 +209,13 @@ test('filtra produtos por faixa de preço', async ({ page }) => {
 
 Cada linha corresponde a um passo do Gherkin. O Playwright não "sabe" Gherkin — mas o desenvolvedor que escreve o teste usa o cenário como guia.
 
-Na quinta, vocês vão escrever testes como esse para o projeto real.
+No laboratório, vocês vão escrever testes como esse para o projeto real.
 
 ---
 
 ## 7. Exercício: do backlog ao cenário BDD
 
-Abra o backlog do projeto — os critérios Gherkin da Semana 4. Escolha **2 user stories** que serão demonstradas na Sprint 2 Review de quinta e reescreva como cenários BDD completos:
+Abra o backlog do projeto — os critérios Gherkin de REQ-04. Escolha **2 user stories** que serão demonstradas na Sprint 2 Review do laboratório e reescreva como cenários BDD completos:
 
 **User Story 1:**
 
@@ -255,7 +255,7 @@ Funcionalidade:
     Então
 ```
 
-**Reflexão:** O que você descobriu ao reescrever os critérios da Semana 4 como cenários formais? Alguma ambiguidade apareceu?
+**Reflexão:** O que você descobriu ao reescrever os critérios de REQ-04 como cenários formais? Alguma ambiguidade apareceu?
 
 ```
 Sua resposta:
@@ -277,11 +277,11 @@ Sua resposta:
 
 ---
 
-## 9. Para a próxima aula (Quinta-feira)
+## 9. Para a aula seguinte
 
-Na quinta vocês têm a **Sprint 2 Review com o stakeholder**. Prepare-se:
+No laboratório vocês têm a **Sprint 2 Review com o stakeholder**. Prepare-se:
 
-- Na primeira metade da quinta (2h): cada equipe implementa **pelo menos 3 cenários de teste de aceitação com Playwright** baseados nos cenários BDD escritos hoje
+- Na primeira metade do laboratório (2h): cada equipe implementa **pelo menos 3 cenários de teste de aceitação com Playwright** baseados nos cenários BDD escritos hoje
 - Na segunda metade (2h): **Sprint 2 Review** — demo ao stakeholder + feedback + retrospectiva
 - O **EI3 — Testes em JavaScript** será publicado após a Sprint Review (entrega até domingo)
 

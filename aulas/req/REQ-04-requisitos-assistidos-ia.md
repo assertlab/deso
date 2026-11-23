@@ -19,11 +19,11 @@ fontes:
 
 ## Leitura Prévia
 
-📖 _Engenharia de Software em Dimensões_ — Cap. 7, seções 7.1.2–7.2.4 (User Stories, backlog, MoSCoW) — revisão da Semana 3 📖 _Engenharia de Software Moderna_ (Valente) — Cap. 3 (Histórias de Usuário, critérios INVEST, priorização)
+📖 _Engenharia de Software em Dimensões_ — Cap. 7, seções 7.1.2–7.2.4 (User Stories, backlog, MoSCoW) — revisão de [Requisitos funcionais, não funcionais e elicitação (REQ-01)](REQ-01-requisitos-e-elicitacao.md) e [User Stories, backlog e priorização formal (REQ-02)](REQ-02-user-stories-backlog-priorizacao.md) 📖 _Engenharia de Software Moderna_ (Valente) — Cap. 3 (Histórias de Usuário, critérios INVEST, priorização)
 
-**Traga para a aula:** os três entregáveis de ontem (Canvas de Visão PetFood, fronteira do MVP e o esboço da instrução de projeto), seu material da Semana 3 (INVEST, exemplo de Gherkin) e um notebook com acesso a um assistente de IA (Claude ou equivalente).
+**Traga para a aula:** os três entregáveis de em [Escopo do produto assistido por IA (REQ-03)](REQ-03-escopo-produto-assistido-ia.md) (Canvas de Visão PetFood, fronteira do MVP e o esboço da instrução de projeto), seu material de REQ-01 e REQ-02 (INVEST, exemplo de Gherkin) e um notebook com acesso a um assistente de IA (Claude ou equivalente).
 
-> 🔗 **Esta aula continua a de ontem.** Na segunda fizemos o *zoom out* — enquadramos o problema e recortamos o escopo (Canvas de Visão + fronteira do MVP). Hoje é o *zoom in*: pegamos esse escopo e o traduzimos em um backlog de histórias executáveis. Se você não estava ontem, peça o Canvas de Visão à sua equipe antes de começar.
+> 🔗 **Esta aula continua REQ-03.** Lá fizemos o *zoom out* — enquadramos o problema e recortamos o escopo (Canvas de Visão + fronteira do MVP). Hoje é o *zoom in*: pegamos esse escopo e o traduzimos em um backlog de histórias executáveis. Se você não estava em REQ-03, peça o Canvas de Visão à sua equipe antes de começar.
 
 > ⚠️ **Regra de ouro desta aula:** a IA **não elicita** o requisito do stakeholder por você, **não decide** o valor de negócio por você, e **não assume** a responsabilidade pelo que a equipe entrega. Ela acelera a estruturação, expõe lacunas e serve de par crítico. Você continua sendo o engenheiro de requisitos.
 
@@ -34,8 +34,8 @@ fontes:
 Ao final desta aula, você deve ser capaz de:
 
 - Distinguir o uso **ingênuo** ("gere um backlog pra mim") do uso **engenheirado** de IA em engenharia de requisitos
-- Partir de um **escopo já definido** (o Canvas de Visão de ontem) para gerar histórias — em vez de gerar histórias no vácuo
-- **Completar** a instrução de projeto da equipe (iniciada ontem) com o formato de história, INVEST e Gherkin
+- Partir de um **escopo já definido** (o Canvas de Visão de em REQ-03) para gerar histórias — em vez de gerar histórias no vácuo
+- **Completar** a instrução de projeto da equipe (iniciada em REQ-03) com o formato de história, INVEST e Gherkin
 - Executar um ciclo assistido: elicitação → geração → **crítica humana** → refino
 - Escrever histórias de usuário com critérios de aceitação em Gherkin (incluindo caso de falha) usando a IA como amplificadora, não como substituta
 - Reconhecer os limites do que a IA pode fazer em engenharia de requisitos
@@ -76,9 +76,9 @@ Ontem sua equipe **começou** a instrução de projeto — o bloco com o context
 
 Isso conecta com uma prática de engenharia real: **padronizar o time**. Uma instrução compartilhada garante que todos produzam artefatos no mesmo formato — e reaproveitem o escopo já definido, sem reescrever tudo a cada vez.
 
-### Instrução de projeto completa (parta do esboço de ontem e acrescente)
+### Instrução de projeto completa (parta do esboço de em REQ-03 e acrescente)
 
-> As três primeiras linhas (CONTEXTO DO PROJETO) você já tem do Canvas de Visão de ontem. Complete as demais.
+> As três primeiras linhas (CONTEXTO DO PROJETO) você já tem do Canvas de Visão de em REQ-03. Complete as demais.
 
 ```
 CONTEXTO DO PROJETO            ← (já preenchido ontem, a partir do Canvas)
@@ -112,9 +112,9 @@ O QUE NÃO FAZER
 
 ---
 
-## 3. O caso de treino: PetFood (continuando de ontem)
+## 3. O caso de treino: PetFood (continuando de em REQ-03)
 
-Como ontem, você treina no PetFood — um caso controlado — antes de aplicar no projeto real. A diferença é que agora **você já tem o escopo**: o Canvas de Visão e a fronteira do MVP que sua equipe construiu na segunda. As histórias que você vai gerar hoje precisam caber **dentro** dessa fronteira. Histórias sobre coisas que ficaram "fora do MVP" não entram no backlog agora.
+Como em REQ-03, você treina no PetFood — um caso controlado — antes de aplicar no projeto real. A diferença é que agora **você já tem o escopo**: o Canvas de Visão e a fronteira do MVP que sua equipe construiu em REQ-03. As histórias que você vai gerar hoje precisam caber **dentro** dessa fronteira. Histórias sobre coisas que ficaram "fora do MVP" não entram no backlog agora.
 
 ### Notas fictícias do "stakeholder PetFood" (relembrando o insumo)
 
@@ -135,7 +135,7 @@ Trabalhe em equipe. Repita este ciclo para **3 a 4 histórias** do PetFood.
 
 ### Passo 1 — Elicitação assistida
 
-Cole a instrução de projeto (com o escopo de ontem), o Canvas de Visão e as notas do stakeholder no assistente. Peça que ele **faça perguntas** sobre o que está ambíguo ou faltando **dentro da fronteira do MVP** — **antes** de gerar qualquer história.
+Cole a instrução de projeto (com o escopo de em REQ-03), o Canvas de Visão e as notas do stakeholder no assistente. Peça que ele **faça perguntas** sobre o que está ambíguo ou faltando **dentro da fronteira do MVP** — **antes** de gerar qualquer história.
 
 > 🎯 Se o assistente gerar histórias direto sem perguntar nada, seu prompt falhou. Bom insumo de requisitos começa com boas perguntas.
 
@@ -221,9 +221,9 @@ Ao final da aula, sua equipe deve ter:
 
 ---
 
-## 7. Para a próxima aula (Quinta-feira) — Tarefa de transferência
+## 7. Para o laboratório — Tarefa de transferência
 
-🎯 **Agora vale para o seu projeto real.** Aplique o processo que treinou no PetFood — mas com uma diferença importante: o escopo do seu projeto **já foi aprovado pelo stakeholder** (Canvas de Visão, Semana 2). Você **não vai recriá-lo** — vai **auditá-lo e refiná-lo** com apoio de IA, e então gerar o backlog.
+🎯 **Agora vale para o seu projeto real.** Aplique o processo que treinou no PetFood — mas com uma diferença importante: o escopo do seu projeto **já foi aprovado pelo stakeholder** (Canvas de Visão, no Sprint 0). Você **não vai recriá-lo** — vai **auditá-lo e refiná-lo** com apoio de IA, e então gerar o backlog.
 
 **Parte 1 — Auditoria do escopo (não recriação):**
 
@@ -237,11 +237,11 @@ Ao final da aula, sua equipe deve ter:
   - avaliação INVEST
   - pelo menos 1 critério de aceitação em Gherkin **com caso de falha**
   - classificação MoSCoW
-- Uma lista de **perguntas em aberto** para levar ao stakeholder na quinta (as lacunas que a auditoria e a elicitação assistida revelaram)
+- Uma lista de **perguntas em aberto** para levar ao stakeholder no laboratório (as lacunas que a auditoria e a elicitação assistida revelaram)
 
-**Entregar antes da sessão de quinta.**
+**Entregar antes da sessão de laboratório.**
 
-> Na quinta você vai **refinar backlog e escopo com o stakeholder real**. As lacunas que a IA ajudou a encontrar são exatamente o que torna essa conversa valiosa — leve boas perguntas, não um backlog "pronto".
+> No laboratório você vai **refinar backlog e escopo com o stakeholder real**. As lacunas que a IA ajudou a encontrar são exatamente o que torna essa conversa valiosa — leve boas perguntas, não um backlog "pronto".
 
 ---
 

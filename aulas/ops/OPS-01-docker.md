@@ -309,9 +309,9 @@ Sua resposta:
 
 ---
 
-## 9. Para a próxima aula (Terça-feira)
+## 9. Para a aula [Orquestrando serviços com Docker Compose (OPS-02)](OPS-02-docker-compose.md)
 
-Na terça veremos **Docker Compose** — como subir o backend, o frontend e o banco de dados do PetFood juntos, com um único comando, e como o nome `backend` do `nginx.conf` passa a existir. No fim da aula, veremos também onde o Kubernetes entra nessa história (e quando ele não vale o custo).
+Em OPS-02 veremos **Docker Compose** — como subir o backend, o frontend e o banco de dados do PetFood juntos, com um único comando, e como o nome `backend` do `nginx.conf` passa a existir. No fim da aula, veremos também onde o Kubernetes entra nessa história (e quando ele não vale o custo).
 
 Não há leitura prévia.
 

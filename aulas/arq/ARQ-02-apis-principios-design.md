@@ -19,7 +19,7 @@ fontes:
 
 ## Leitura Prévia
 
-📖 _Engenharia de Software em Dimensões_ — Cap. 14, seções 14.1.1–14.1.2 (continuação da segunda)
+📖 _Engenharia de Software em Dimensões_ — Cap. 14, seções 14.1.1–14.1.2 (continuação de [Introdução ao design e à arquitetura de software (ARQ-01)](ARQ-01-introducao-arquitetura-web.md))
 
 📖 _Engenharia de Software Moderna_ — Cap. 5 (Princípios de Projeto: Integridade Conceitual, Ocultamento de Informação, Coesão, Acoplamento)
 
@@ -514,9 +514,9 @@ Sua reflexão:
 
 ## 10. Para as próximas aulas
 
-**Lab de quinta (Workshop de Arquitetura):** vamos mapear a arquitetura do projeto nas 3 camadas, identificar violações dos princípios de hoje e registrar as decisões da equipe em ADRs na pasta `docs/`. Venha com o repositório aberto.
+**Laboratório (Workshop de Arquitetura):** vamos mapear a arquitetura do projeto nas 3 camadas, identificar violações dos princípios de hoje e registrar as decisões da equipe em ADRs na pasta `docs/`. Venha com o repositório aberto.
 
-📖 **Leitura para a Semana 7:** Cap. 14, seções 14.3.1–14.3.3 (C4 Model) e seção 14.4 (C4 vs UML). Traga um esboço mental dos atores externos e blocos técnicos do projeto.
+📖 **Leitura para [Padrões e estilos arquiteturais (ARQ-03)](ARQ-03-estilos-arquiteturais.md) e [Documentação de arquitetura: C4 Model e UML complementar (ARQ-04)](ARQ-04-c4-uml-documentacao-arquitetura.md):** Cap. 14, seções 14.3.1–14.3.3 (C4 Model) e seção 14.4 (C4 vs UML). Traga um esboço mental dos atores externos e blocos técnicos do projeto.
 
 ---
 

@@ -31,12 +31,12 @@ Ao final desta aula, você deve ser capaz de:
 
 - Descrever técnicas para medir qualidade de software (métricas de código, análise estática, revisões)
 - Explicar o conceito de avaliação contínua e por que qualidade não é "verificada no final"
-- Analisar os critérios de aceitação em Gherkin da Semana 4 sob a ótica de qualidade
-- Entender como a qualidade será operacionalizada no Definition of Done da equipe (quinta-feira)
+- Analisar os critérios de aceitação em Gherkin (ver [Engenharia de requisitos assistida por IA (REQ-04)](../req/REQ-04-requisitos-assistidos-ia.md)) sob a ótica de qualidade
+- Entender como a qualidade será operacionalizada no Definition of Done da equipe (laboratório)
 
 ---
 
-## 1. A pergunta que trouxemos de segunda
+## 1. A pergunta que trouxemos de [O que é qualidade de software? Atributos e critérios (QUA-01)](QUA-01-o-que-e-qualidade.md)
 
 > _"Quando entregarmos o produto ao stakeholder, como ele saberá se tem qualidade?"_
 
@@ -54,7 +54,7 @@ O ponto central é: **qualidade precisa ser demonstrável**, não apenas afirmad
 
 ## 2. Como medir qualidade?
 
-Na segunda, discutimos _o que_ é qualidade. Agora a pergunta é: _como sabemos se ela existe?_
+Em QUA-01, discutimos _o que_ é qualidade. Agora a pergunta é: _como sabemos se ela existe?_
 
 ### Técnicas de medição de qualidade
 
@@ -69,15 +69,15 @@ Na segunda, discutimos _o que_ é qualidade. Agora a pergunta é: _como sabemos 
 
 ---
 
-## 3. Os critérios Gherkin da Semana 4 como expressão de qualidade
+## 3. Os critérios Gherkin como expressão de qualidade
 
-Na Semana 4, vocês escreveram critérios de aceitação em Gherkin no Strateegia. Cada critério no formato Dado/Quando/Então é uma declaração de qualidade esperada: descreve um comportamento que o software deve exibir para ser considerado "pronto".
+Quando a equipe tiver critérios de aceitação escritos em Gherkin (REQ-04), cada critério no formato Dado/Quando/Então é uma declaração de qualidade esperada: descreve um comportamento que o software deve exibir para ser considerado "pronto".
 
 Agora, a pergunta crítica: **os critérios que vocês escreveram capturam mais do que funcionalidade?**
 
 ### Análise rápida dos seus critérios Gherkin
 
-Escolha 2–3 critérios de aceitação que sua equipe escreveu na Semana 4 e classifique:
+Escolha 2–3 critérios de aceitação da sua equipe (ou do exemplo de REQ-04) e classifique:
 
 |Critério Gherkin (resumo)|Atributo que captura|O que falta?|
 |---|---|---|
@@ -91,7 +91,7 @@ Escolha 2–3 critérios de aceitação que sua equipe escreveu na Semana 4 e cl
 - Algum critério descreve o que acontece quando algo dá errado (confiabilidade)?
 - Algum critério trata de proteção de dados (segurança)?
 
-Se a maioria dos critérios captura apenas funcionalidade, é hora de expandir — e o Definition of Done que a equipe vai definir na quinta-feira é o lugar certo para isso.
+Se a maioria dos critérios captura apenas funcionalidade, é hora de expandir — e o Definition of Done que a equipe vai definir no laboratório é o lugar certo para isso.
 
 ---
 
@@ -124,7 +124,7 @@ Software funciona da mesma forma:
 |A cada sprint|Review com stakeholder (qualidade percebida)|
 |Ao final|Testes automatizados + demo final|
 
-Vocês ainda não configuraram todas essas práticas no projeto — e tudo bem. O Sprint 1, que começa na quinta, é a oportunidade de definir o **Definition of Done** da equipe: o conjunto mínimo de critérios que uma feature precisa atender para ser considerada "pronta". Qualidade contínua começa aí.
+Vocês ainda não configuraram todas essas práticas no projeto — e tudo bem. O Sprint 1, que começa no laboratório, é a oportunidade de definir o **Definition of Done** da equipe: o conjunto mínimo de critérios que uma feature precisa atender para ser considerada "pronta". Qualidade contínua começa aí.
 
 ---
 
@@ -134,9 +134,9 @@ Vocês ainda não configuraram todas essas práticas no projeto — e tudo bem. 
 
 Considere estes cenários:
 
-**Cenário A:** A equipe implementa uma feature em 2 dias, sem nenhuma verificação. Na semana seguinte, um problema aparece e leva 3 dias para ser encontrado e corrigido. Total: 5 dias.
+**Cenário A:** A equipe implementa uma feature em 2 dias, sem nenhuma verificação. Na sequência, um problema aparece e leva 3 dias para ser encontrado e corrigido. Total: 5 dias.
 
-**Cenário B:** A equipe implementa a mesma feature em 3 dias, verificando critérios de aceitação a cada passo. Na semana seguinte, um problema é detectado rapidamente. Total: 3 dias + 10 minutos.
+**Cenário B:** A equipe implementa a mesma feature em 3 dias, verificando critérios de aceitação a cada passo. Na sequência, um problema é detectado rapidamente. Total: 3 dias + 10 minutos.
 
 Qual cenário vocês preferem viver no Sprint 1?
 
@@ -157,7 +157,7 @@ O tema de qualidade abre um arco que vai se desdobrar nas próximas semanas:
 |**5 (quinta)**|Definição dos atributos prioritários + Definition of Done + início do Sprint 1|
 |**6**|Design e Arquitetura — manutenibilidade ganha forma com princípios de organização do código|
 |**8**|Lab de Testes com Vitest — testes automatizados como ferramenta de qualidade|
-|**9**|Testes de aceitação + BDD — os cenários Gherkin da Semana 4 viram testes executáveis|
+|**9**|Testes de aceitação + BDD — os cenários Gherkin (REQ-04) viram testes executáveis|
 
 Qualidade não é um tema de uma semana. É um tema que permeia o semestre inteiro.
 
@@ -175,16 +175,16 @@ Sua posição:
 
 ---
 
-## 8. Para quinta-feira
+## 8. Para o laboratório
 
-**Na quinta-feira você vai:**
+**No laboratório você vai:**
 
 - Bloco 1 (2h): Definir os atributos de qualidade prioritários do projeto + revisar critérios Gherkin + definir o Definition of Done da equipe
 - Bloco 2 (2h): Início do desenvolvimento do Sprint 1 — primeiras features do backlog
 
 **Prepare-se:**
 
-- Releia os critérios de aceitação em Gherkin que sua equipe escreveu na Semana 4
+- Releia os critérios de aceitação em Gherkin da sua equipe, se já existirem (REQ-04)
 - Pense em quais atributos de qualidade são mais importantes para o stakeholder do seu projeto
 - Traga uma proposta de Definition of Done para discutir com a equipe
 

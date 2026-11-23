@@ -22,7 +22,7 @@ fontes:
 📖 _Engenharia de Software em Dimensões_ — Cap. 3, seção 3.5.1 (Pull Requests e Code Reviews)
 📖 _Engenharia de Software em Dimensões_ — Cap. 14, seção 14.6 (Documentação de Arquitetura com C4)
 
-Se você leu na Semana 6, releia. O que você vai notar desta vez vai ser diferente.
+Se você já leu, releia. O que você vai notar desta vez vai ser diferente.
 
 ---
 
@@ -30,7 +30,7 @@ Se você leu na Semana 6, releia. O que você vai notar desta vez vai ser difere
 
 Ao final desta aula, você deve ser capaz de:
 
-- Descrever o que mudou na sua compreensão de code review desde a Semana 6
+- Descrever o que mudou na sua compreensão de code review desde o início do projeto
 - Aplicar um checklist avançado de code review a um PR real
 - Articular por que code review é uma prática social tanto quanto técnica
 - Identificar sinais de um review bom e de um review prejudicial
@@ -51,11 +51,11 @@ Sua resposta:
 
 ---
 
-## 2. Você não é mais o mesmo desenvolvedor da Semana 6
+## 2. Você não é mais o mesmo desenvolvedor do início do projeto
 
-Na Semana 6, você aprendeu o que é code review: a ideia de revisar código antes de mergear, checar erros óbvios, seguir convenções.
+Você já fez code review nos pull requests do projeto: revisar código antes de mergear, checar erros óbvios, seguir convenções.
 
-Agora estamos na Semana 12. Você tem 4 sprints de desenvolvimento real no currículo. Você já mergou código que quebrou coisa. Já revisou PR de colega e não pegou o bug que estava lá. Já recebeu feedback que foi difícil de ouvir — ou não recebeu feedback nenhum quando deveria ter recebido.
+Agora você tem 4 sprints de desenvolvimento real no currículo. Você já mergou código que quebrou coisa. Já revisou PR de colega e não pegou o bug que estava lá. Já recebeu feedback que foi difícil de ouvir — ou não recebeu feedback nenhum quando deveria ter recebido.
 
 Com essa experiência, code review significa algo diferente.
 
@@ -64,18 +64,18 @@ Com essa experiência, code review significa algo diferente.
 Código bem revisado ao longo do tempo conta uma história:
 
 ```
-Semana 6:  "Funciona? Então tá bom."
-Semana 9:  "Funciona e tem teste? Ok."
-Semana 12: "Funciona, tem teste, está legível, outra pessoa consegue manter?"
+Sprint 1:  "Funciona? Então tá bom."
+Sprint 2:  "Funciona e tem teste? Ok."
+Sprint 4:  "Funciona, tem teste, está legível, outra pessoa consegue manter?"
 ```
 
-A pergunta da Semana 12 não é só "isso funciona?" — é "isso pode durar?".
+A pergunta desta aula não é só "isso funciona?" — é "isso pode durar?".
 
 ---
 
 ## 3. Checklist avançado de Code Review
 
-Use este checklist na quinta-feira durante o code review cruzado com outra equipe. Mas comece a pensar nele agora.
+Use este checklist no laboratório durante o code review cruzado com outra equipe. Mas comece a pensar nele agora.
 
 ### Dimensão 1: Funcionalidade
 
@@ -97,7 +97,7 @@ Use este checklist na quinta-feira durante o code review cruzado com outra equip
 
 ### Dimensão 4: Arquitetura e organização
 
-- [ ] A mudança respeita a separação em camadas definida na Semana 7?
+- [ ] A mudança respeita a separação em camadas definida em [Padrões e estilos arquiteturais (ARQ-03)](../arq/ARQ-03-estilos-arquiteturais.md) e [Documentação de arquitetura: C4 Model e UML complementar (ARQ-04)](../arq/ARQ-04-c4-uml-documentacao-arquitetura.md)?
 - [ ] Lógica de negócio está no lugar certo (não espalhada pelo frontend)?
 - [ ] O PR adicionou responsabilidades a um módulo que já tinha responsabilidades demais?
 
@@ -126,11 +126,11 @@ A diferença não é só no tom — é na **ação que o comentário gera**. Um 
 
 ---
 
-## 5. Comparação: onde você estava na Semana 6, onde está agora
+## 5. Comparação: onde você estava no início do projeto, onde está agora
 
 Preencha a tabela abaixo com o que você se lembra (e o que notou relendo o conteúdo hoje):
 
-| | Semana 6 | Semana 12 (agora) |
+| | Início do projeto | Agora |
 |---|---|---|
 | O que eu verificava num PR | | |
 | O que eu costumava ignorar | | |
@@ -157,9 +157,9 @@ Sua análise:
 
 ---
 
-## 7. Para a quinta-feira
+## 7. Para o laboratório
 
-Na quinta, vocês vão realizar um code review cruzado formal: sua equipe vai revisar o repositório de outra equipe — e vice-versa.
+No laboratório, vocês vão realizar um code review cruzado formal: sua equipe vai revisar o repositório de outra equipe — e vice-versa.
 
 **Prepare-se:**
 
@@ -185,7 +185,7 @@ Sua resposta inicial:
 
 ---
 
-## 9. Para a próxima aula (Terça-feira)
+## 9. Para a aula [Documentação, README e preparação para entrega (PRA-03)](PRA-03-documentacao-entrega.md)
 
 📖 **Leitura obrigatória:** Cap. 19, seção 19.4 (Documentação e gerenciamento de conhecimento)
 

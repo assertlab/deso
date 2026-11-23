@@ -215,7 +215,7 @@ Normalmente escolhemos o **back-end** para detalhar no N3, porque é onde a lóg
 [Rota] ──recebe HTTP──► [Controller] ──orquestra──► [Service] ──acessa──► [Repository] ──► [BD]
 ```
 
-**Este nível conecta diretamente com a discussão da Semana 6:** a separação em camadas que vocês definiram na arquitetura vira componentes no C4 N3.
+**Este nível conecta diretamente com a discussão de [Introdução ao design e à arquitetura de software (ARQ-01)](ARQ-01-introducao-arquitetura-web.md) e [O que são APIs + princípios de design (ARQ-02)](ARQ-02-apis-principios-design.md):** a separação em camadas que vocês definiram na arquitetura vira componentes no C4 N3.
 
 **Dica:** se a estrutura de pastas do seu projeto reflete o diagrama de componentes, você já tem metade da documentação feita.
 
@@ -244,7 +244,7 @@ C4Component
   Rel(ter, db, "INSERT", "SQL")
 ```
 
-Todos esses componentes vivem dentro do contêiner API: é o zoom na caixa "API" do diagrama anterior. Cada componente tem uma frase de responsabilidade. **Se você não consegue escrever essa frase, o módulo provavelmente mistura assuntos** (coesão baixa, vista na Semana 6).
+Todos esses componentes vivem dentro do contêiner API: é o zoom na caixa "API" do diagrama anterior. Cada componente tem uma frase de responsabilidade. **Se você não consegue escrever essa frase, o módulo provavelmente mistura assuntos** (coesão baixa, vista em ARQ-02).
 
 ### Dos componentes à requisição real: `POST /time-entry`
 
@@ -365,7 +365,7 @@ Para evitar o Big Ball of Mud: modularização, separação de responsabilidades
 
 ## 10. Reflexão: a arquitetura que vocês planejaram vs. a que vocês têm
 
-Na Sprint Week, vocês codaram sob pressão. Talvez algumas decisões arquiteturais foram feitas no momento, sem discussão.
+Na sprint de desenvolvimento autônomo, vocês codaram sob pressão. Talvez algumas decisões arquiteturais foram feitas no momento, sem discussão.
 
 Responda:
 
@@ -402,9 +402,9 @@ Resposta revisada (se mudou):
 
 ---
 
-## 12. Para o próximo encontro (lab de quinta — Sprint 1 Review)
+## 12. Para o próximo encontro (laboratório — Sprint 1 Review)
 
-Na **quinta-feira**, vocês têm o **Sprint 1 Review com o parceiro**. Isso significa:
+No **laboratório**, vocês têm o **Sprint 1 Review com o parceiro**. Isso significa:
 
 - O **Diagrama de Contexto (N1)** deve estar pronto para mostrar ao parceiro — ele não sabe programar, mas consegue validar se os atores e conexões fazem sentido
 - O **Diagrama de Contêiner (N2)** deve estar no repositório — commitado, não só no papel

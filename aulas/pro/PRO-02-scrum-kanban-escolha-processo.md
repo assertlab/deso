@@ -97,7 +97,7 @@ Kanban é uma abordagem de gestão de fluxo. Não tem sprints nem papéis fixos 
 
 Torne todo o trabalho visível num board. Cada item tem um estado claro: Backlog → To Do → In Progress → Review → Done.
 
-Vocês já fizeram isso na Semana 1 — o board do GitHub Projects é o Kanban da equipe.
+Vocês já fizeram isso no Workshop Ágil do laboratório — o board do GitHub Projects é o Kanban da equipe.
 
 **2. Limite o trabalho em progresso (WIP)**
 
@@ -183,7 +183,7 @@ Minha resposta:
 
 ### Cenário C — O projeto de vocês
 
-Equipe de 4–5 pessoas. 8 semanas de construção (Sprints 1–4). Stakeholder real com revisões planejadas. Escopo fechado ao final da Semana 3.
+Equipe de 4–5 pessoas. 8 semanas de construção (Sprints 1–4). Stakeholder real com revisões planejadas. Escopo fechado ao final do Sprint 0.
 
 **Qual processo a equipe vai adotar? Qual é o principal risco desse processo no contexto de vocês?**
 
@@ -221,11 +221,11 @@ Sua questão escolhida e resposta inicial:
 
 ---
 
-## 8. Para a próxima aula (Quinta-feira)
+## 8. Para o laboratório
 
-**Na quinta você vai:**
+**No laboratório você vai:**
 
-- Revisar o Kanban criado na Semana 1 — ajustes com base no que aprendeu sobre processo
+- Revisar o Kanban criado no Workshop Ágil — ajustes com base no que aprendeu sobre processo
 - Simular uma sprint planning com o backlog já levantado
 - Refinar e priorizar colaborativamente os itens de backlog
 - Definir a Definition of Done da equipe
@@ -233,12 +233,12 @@ Sua questão escolhida e resposta inicial:
 **Prepare-se:**
 
 - Tenha o board do GitHub Projects acessível
-- Releia os itens de backlog que a equipe levantou com o stakeholder na Semana 1
+- Releia os itens de backlog que a equipe levantou no primeiro contato com o stakeholder
 - Pense: quais itens estão vagos demais para entrar num sprint? Quais já têm clareza suficiente?
 
 ---
 
-## 9. Para a Semana 3 (Segunda-feira)
+## 9. Para [Requisitos funcionais, não funcionais e elicitação (REQ-01)](../req/REQ-01-requisitos-e-elicitacao.md)
 
 📖 **Leitura obrigatória:** Cap. 6, seções 6.1 e 6.2 (Requisitos Funcionais e Não Funcionais; Técnicas de Elicitação)
 

@@ -24,7 +24,7 @@ fontes:
 
 📖 _Engenharia de Software Moderna_ — Cap. 7, seções sobre Arquitetura em Camadas, MVC, Microsserviços e trade-offs arquiteturais
 
-Se você não leu antes de vir, não entre em pânico — mas leia antes da próxima aula.
+Se você não leu antes de vir, não entre em pânico — mas leia antes da aula [Documentação de arquitetura: C4 Model e UML complementar (ARQ-04)](ARQ-04-c4-uml-documentacao-arquitetura.md).
 
 ---
 
@@ -75,7 +75,7 @@ O Big Ball of Mud não é uma escolha — é o que acontece quando não há esco
 
 **Quando surge:** pressão de entrega alta, sem planejamento arquitetural, equipes que cresceram sem parar para refatorar.
 
-**Por que importa para o seu projeto:** é exatamente o que pode acontecer quando 4 pessoas codam em velocidade alta sem combinarem a estrutura antes. O diagrama C4 que vocês vão produzir na próxima aula é uma das ferramentas para evitar isso. Voltaremos a este anti-padrão no fechamento do arco.
+**Por que importa para o seu projeto:** é exatamente o que pode acontecer quando 4 pessoas codam em velocidade alta sem combinarem a estrutura antes. O diagrama C4 que vocês vão produzir na aula ARQ-04 é uma das ferramentas para evitar isso. Voltaremos a este anti-padrão no fechamento do arco.
 
 ```
 Você já viu algo parecido com Big Ball of Mud em algum código que escreveu ou viu?
@@ -114,7 +114,7 @@ Estilos arquiteturais são estruturas reconhecíveis que encapsulam um conjunto 
 
 ### 3.1 Arquitetura em Camadas (aprofundamento)
 
-Você já trabalhou com isso na Semana 6: Apresentação → Negócio → Persistência. É o estilo da estrutura de pastas do Compasso (e do seu projeto): `routes` → `controllers` → `services` → `repositories`.
+Você já trabalhou com isso em [Introdução ao design e à arquitetura de software (ARQ-01)](ARQ-01-introducao-arquitetura-web.md) e [O que são APIs + princípios de design (ARQ-02)](ARQ-02-apis-principios-design.md): Apresentação → Negócio → Persistência. É o estilo da estrutura de pastas do Compasso (e do seu projeto): `routes` → `controllers` → `services` → `repositories`.
 
 **O conceito-chave:** camadas fechadas vs. camadas abertas. Uma camada **fechada** exige que todas as requisições passem por ela. Uma camada **aberta** permite que uma requisição "pule" para a camada abaixo diretamente.
 
@@ -160,7 +160,7 @@ SOA organiza o sistema em **serviços independentes** coordenados por um orquest
 
 ### Pausa de vocabulário: mesma palavra, significados diferentes
 
-A palavra **service** já apareceu em três sentidos, e *component* e *contêiner* vão confundir você na próxima aula.
+A palavra **service** já apareceu em três sentidos, e *component* e *contêiner* vão confundir você na aula ARQ-04.
 
 | Palavra | Contexto | O que significa |
 |---------|----------|-----------------|
@@ -186,7 +186,7 @@ Uma aplicação composta por serviços **pequenos e autônomos**, cada um execut
 
 **Princípio central:** cada microsserviço tem seu próprio banco de dados, sua própria equipe, seu próprio ciclo de deploy.
 
-**Bounded Context (só a intuição, por ora):** cada serviço tem o seu próprio modelo e os seus próprios dados, e os serviços não compartilham estado diretamente: comunicam-se por APIs ou eventos. Exemplo: num e-commerce, o Serviço de Pedidos não acessa diretamente o banco do Serviço de Pagamentos. O conceito vem do Domain-Driven Design (DDD) e será aprofundado na **Semana 11**.
+**Bounded Context (só a intuição, por ora):** cada serviço tem o seu próprio modelo e os seus próprios dados, e os serviços não compartilham estado diretamente: comunicam-se por APIs ou eventos. Exemplo: num e-commerce, o Serviço de Pedidos não acessa diretamente o banco do Serviço de Pagamentos. O conceito vem do Domain-Driven Design (DDD) e será aprofundado na **[Impacto das decisões de design na qualidade (ARQ-05)](ARQ-05-impacto-design-na-qualidade.md)**.
 
 **Forças:** escalabilidade independente por serviço, times autônomos, deploy isolado, tecnologias heterogêneas
 **Fraquezas:** complexidade operacional enorme, consistência de dados distribuída difícil, latência de rede em cada chamada, debugging complexo
@@ -283,7 +283,7 @@ Escolhemos monolito modular para o Compasso. **Por quê?** A Segunda Lei da Arqu
 
 > **Por que é mais importante do que como.**
 
-Um arquiteto consegue olhar um sistema e ver *como* ele é estruturado, mas dificilmente explica *por que* certas escolhas foram feitas. É para isso que serve o **ADR** (formato Nygard, visto na aula anterior): o Contexto e a Decisão registram o porquê.
+Um arquiteto consegue olhar um sistema e ver *como* ele é estruturado, mas dificilmente explica *por que* certas escolhas foram feitas. É para isso que serve o **ADR** (formato Nygard, visto anteriormente): o Contexto e a Decisão registram o porquê.
 
 ```
 # ADR-002: Usar monolito modular
@@ -329,7 +329,7 @@ O ADR registra o **porquê** das decisões. O **C4 Model** desenha o **quê** e 
 
 ### 6.1 Suas pastas já são um diagrama C4
 
-A estrutura de pastas que você já usa no backend é, na prática, o que o C4 chama de **nível 3**. Na próxima aula, cada bloco ganha nome e nível.
+A estrutura de pastas que você já usa no backend é, na prática, o que o C4 chama de **nível 3**. Na aula ARQ-04, cada bloco ganha nome e nível.
 
 ```mermaid
 flowchart LR
@@ -406,7 +406,7 @@ Esta não tem resposta certa. É uma pergunta para levar para a reunião de equi
 
 ---
 
-## 9. Para a próxima aula
+## 9. Para a aula ARQ-04
 
 📖 **Leitura obrigatória:** Garcia, Cap. 14, seções 14.3.1–14.3.3 (Estrutura hierárquica do C4 Model) e seção 14.4 (C4 vs UML)
 

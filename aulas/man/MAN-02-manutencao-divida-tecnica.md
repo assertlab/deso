@@ -217,9 +217,9 @@ Sua resposta inicial:
 
 ---
 
-## 10. Para a próxima aula (Quinta-feira)
+## 10. Para o laboratório
 
-**Na quinta:**
+**No laboratório:**
 
 - Bloco 1 (2h): exercício de refactoring em 5 passos progressivos com testes verdes — venha com o repositório clonado e o ambiente configurado
 - Bloco 2 (2h): refatorações no projeto real + features complementares do Sprint 3

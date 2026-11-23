@@ -77,7 +77,7 @@ O README é o primeiro e muitas vezes único documento que um novo desenvolvedor
 
 **O que um README não deve ser:**
 
-- Um histórico de desenvolvimento ("na Semana 6 fizemos X, depois mudamos para Y")
+- Um histórico de desenvolvimento ("no Sprint 1 fizemos X, depois mudamos para Y")
 - Uma lista de intenções não implementadas
 - Uma cópia do plano de ensino
 
@@ -130,7 +130,7 @@ Regra prática: se o código precisa de comentário para ser entendido, primeiro
 
 ### 3.4 Diagramas — o estado atual, não o estado planejado
 
-Os diagramas C4 que vocês produziram no semestre precisam refletir como o sistema **está hoje**, não como foi planejado na Semana 7. Antes da entrega, verifiquem:
+Os diagramas C4 que vocês produziram no semestre precisam refletir como o sistema **está hoje**, não como foi planejado no Sprint 1. Antes da entrega, verifiquem:
 
 - O diagrama de contexto ainda representa os usuários e sistemas externos corretos?
 - O diagrama de container mostra os serviços que realmente existem?
@@ -235,7 +235,7 @@ Anote aqui:
 
 ## 5. Checklist de entrega — documentação
 ```
-Use este checklist antes da quinta-feira:
+Use este checklist antes do laboratório:
 
 **README**
 - [ ] Descrição do projeto em 2–3 linhas (problema + solução + organização parceira)

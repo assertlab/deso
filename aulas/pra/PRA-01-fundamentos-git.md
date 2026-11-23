@@ -19,7 +19,7 @@ fontes: []
 
 📖 _Engenharia de Software em Dimensões_ — Cap. 3, seções 3.1, 3.2 e 3.3
 
-Se você não leu antes de vir, tudo bem — mas leia antes da próxima aula.
+Se você não leu antes de vir, tudo bem — mas leia antes da aula seguinte.
 
 ---
 
@@ -137,7 +137,7 @@ O commit é a operação central do Git. Cada commit registra um conjunto de mud
 |`mais mudanças`|`feat: adiciona endpoint de listagem de projetos`|
 |`arrumei`|`refactor: extrai função de cálculo para módulo separado`|
 
-O padrão `tipo: descrição` é chamado **Conventional Commits**. Você vai praticar isso na quinta-feira.
+O padrão `tipo: descrição` é chamado **Conventional Commits**. Você vai praticar isso no laboratório.
 
 ### Branches — linhas paralelas de desenvolvimento
 
@@ -185,7 +185,7 @@ Um repositório Git bem mantido não é apenas backup — é **rastreabilidade**
 - Voltar para qualquer estado anterior do projeto
 - Identificar em qual commit um bug foi introduzido
 
-**No seu projeto de extensão**, esse histórico vai ser parte da entrega. Mais importante: você vai precisar dele quando, na Semana 10, precisar entender por que tomou uma decisão na Semana 6.
+**No seu projeto de extensão**, esse histórico vai ser parte da entrega. Mais importante: você vai precisar dele quando, semanas depois, precisar entender por que tomou uma decisão no início do projeto.
 
 **Anote aqui** — cite um cenário do seu projeto onde um histórico bem documentado seria especialmente valioso:
 
@@ -224,7 +224,7 @@ Sua resposta inicial:
 
 ---
 
-## 9. Para a próxima aula (Terça-feira)
+## 9. Para a aula seguinte
 
 📖 **Leitura obrigatória:** Cap. 3, seções 3.4.1 a 3.4.6
 

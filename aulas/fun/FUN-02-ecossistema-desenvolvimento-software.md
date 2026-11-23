@@ -78,7 +78,7 @@ Este semestre é incomum: cada equipe de 4–5 pessoas vai cobrir quase todos os
 
 ## 2. Como o semestre se organiza: ciclos ágeis por sprints
 
-O projeto que você vai desenvolver este semestre é conduzido em **ciclos ágeis baseados em sprints** — ciclos curtos e incrementais, no espírito das metodologias ágeis que você vai estudar já na Semana 2. Em vez de planejar tudo no início e construir de uma vez, a equipe descobre, projeta, constrói e valida em ciclos sucessivos, com feedback real do parceiro a cada etapa.
+O projeto que você vai desenvolver este semestre é conduzido em **ciclos ágeis baseados em sprints** — ciclos curtos e incrementais, no espírito das metodologias ágeis que você vai estudar em [Metodologias ágeis: Scrum, Kanban e escolha do processo (PRO-02)](../pro/PRO-02-scrum-kanban-escolha-processo.md). Em vez de planejar tudo no início e construir de uma vez, a equipe descobre, projeta, constrói e valida em ciclos sucessivos, com feedback real do parceiro a cada etapa.
 
 O semestre percorre três grandes fases:
 
@@ -181,11 +181,11 @@ A composição das equipes e a alocação dos stakeholders está em → [equipes
 
 ---
 
-## 8. Para a próxima aula (Quinta-feira)
+## 8. Para o laboratório
 
 📖 **Leia antes da aula:** [Roteiro para o 1º Contato com o Stakeholder](../../projeto/roteiro-primeiro-contato.md)
 
-**Na quinta você vai:**
+**No laboratório você vai:**
 - Participar de um workshop ágil: como um processo de trabalho ajuda uma equipe a colaborar
 - Configurar o quadro Kanban da equipe (GitHub Projects)
 - Ter o primeiro encontro com o stakeholder do seu projeto para construir o backlog inicial

@@ -19,9 +19,9 @@ fontes:
 
 ## Leitura Prévia
 
-📖 _Engenharia de Software em Dimensões_ — Cap. 6, seções 6.1–6.2 (elicitação, vieses cognitivos) — revisão da Semana 3 📖 _Engenharia de Software Moderna_ (Valente) — Cap. 3 (MVP, escopo, personas)
+📖 _Engenharia de Software em Dimensões_ — Cap. 6, seções 6.1–6.2 (elicitação, vieses cognitivos) — revisão de [Requisitos funcionais, não funcionais e elicitação (REQ-01)](REQ-01-requisitos-e-elicitacao.md) e [User Stories, backlog e priorização formal (REQ-02)](REQ-02-user-stories-backlog-priorizacao.md) 📖 _Engenharia de Software Moderna_ (Valente) — Cap. 3 (MVP, escopo, personas)
 
-**Traga para a aula:** seu material da Semana 3 e um notebook com acesso a um assistente de IA (Claude ou equivalente).
+**Traga para a aula:** seu material de REQ-01 e REQ-02 e um notebook com acesso a um assistente de IA (Claude ou equivalente).
 
 > ⚠️ **Regra de ouro desta aula:** a IA ajuda a **explorar e estruturar** o espaço do problema — mas o **recorte do escopo** (o que fica dentro e o que fica fora do MVP) é decisão da equipe, defendida com argumento. A IA amplia sua visão; ela não decide o produto por você.
 
@@ -35,7 +35,7 @@ Ao final desta aula, você deve ser capaz de:
 - Usar IA para **explorar o espaço do problema** — personas, cenários e o problema por trás do problema — sem se ancorar na primeira ideia
 - Construir um **Canvas de Visão enxuto** assistido por IA (problema, personas, proposta de valor)
 - Definir a **fronteira do MVP** (dentro/fora) com justificativa — o passo que não se terceiriza
-- Iniciar a **instrução de projeto** da equipe, que será completada na aula de terça
+- Iniciar a **instrução de projeto** da equipe, que será completada na aula de [Engenharia de requisitos assistida por IA (REQ-04)](REQ-04-requisitos-assistidos-ia.md)
 
 ---
 
@@ -174,17 +174,17 @@ Ao final da aula, sua equipe deve ter:
 2. ✅ **Fronteira do MVP** (dentro/fora) com justificativa por item
 3. ✅ **Esboço inicial da instrução de projeto** (contexto do produto)
 
-> 💾 Guarde esses três artefatos: eles são o **insumo da aula de terça**, onde viram o backlog.
+> 💾 Guarde esses três artefatos: eles são o **insumo da aula de REQ-04**, onde viram o backlog.
 
 ---
 
-## 7. Para a próxima aula (Terça-feira)
+## 7. Para a aula REQ-04
 
 Amanhã pegamos o Canvas de Visão e a fronteira do MVP definidos hoje e os traduzimos em um **backlog de histórias de usuário** — com INVEST, Gherkin e priorização — tudo assistido por IA.
 
 **Traga:** os três entregáveis de hoje e o mesmo acesso ao assistente de IA.
 
-> 🔎 A tarefa de transferência para o **projeto real** virá na terça. Adianto o espírito dela: como o escopo do seu projeto real **já foi aprovado pelo stakeholder** (Semana 2), você não vai recriá-lo — vai **auditá-lo e refiná-lo** com o processo que treinou aqui.
+> 🔎 A tarefa de transferência para o **projeto real** virá em REQ-04. Adianto o espírito dela: como o escopo do seu projeto real **já foi aprovado pelo stakeholder** (no Sprint 0), você não vai recriá-lo — vai **auditá-lo e refiná-lo** com o processo que treinou aqui.
 
 ---
 

@@ -23,7 +23,7 @@ fontes:
 
 📖 _Engenharia de Software Moderna_ — Cap. 9 (seções: Catálogo de Refactorings; Prática de Refactoring; Refactorings Automatizados)
 
-Se você não leu antes de vir, tudo bem — mas leia antes da próxima aula. A terça pressupõe que você leu as duas.
+Se você não leu antes de vir, tudo bem — mas leia antes da aula [Manutenção, evolução e dívida técnica (MAN-02)](MAN-02-manutencao-divida-tecnica.md). MAN-02 pressupõe que você leu as duas.
 
 ---
 
@@ -189,7 +189,7 @@ O Cap. 19.3.1 do Garcia apresenta a **Regra do Escoteiro** como uma prática de 
 
 Na prática, isso significa: quando você vai trabalhar em uma funcionalidade nova, aproveita para melhorar um pouco o código ao redor — renomeia uma variável confusa, extrai uma função muito longa. Não é um projeto separado de "limpeza". É um hábito.
 
-O risco do oposto — acumular sempre para "limpar depois" — tem nome: **dívida técnica**. Vamos falar mais sobre ela na terça-feira.
+O risco do oposto — acumular sempre para "limpar depois" — tem nome: **dívida técnica**. Vamos falar mais sobre ela em MAN-02.
 
 ---
 
@@ -207,13 +207,13 @@ Sua resposta inicial:
 
 ---
 
-## 8. Para a próxima aula (Terça-feira)
+## 8. Para a aula MAN-02
 
 📖 **Leitura obrigatória:**
 - Garcia — Cap. 19, seções 19.1 (Evolução histórica da manutenção) e 19.4 (Documentação e gerenciamento de conhecimento)
 - Valente — Cap. 9, seção Code Smells (relação com dívida técnica e manutenção)
 
-**Traga para a terça:** uma análise honesta de um trecho do código do projeto de vocês onde a dívida técnica é mais visível. Não precisa ser nada formal — uma observação, um link para o commit, ou uma descrição do que incomoda.
+**Traga para MAN-02:** uma análise honesta de um trecho do código do projeto de vocês onde a dívida técnica é mais visível. Não precisa ser nada formal — uma observação, um link para o commit, ou uma descrição do que incomoda.
 
 ---
 

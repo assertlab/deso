@@ -307,9 +307,9 @@ console.error('[routes/users] Falha no GET /users/:id', {
 
 ---
 
-## 8. Preparação para o Sprint Review (quinta-feira)
+## 8. Preparação para o Sprint Review (laboratório)
 
-A Sprint 3 Review acontece quinta-feira. O stakeholder vai ver o produto. A aula de amanhã (quinta) começa com 2h de desenvolvimento final antes da review.
+A Sprint 3 Review acontece no laboratório. O stakeholder vai ver o produto. O laboratório começa com 2h de desenvolvimento final antes da review.
 
 Use este checklist para garantir que a demo não vai travar:
 

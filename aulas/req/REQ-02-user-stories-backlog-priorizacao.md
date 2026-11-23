@@ -283,7 +283,7 @@ MVP (Produto Mínimo Viável) é o menor conjunto de funcionalidades que entrega
 - Stories **Could Have** → backlog futuro, se houver tempo
 - Stories **Won't Have** → documentar e comunicar ao stakeholder
 
-**Pergunta para levar para a quinta-feira:**
+**Pergunta para levar para o laboratório:**
 
 > _"Se vocês tivessem que apresentar algo funcionando para o stakeholder na próxima semana, o que precisaria existir para que ele ficasse satisfeito?"_
 
@@ -301,7 +301,7 @@ Sua perspectiva antes do debate:
 
 ---
 
-## 11. Para a quinta-feira
+## 11. Para o laboratório
 
 **Tragam para a aula:**
 
@@ -310,7 +310,7 @@ Sua perspectiva antes do debate:
 - [ ] Canvas de Visão do Projeto preenchido (ao menos um rascunho)
 - [ ] Protótipo hi-fi refinado para apresentar ao stakeholder
 
-**O que vai acontecer na quinta:**
+**O que vai acontecer no laboratório:**
 
 - Bloco 1 (2h): formalizar tudo — converter backlog informal em stories, preencher Canvas de Visão, definir MVP
 - Bloco 2 (2h): sessão com o stakeholder — apresentar protótipo + backlog + MVP para aprovação

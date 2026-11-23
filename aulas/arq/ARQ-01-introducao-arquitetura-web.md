@@ -23,7 +23,7 @@ fontes:
 
 📖 _Engenharia de Software Moderna_ — Cap. 7, seções iniciais (Arquitetura em Camadas e MVC)
 
-Se você não leu antes de vir, leia antes da próxima aula — o conteúdo de terça pressupõe este.
+Se você não leu antes de vir, leia antes da aula [O que são APIs + princípios de design (ARQ-02)](ARQ-02-apis-principios-design.md) — o conteúdo de ARQ-02 pressupõe este.
 
 ---
 
@@ -351,11 +351,11 @@ Sua reflexão (escreva ao final da aula, não antes):
 
 ---
 
-## 9. Para a próxima aula
+## 9. Para a aula ARQ-02
 
 📖 **Leitura:** Cap. 14, seções 14.1.1–14.1.2 (continuação, se ainda não terminou) + _Engenharia de Software Moderna_, Cap. 5 (Princípios de Projeto: Coesão, Acoplamento, Ocultamento de Informação)
 
-**Traga:** dois trechos do código do seu projeto — um que você acha que está bem organizado e um que te incomoda mas você não sabe exatamente por quê. Terça a gente vai dar nome ao que você está sentindo.
+**Traga:** dois trechos do código do seu projeto — um que você acha que está bem organizado e um que te incomoda mas você não sabe exatamente por quê. ARQ-02 a gente vai dar nome ao que você está sentindo.
 
 ---
 
