@@ -187,4 +187,4 @@ Sua posição:
 
 ---
 
-_CIN0136 — Desenvolvimento de Software | CIn-UFPE | 2026.1_ _Referência: Garcia, V. C. Engenharia de Software em Dimensões. ASSERT Lab, 2025. Cap. 8, seções 8.1.1–8.1.8._
+_CIN0136 — Desenvolvimento de Software | CIn-UFPE_ _Referência: Garcia, V. C. Engenharia de Software em Dimensões. ASSERT Lab, 2025. Cap. 8, seções 8.1.1–8.1.8._
