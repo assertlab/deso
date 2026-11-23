@@ -231,7 +231,7 @@ Escolha **três decisões** da trajetória do projeto — podem ser técnicas, d
 
 ## 5. O Sprint 4 Review está chegando
 
-Na quinta-feira (11/06), vocês apresentam o MVP final ao stakeholder. É o último momento formal de feedback antes da entrega.
+Na quinta-feira, vocês apresentam o MVP final ao stakeholder. É o último momento formal de feedback antes da entrega.
 
 **Checklist de preparação — avalie o estado atual do projeto:**
 
@@ -271,7 +271,7 @@ Sua resposta:
 
 ## 7. Para a próxima aula (Terça-feira)
 
-✏️ **PROVA 2 — 09/06/2026 | 17:00–18:40 | Sala E132**
+✏️ **PROVA 2**
 
 Conteúdo: **Semanas 8 a 12**
 

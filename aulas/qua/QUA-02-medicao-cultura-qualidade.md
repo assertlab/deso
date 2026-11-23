@@ -154,7 +154,7 @@ O tema de qualidade abre um arco que vai se desdobrar nas próximas semanas:
 
 |Semana|Como a qualidade ganha corpo|
 |---|---|
-|**5 (quinta, 09/04)**|Definição dos atributos prioritários + Definition of Done + início do Sprint 1|
+|**5 (quinta)**|Definição dos atributos prioritários + Definition of Done + início do Sprint 1|
 |**6**|Design e Arquitetura — manutenibilidade ganha forma com princípios de organização do código|
 |**8**|Lab de Testes com Vitest — testes automatizados como ferramenta de qualidade|
 |**9**|Testes de aceitação + BDD — os cenários Gherkin da Semana 4 viram testes executáveis|
@@ -175,11 +175,9 @@ Sua posição:
 
 ---
 
-## 8. Para quinta-feira (09/04 — quinta da Semana 5, deslocada)
+## 8. Para quinta-feira
 
-⚠️ A quinta-feira desta semana é **Quinta-feira Santa (02/04)** — sem aula. A aula prática acontece em **09/04**.
-
-**Na quinta-feira 09/04 você vai:**
+**Na quinta-feira você vai:**
 
 - Bloco 1 (2h): Definir os atributos de qualidade prioritários do projeto + revisar critérios Gherkin + definir o Definition of Done da equipe
 - Bloco 2 (2h): Início do desenvolvimento do Sprint 1 — primeiras features do backlog
