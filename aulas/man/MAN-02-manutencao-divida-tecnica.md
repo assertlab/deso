@@ -9,11 +9,11 @@ fontes:
   - "Valente, Engenharia de Software Moderna — Cap. 9 — Refactoring: Catálogo, code smells, prática"
 ---
 
-# Semana 10 — Terça-feira
+# MAN-02 — Material do aluno
 
 ## Manutenção, evolução e dívida técnica
 
-**CIN0136: Desenvolvimento de Software | CIn-UFPE |** **E132 | 17:00–18:40**
+**CIN0136: Desenvolvimento de Software | CIn-UFPE**
 
 ---
 

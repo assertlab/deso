@@ -9,7 +9,7 @@ fontes:
   - "Valente, Engenharia de Software Moderna — Cap. 1 — Introdução: Contexto histórico, panorama da ES"
 ---
 
-# Semana 1 — Terça-feira
+# FUN-02 — Material do aluno
 ## Ecossistema do desenvolvimento de software
 
 **CIN0136: Desenvolvimento de Software · CIn-UFPE**

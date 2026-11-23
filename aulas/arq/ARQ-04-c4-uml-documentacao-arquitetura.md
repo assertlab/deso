@@ -9,11 +9,11 @@ fontes:
   - "Valente, Engenharia de Software Moderna — Cap. 5 — Princípios de Projeto: Coesão, acoplamento, SOLID; Cap. 7 — Arquitetura: Camadas, MVC, trade-offs. Apêndice/seções sobre UML (Classe, Sequência)"
 ---
 
-# Semana 7 — Terça-feira
+# ARQ-04 — Material do aluno
 
 ## C4 Model: desenhando a arquitetura do projeto real
 
-**CIN0136: Desenvolvimento de Software | CIn-UFPE |** **E132 | 17:00–18:40**
+**CIN0136: Desenvolvimento de Software | CIn-UFPE**
 
 ---
 

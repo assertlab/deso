@@ -9,11 +9,11 @@ fontes:
   - "Valente, Engenharia de Software Moderna — Cap. 8 — Testes: Unidade, integração, sistema, cobertura, TDD"
 ---
 
-# Semana 9 — Terça-feira
+# TES-02 — Material do aluno
 
 ## Testes de aceitação + BDD e Gherkin como especificação executável
 
-**CIN0136: Desenvolvimento de Software | CIn-UFPE |** **E132 | 17:00–18:40**
+**CIN0136: Desenvolvimento de Software | CIn-UFPE**
 
 ---
 

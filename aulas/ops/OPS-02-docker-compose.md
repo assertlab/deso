@@ -7,11 +7,11 @@ status: ativo
 fontes: []
 ---
 
-# Semana 14 — Terça-feira
+# OPS-02 — Material do aluno
 
 ## Orquestrando serviços com Docker Compose
 
-**CIN0136: Desenvolvimento de Software | CIn-UFPE |** **E132 | 17:00–18:40**
+**CIN0136: Desenvolvimento de Software | CIn-UFPE**
 
 ---
 

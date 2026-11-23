@@ -9,11 +9,11 @@ fontes:
   - "Valente, Engenharia de Software Moderna — Cap. 7 — Arquitetura: Camadas, MVC, Microsserviços, trade-offs arquiteturais"
 ---
 
-# Semana 7 — Segunda-feira
+# ARQ-03 — Material do aluno
 
 ## Estilos Arquiteturais: como as grandes decisões moldam o sistema
 
-**CIN0136: Desenvolvimento de Software | CIn-UFPE |** **E132 | 18:50–20:30**
+**CIN0136: Desenvolvimento de Software | CIn-UFPE**
 
 ---
 

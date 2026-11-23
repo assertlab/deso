@@ -9,11 +9,11 @@ fontes:
   - "Valente, Engenharia de Software Moderna — Cap. 3 — Requisitos: Histórias de Usuário, MVP, priorização"
 ---
 
-# Semana 3 — Terça-feira
+# REQ-02 — Material do aluno
 
 ## User Stories, backlog e priorização formal
 
-**CIN0136: Desenvolvimento de Software | CIn-UFPE |**  **E132 | 17:00–18:50**
+**CIN0136: Desenvolvimento de Software | CIn-UFPE**
 
 ---
 

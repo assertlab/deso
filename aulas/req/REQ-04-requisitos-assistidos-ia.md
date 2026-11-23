@@ -9,11 +9,11 @@ fontes:
   - "Valente, Engenharia de Software Moderna — Cap. 3 — Requisitos: Histórias de Usuário, critérios de aceitação, priorização"
 ---
 
-# Semana 4 — Terça-feira
+# REQ-04 — Material do aluno
 
 ## Engenharia de Requisitos Assistida por IA — Lab prático (caso PetFood)
 
-**CIN0136: Desenvolvimento de Software | CIn-UFPE |** **E132 | 17:00–18:40**
+**CIN0136: Desenvolvimento de Software | CIn-UFPE**
 
 ---
 

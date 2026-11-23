@@ -9,11 +9,11 @@ fontes:
   - "Valente, Engenharia de Software Moderna — Cap. 9 — Refactoring: Catálogo, code smells, prática Cap. 10 — Dev: Ops: Controle de versões, integração contínua"
 ---
 
-# Semana 12 — Segunda-feira
+# PRA-02 — Material do aluno
 
 ## Code Review como prática profissional (revisitado)
 
-**CIN0136: Desenvolvimento de Software | CIn-UFPE |** **E132 | 18:50–20:30**
+**CIN0136: Desenvolvimento de Software | CIn-UFPE**
 
 ---
 

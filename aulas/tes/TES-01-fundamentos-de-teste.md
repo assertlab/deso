@@ -9,11 +9,11 @@ fontes:
   - "Valente, Engenharia de Software Moderna — Cap. 8 — Testes: Unidade, integração, sistema, cobertura, TDD"
 ---
 
-# Semana 9 — Segunda-feira
+# TES-01 — Material do aluno
 
 ## Por que testar? Tipos de teste, pirâmide e cobertura
 
-**CIN0136: Desenvolvimento de Software | CIn-UFPE |** **E132 | 18:50–20:30**
+**CIN0136: Desenvolvimento de Software | CIn-UFPE**
 
 ---
 

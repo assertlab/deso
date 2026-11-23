@@ -9,11 +9,11 @@ fontes:
   - "Valente, Engenharia de Software Moderna — Cap. 3 — Requisitos: MVP, definição de escopo, personas e proposta de valor"
 ---
 
-# Semana 4 — Segunda-feira
+# REQ-03 — Material do aluno
 
 ## Escopo do Produto Assistido por IA — Lab prático (caso PetFood)
 
-**CIN0136: Desenvolvimento de Software | CIn-UFPE |** **E132 | 18:50–20:30**
+**CIN0136: Desenvolvimento de Software | CIn-UFPE**
 
 ---
 

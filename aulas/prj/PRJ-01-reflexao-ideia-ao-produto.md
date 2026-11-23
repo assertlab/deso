@@ -7,11 +7,11 @@ status: ativo
 fontes: []
 ---
 
-# Semana 13 — Segunda-feira
+# PRJ-01 — Material do aluno
 
 ## Reflexão: da ideia ao produto
 
-**CIN0136: Desenvolvimento de Software | CIn-UFPE |** **E132 | 18:50–20:30**
+**CIN0136: Desenvolvimento de Software | CIn-UFPE**
 
 ---
 

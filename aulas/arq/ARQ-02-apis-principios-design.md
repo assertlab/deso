@@ -9,11 +9,11 @@ fontes:
   - "Valente, Engenharia de Software Moderna — Cap. 5 — Princípios de Projeto: Integridade Conceitual, Ocultamento de Informação, Coesão, Acoplamento"
 ---
 
-# Semana 6 — Terça-feira
+# ARQ-02 — Material do aluno
 
 ## O que são APIs + Princípios de design de software
 
-**CIN0136: Desenvolvimento de Software | CIn-UFPE |** **E132 | 17:00–18:40**
+**CIN0136: Desenvolvimento de Software | CIn-UFPE**
 
 ---
 

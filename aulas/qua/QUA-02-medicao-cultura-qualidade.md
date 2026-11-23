@@ -9,11 +9,11 @@ fontes:
   - "Valente, Engenharia de Software Moderna — Cap. 8 — Testes: por que qualidade importa; relação entre testes e qualidade"
 ---
 
-# Semana 5 — Terça-feira
+# QUA-02 — Material do aluno
 
 ## Medição de qualidade e cultura de qualidade contínua
 
-**CIN0136: Desenvolvimento de Software | CIn-UFPE |** **31/03/2026 | E132 | 17:00–18:40**
+**CIN0136: Desenvolvimento de Software | CIn-UFPE**
 
 ---
 

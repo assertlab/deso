@@ -7,11 +7,11 @@ status: ativo
 fontes: []
 ---
 
-# Semana 2 — Segunda-feira
+# PRA-01 — Material do aluno
 
 ## Por que versionar? Fundamentos de Git
 
-**CIN0136: Desenvolvimento de Software | CIn-UFPE |** **E132 | 17:00–18:40**
+**CIN0136: Desenvolvimento de Software | CIn-UFPE**
 
 ---
 

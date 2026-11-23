@@ -9,11 +9,11 @@ fontes:
   - "Valente, Engenharia de Software Moderna — Cap. 7 — Arquitetura: Camadas, MVC, trade-offs"
 ---
 
-# Semana 6 — Segunda-feira
+# ARQ-01 — Material do aluno
 
 ## Introdução ao Design e Projeto de Arquitetura de Software
 
-**CIN0136: Desenvolvimento de Software | CIn-UFPE |** **E132 | 18:50–20:30**
+**CIN0136: Desenvolvimento de Software | CIn-UFPE**
 
 ---
 

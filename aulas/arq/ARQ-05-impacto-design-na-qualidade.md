@@ -9,11 +9,11 @@ fontes:
   - "Valente, Engenharia de Software Moderna — Cap. 5 — Princípios de Projeto: Coesão, acoplamento, SOLID Cap. 7 — Arquitetura: Camadas, MVC, trade-offs"
 ---
 
-# Semana 11 — Segunda-feira
+# ARQ-05 — Material do aluno
 
 ## Impacto das decisões de design na qualidade
 
-**CIN0136: Desenvolvimento de Software | CIn-UFPE |** **E132 | 18:50–20:30**
+**CIN0136: Desenvolvimento de Software | CIn-UFPE**
 
 ---
 

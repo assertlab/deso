@@ -9,11 +9,11 @@ fontes:
   - "Valente, Engenharia de Software Moderna — Cap. 9 — Refactoring: Catálogo, code smells, prática Cap. 10 — Dev: Ops: Controle de versões, integração contínua"
 ---
 
-# Semana 12 — Terça-feira
+# PRA-03 — Material do aluno
 
 ## Documentação, README e preparação para entrega
 
-**CIN0136: Desenvolvimento de Software | CIn-UFPE |** **E132 | 17:00–18:40**
+**CIN0136: Desenvolvimento de Software | CIn-UFPE**
 
 ---
 

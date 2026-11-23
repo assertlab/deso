@@ -9,11 +9,11 @@ fontes:
   - "Valente, Engenharia de Software Moderna — Cap. 3 — Requisitos: Histórias de Usuário, MVP, priorização"
 ---
 
-# Semana 3 — Segunda-feira
+# REQ-01 — Material do aluno
 
 ## Requisitos funcionais, não funcionais e técnicas de elicitação
 
-**CIN0136: Desenvolvimento de Software | CIn-UFPE |**  **E132 | 18:50–20:30**
+**CIN0136: Desenvolvimento de Software | CIn-UFPE**
 
 ---
 

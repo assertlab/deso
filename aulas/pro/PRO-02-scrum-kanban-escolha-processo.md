@@ -9,11 +9,11 @@ fontes:
   - "Valente, Engenharia de Software Moderna — Cap. 2 — Processos: Manifesto Ágil, Scrum, Kanban"
 ---
 
-# Semana 2 — Terça-feira
+# PRO-02 — Material do aluno
 
 ## Metodologias ágeis: Scrum, Kanban e a escolha do processo
 
-**CIN0136: Desenvolvimento de Software | CIn-UFPE |** **E232 | 18:50–20:30**
+**CIN0136: Desenvolvimento de Software | CIn-UFPE**
 
 ---
 

@@ -9,11 +9,11 @@ fontes:
   - "Valente, Engenharia de Software Moderna — Cap. 5 — Princípios de Projeto: Coesão, acoplamento, SOLID Cap. 7 — Arquitetura: Camadas, MVC, trade-offs"
 ---
 
-# Semana 11 — Terça-feira
+# MAN-03 — Material do aluno
 
 ## Debugging, robustez e preparação para Sprint Review
 
-**CIN0136: Desenvolvimento de Software | CIn-UFPE |** **E132 | 17:00–18:40**
+**CIN0136: Desenvolvimento de Software | CIn-UFPE**
 
 ---
 

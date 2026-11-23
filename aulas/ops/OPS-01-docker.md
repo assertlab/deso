@@ -7,11 +7,11 @@ status: ativo
 fontes: []
 ---
 
-# Semana 14 — Segunda-feira
+# OPS-01 — Material do aluno
 
 ## Do código ao container: introdução ao Docker
 
-**CIN0136: Desenvolvimento de Software | CIn-UFPE |** **E132 | 18:50–20:30**
+**CIN0136: Desenvolvimento de Software | CIn-UFPE**
 
 ---
 
