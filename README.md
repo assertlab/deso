@@ -6,7 +6,7 @@
 
 **Professores:** Kiev Gama e Vinicius Cardoso Garcia
 
-**Horários:** Segunda 18:50–20:30 (E132) · Terça 17:00–18:40 (E132) · Quinta 17:00–20:30 (Grad04)
+**Encontros:** duas aulas teóricas e um laboratório por semana. Dias, horários e salas do semestre corrente: [semestres/2026-2/](semestres/2026-2/).
 
 ---
 
@@ -78,17 +78,7 @@ flowchart TB
 
 ## Visão do semestre
 
-O semestre percorre quatro fases, conduzidas como ciclos ágeis baseados em sprints:
-
-| Fase | Semanas | Foco |
-|------|---------|------|
-| **Sprint 0** — Descoberta e Preparação | 1–4 | Entender o problema, elicitar requisitos, prototipar, fechar escopo |
-| **Sprint Week** — Ponte (evento) | 5 | Primeiras features de forma autônoma; qualidade como postura |
-| **Sprint 1** — Arquitetura e primeiras entregas | 6–7 | Design, arquitetura, C4, UML e ADR · Sprint 1 Review |
-| **Sprint 2** — Features core do MVP | 8–9 | Testes (Vitest e Playwright), BDD · Sprint 2 Review |
-| **Sprint 3** — Qualidade e evolução | 10–11 | Refactoring, manutenção, dívida técnica · Sprint 3 Review |
-| **Sprint 4** — Estabilização e entrega | 12–13 | Code review avançado, documentação, containerização · Sprint 4 Review |
-| **Encerramento** — Entrega e Reflexão | 14–16 | Entrega formal ao stakeholder, apresentações, provas |
+Calendário, datas e sequência do semestre corrente: [semestres/2026-2/](semestres/2026-2/).
 
 > Cada sprint de construção encerra com uma **Sprint Review** com o stakeholder. As datas exatas de reviews, provas e entregas estão na planilha de plano de aulas do semestre corrente.
 
@@ -183,12 +173,12 @@ Para seguir o semestre, comece por [`semestres/2026-2/`](semestres/2026-2/). Par
 
 ### Exercícios escolares (provas aplicadas)
 - ✏️ [Exercícios Escolares + espelhos de correção](exercicios-escolares/) · material de estudo e banco de questões comentadas
-- [EE1 — 2026.2](exercicios-escolares/2026-2/EE1/) · Semanas 1–7 · prova (tipos A–D) + espelho
-- [EE2 — 2026.2](exercicios-escolares/2026-2/EE2/) · Todo o conteúdo do semestre · prova (tipos A–D) + espelho
-- [Segunda chamada — 2026.2](exercicios-escolares/2026-2/SegundaChamada/) · Todo o conteúdo do semestre · prova (versão única, questões do EE1 e do EE2) + espelho
+- [EE1 — 2026.2](exercicios-escolares/2026-2/EE1/) · prova (tipos A–D) + espelho
+- [EE2 — 2026.2](exercicios-escolares/2026-2/EE2/) · prova (tipos A–D) + espelho
+- [Segunda chamada — 2026.2](exercicios-escolares/2026-2/SegundaChamada/) · prova (versão única, questões do EE1 e do EE2) + espelho
 
 ### Materiais por semana
-- 📅 [Calendário 2026.2](semestres/2026-2/) · semana, data e aula de cada encontro, com links para o material
+- 📅 [Calendário do semestre corrente](semestres/2026-2/) · semana, data e aula de cada encontro, com links para o material
 - 📚 [Aulas por área](aulas/) · conteúdo por ID, independente de semestre
 
 > Escopo e data de cada prova estão no [plano semanal do semestre](semestres/2026-2/plano-semanal.md#provas). Estrutura e pesos: [docs/avaliacao.md](docs/avaliacao.md#3-provas--40-2--20).

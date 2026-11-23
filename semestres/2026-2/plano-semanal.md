@@ -189,4 +189,22 @@ Escopo e época das provas como estavam em `docs/avaliacao.md` (§3) e no plano 
 
 Plano de ensino, §1.5: "Duas provas escritas individuais (previstas para as Semanas 9 e 14; a semana pode mudar conforme o calendário, mas a Prova 1 cobre sempre as Semanas 1–7 e a Prova 2, todo o semestre)".
 
-**Registro 2026.2:** a Prova 1 (EE1) foi aplicada em 13/10/2026, cobrindo as Semanas 1–7. A Prova 2 (EE2) de 2026.2 cobriu o semestre inteiro.
+**Registro 2026.2:** a Prova 1 (EE1) foi aplicada em 13/10/2026, cobrindo as Semanas 1–7. A Prova 2 (EE2) foi aplicada em 17/11/2026, cobrindo todo o conteúdo do semestre. A segunda chamada foi aplicada em 01/12/2026, cobrindo todo o conteúdo do semestre (versão única, com questões do EE1 e do EE2). As provas finais não são publicadas.
+
+## Visão do semestre (README)
+
+Linha de horários e tabela movidas sem alteração do `README.md` da raiz:
+
+**Horários:** Segunda 18:50–20:30 (E132) · Terça 17:00–18:40 (E132) · Quinta 17:00–20:30 (Grad04)
+
+O semestre percorre quatro fases, conduzidas como ciclos ágeis baseados em sprints:
+
+| Fase | Semanas | Foco |
+|------|---------|------|
+| **Sprint 0** — Descoberta e Preparação | 1–4 | Entender o problema, elicitar requisitos, prototipar, fechar escopo |
+| **Sprint Week** — Ponte (evento) | 5 | Primeiras features de forma autônoma; qualidade como postura |
+| **Sprint 1** — Arquitetura e primeiras entregas | 6–7 | Design, arquitetura, C4, UML e ADR · Sprint 1 Review |
+| **Sprint 2** — Features core do MVP | 8–9 | Testes (Vitest e Playwright), BDD · Sprint 2 Review |
+| **Sprint 3** — Qualidade e evolução | 10–11 | Refactoring, manutenção, dívida técnica · Sprint 3 Review |
+| **Sprint 4** — Estabilização e entrega | 12–13 | Code review avançado, documentação, containerização · Sprint 4 Review |
+| **Encerramento** — Entrega e Reflexão | 14–16 | Entrega formal ao stakeholder, apresentações, provas |
