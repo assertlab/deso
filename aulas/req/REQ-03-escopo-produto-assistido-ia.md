@@ -150,7 +150,7 @@ Mantivemos ou mudamos a decisão? Por quê?
 
 ## 5. Semente da instrução de projeto
 
-Amanhã (terça) sua equipe vai gerar o backlog com apoio de IA — e para isso precisará de uma **instrução de projeto**: um bloco de contexto reutilizável que "ensina" o assistente a trabalhar do jeito da equipe. Ela **começa hoje**.
+Em REQ-04, sua equipe vai gerar o backlog com apoio de IA — e para isso precisará de uma **instrução de projeto**: um bloco de contexto reutilizável que "ensina" o assistente a trabalhar do jeito da equipe. Ela **começa hoje**.
 
 Registre as primeiras linhas com o que você já sabe:
 

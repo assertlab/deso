@@ -285,7 +285,7 @@ No laboratório vocês têm a **Sprint 2 Review com o stakeholder**. Prepare-se:
 - Na segunda metade (2h): **Sprint 2 Review** — demo ao stakeholder + feedback + retrospectiva
 - O **EI3 — Testes em JavaScript** será publicado após a Sprint Review (entrega até domingo)
 
-**Conexão com a demo:** os testes de aceitação que vocês escrevem hoje e implementam quinta são a rede de segurança para a demo. Se passam, vocês têm confiança para demonstrar. Se não passam, vocês sabem exatamente o que falta.
+**Conexão com a demo:** os testes de aceitação que vocês escrevem hoje e implementam no laboratório são a rede de segurança para a demo. Se passam, vocês têm confiança para demonstrar. Se não passam, vocês sabem exatamente o que falta.
 
 ---
 
