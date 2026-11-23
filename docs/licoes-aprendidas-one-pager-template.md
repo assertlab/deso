@@ -1,6 +1,6 @@
 # Lições Aprendidas — One-Pager Individual
 
-> **CIN0136 — Desenvolvimento de Software | 2026.1**
+> **CIN0136 — Desenvolvimento de Software**
 > Entrega individual • Sprint 4 • Prazo: conforme cronograma da disciplina
 
 ---

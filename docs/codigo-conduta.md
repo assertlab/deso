@@ -1,6 +1,6 @@
 # Código de Conduta e Ética
 
-**CIN0136: Desenvolvimento de Software · CIn-UFPE · 2026.1**
+**CIN0136: Desenvolvimento de Software · CIn-UFPE**
 **Professor:** Kiev Santos da Gama e Vinicius Cardoso Garcia
 
 ---
@@ -77,7 +77,7 @@ A avaliação por pares é um instrumento de aprendizagem e de responsabilidade 
 Antes de fazer o merge de qualquer código, pergunte: "Eu me orgulharia de mostrar isso em uma entrevista de emprego?" Se a resposta for não, refatore antes de subir.
 
 **5.2 Testes como responsabilidade**
-Código sem testes é uma promessa não verificada. A partir da Semana 8, nenhuma feature será considerada pronta sem pelo menos um teste. Isso não é burocracia — é o padrão mínimo de profissionalismo.
+Código sem testes é uma promessa não verificada. A partir do Sprint 2, nenhuma feature será considerada pronta sem pelo menos um teste. Isso não é burocracia — é o padrão mínimo de profissionalismo.
 
 **5.3 Documentação como cuidado com o próximo**
 README, comentários e decisões arquiteturais documentadas não são formalidades. São o cuidado que você tem com quem vai manter o código depois — incluindo você mesmo, seis meses no futuro.
@@ -118,4 +118,4 @@ Ao assinar abaixo, você declara que leu, compreendeu e concorda com os compromi
 
 ---
 
-*CIN0136 — Desenvolvimento de Software · CIn-UFPE · 2026.1*
+*CIN0136 — Desenvolvimento de Software · CIn-UFPE*
