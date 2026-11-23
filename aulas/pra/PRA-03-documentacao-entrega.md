@@ -293,11 +293,11 @@ Sua resposta inicial:
 
 ---
 
-## 8. Para a próxima aula (Quinta-feira)
+## 8. Para o laboratório
 
-Na quinta-feira, vocês vão realizar o code review cruzado entre equipes. Para isso, o repositório de vocês precisa estar revisável — e o README precisa ser a porta de entrada para quem nunca viu o projeto.
+No laboratório, vocês vão realizar o code review cruzado entre equipes. Para isso, o repositório de vocês precisa estar revisável — e o README precisa ser a porta de entrada para quem nunca viu o projeto.
 
-**Antes da quinta:**
+**Antes do laboratório:**
 
 - Aplique o checklist de documentação acima ao repositório
 - Garanta que os comandos do README funcionam numa máquina limpa (ou peça a um colega para testar)

@@ -92,7 +92,7 @@ Isso significa que a arquitetura não é uma decisão interna da equipe de desen
 
 ## 3. SOLID: princípios que viram problemas quando ignorados
 
-O Valente (Cap. 5) apresenta o SOLID como um conjunto de princípios que orientam decisões de design. Mas a forma mais útil de aprender SOLID agora — na semana 11 — é pelo avesso: reconhecer os problemas que surgem quando eles são violados.
+O Valente (Cap. 5) apresenta o SOLID como um conjunto de princípios que orientam decisões de design. Mas a forma mais útil de aprender SOLID agora — com o projeto em andamento — é pelo avesso: reconhecer os problemas que surgem quando eles são violados.
 
 ### O que cada princípio evita
 

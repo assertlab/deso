@@ -371,7 +371,7 @@ Responda:
 
 ```
 1. A estrutura de pastas do projeto está refletindo a arquitetura em camadas
-   planejada na Semana 6?
+   planejada no Sprint 1?
    
    Sim / Não / Parcialmente
 
