@@ -152,12 +152,12 @@ Sua reflexão:
 
 O tema de qualidade abre um arco que vai se desdobrar nas próximas semanas:
 
-|Semana|Como a qualidade ganha corpo|
+|Onde|Como a qualidade ganha corpo|
 |---|---|
-|**5 (quinta)**|Definição dos atributos prioritários + Definition of Done + início do Sprint 1|
-|**6**|Design e Arquitetura — manutenibilidade ganha forma com princípios de organização do código|
-|**8**|Lab de Testes com Vitest — testes automatizados como ferramenta de qualidade|
-|**9**|Testes de aceitação + BDD — os cenários Gherkin (REQ-04) viram testes executáveis|
+|**Laboratório de qualidade**|Definição dos atributos prioritários + Definition of Done + início do Sprint 1|
+|**[ARQ-01](../arq/ARQ-01-introducao-arquitetura-web.md) e [ARQ-02](../arq/ARQ-02-apis-principios-design.md)**|Design e Arquitetura — manutenibilidade ganha forma com princípios de organização do código|
+|**Laboratório de Vitest**|Lab de Testes com Vitest — testes automatizados como ferramenta de qualidade|
+|**[TES-02](../tes/TES-02-aceitacao-bdd-gherkin.md)**|Testes de aceitação + BDD — os cenários Gherkin (REQ-04) viram testes executáveis|
 
 Qualidade não é um tema de uma semana. É um tema que permeia o semestre inteiro.
 
