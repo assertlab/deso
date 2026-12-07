@@ -129,7 +129,7 @@ A equipe entrega ao parceiro: repositório com código, deploy funcional e READM
 
 **Uso.** As respostas vão só para o professor; a equipe não vê as notas individuais. Notas sem exemplo pesam menos, e notas extremas sem exemplo levam a uma conversa individual. O código de conduta (seção 4.4) pede honestidade: "nem por amizade nem por ressentimento".
 
-**Peso na nota:** ⚠️ *[A DEFINIR PELO PROFESSOR]*
+**Peso na nota.** A avaliação por pares gera um fator de 0,9 a 1,0, que multiplica a nota individual do projeto (componente 2). O padrão é 1,0. O fator só fica abaixo de 1,0 quando as notas recebidas pela pessoa são baixas e vêm com exemplos concretos, e sempre depois de uma conversa individual com o professor. O fator nunca aumenta a nota. O efeito máximo é de 6 pontos em 100 na nota final.
 
 ---
 
