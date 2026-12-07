@@ -47,12 +47,12 @@
 
 | Tema | Onde estudar |
 |------|--------------|
-| Testes, BDD e Playwright (Q1–Q2) | [Sem 9](../../../semanas/sem09/) |
-| Refactoring, manutenção e dívida técnica (Q3–Q4) | [Sem 10](../../../semanas/sem10/) |
-| Design e SOLID, debugging e evolução arquitetural (Q5–Q7) | [Sem 11](../../../semanas/sem11/) |
-| Code review e documentação (Q8–Q9) | [Sem 12](../../../semanas/sem12/) |
+| Testes, BDD e Playwright (Q1–Q2) | [Sem 9](../../../semestres/2026-2/semana-08.md) |
+| Refactoring, manutenção e dívida técnica (Q3–Q4) | [Sem 10](../../../semestres/2026-2/semana-10.md) |
+| Design e SOLID, debugging e evolução arquitetural (Q5–Q7) | [Sem 11](../../../semestres/2026-2/semana-11.md) |
+| Code review e documentação (Q8–Q9) | [Sem 12](../../../semestres/2026-2/semana-12.md) |
 | Integradora: uma feature de ponta a ponta (Q10) | [Materiais por semana](../../../README.md#materiais-por-semana) |
-| Docker e Docker Compose (Q11–Q12) | [Sem 14](../../../semanas/sem14/) |
+| Docker e Docker Compose (Q11–Q12) | [Sem 14](../../../semestres/2026-2/semana-13.md) |
 
 ---
 
