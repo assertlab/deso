@@ -12,7 +12,7 @@
 
 ## 1. Equivalências
 
-Os recursos do GitLab listados aqui existem no plano gratuito, que é o do GitLab do CIn.
+Os recursos do GitLab listados aqui existem no plano gratuito, que é o do GitLab do CIn. Os rótulos `pontos-N`, `mvp-…` e `moscow-…` são **convenção da disciplina**, não da documentação do GitLab: a documentação só confirma que rótulos existem no plano gratuito e que **Weight** e campos personalizados são pagos.
 
 | Conceito | GitHub | GitLab | Fonte (GitLab) |
 |---|---|---|---|
@@ -27,8 +27,8 @@ Os recursos do GitLab listados aqui existem no plano gratuito, que é o do GitLa
 | Resolver um conflito simples pela web | Botão **Resolve conflicts** no PR | Botão **Resolve conflicts** na aba **Overview** do MR (**Use ours**, **Use theirs** ou **Edit inline**) | [Merge conflicts](https://docs.gitlab.com/user/project/merge_requests/conflicts/) |
 | Quadro Kanban | GitHub Projects, modelo **Board** | **Plan → Issue boards** (ver a seção 2) | [Issue boards](https://docs.gitlab.com/user/project/issue_board/) |
 | Colunas do quadro | Opções do campo **Status** | Listas por rótulo (**New list**), mais as listas fixas **Open** e **Closed** | [Issue boards](https://docs.gitlab.com/user/project/issue_board/) |
-| Estimativa dos cartões | Campo numérico no projeto | Rótulos `pontos-1`, `pontos-2`, `pontos-3`, `pontos-5`, `pontos-8` (o campo **Weight** é pago) | [Labels](https://docs.gitlab.com/user/project/labels/), [Weight](https://docs.gitlab.com/user/work_items/weight/) |
-| Campo de seleção nos cartões (MVP, MoSCoW) | Campo do tipo seleção no projeto | Um rótulo por opção, com prefixo: `mvp-sim`, `mvp-nao`, `mvp-talvez`; `moscow-must`, `moscow-should`, `moscow-could`, `moscow-wont` (campos personalizados são pagos) | [Labels](https://docs.gitlab.com/user/project/labels/) |
+| Estimativa dos cartões | Campo numérico no projeto | Rótulos `pontos-1`, `pontos-2`, `pontos-3`, `pontos-5`, `pontos-8`, por convenção da disciplina (o campo **Weight** é pago) | [Labels](https://docs.gitlab.com/user/project/labels/), [Weight](https://docs.gitlab.com/user/work_items/weight/) |
+| Campo de seleção nos cartões (MVP, MoSCoW) | Campo do tipo seleção no projeto | Um rótulo por opção, com prefixo, por convenção da disciplina: `mvp-sim`, `mvp-nao`, `mvp-talvez`; `moscow-must`, `moscow-should`, `moscow-could`, `moscow-wont` (campos personalizados são pagos) | [Labels](https://docs.gitlab.com/user/project/labels/) |
 | Dar acesso ao repositório | **Settings → Collaborators** (numa organização, **Collaborators and teams**) → **Add people** | **Manage → Members → Invite members** | [Members of a project](https://docs.gitlab.com/user/project/members/) |
 | Papel que só lê, clona e comenta | **Read** (só em organizações) | **Reporter**: lê, clona e comenta no MR; não faz push nem abre MR | [Roles and permissions](https://docs.gitlab.com/user/permissions/) |
 | Papel que faz push nas branches de trabalho | **Write** | **Developer** | [Roles and permissions](https://docs.gitlab.com/user/permissions/) |
@@ -48,7 +48,7 @@ Os recursos do GitLab listados aqui existem no plano gratuito, que é o do GitLa
 
 No GitLab, cada cartão do quadro é uma *issue*, e cada coluna é uma lista ligada a um rótulo. Mover o cartão de coluna troca o rótulo.
 
-1. Em **Manage → Labels**, crie os rótulos das colunas: `Backlog`, `A fazer`, `Fazendo` e `Em revisão`. Crie também os rótulos de estimativa (`pontos-1`, `pontos-2`, `pontos-3`, `pontos-5`, `pontos-8`) e o rótulo `treino`, se a aula pedir. Os campos de seleção que as aulas pedem depois (MVP, MoSCoW) também viram rótulos, como na tabela acima.
+1. Em **Manage → Labels**, crie os rótulos das colunas: `Backlog`, `A fazer`, `Fazendo` e `Em revisão`. Crie também os rótulos de estimativa, convenção da disciplina (`pontos-1`, `pontos-2`, `pontos-3`, `pontos-5`, `pontos-8`) e o rótulo `treino`, se a aula pedir. Os campos de seleção que as aulas pedem depois (MVP, MoSCoW) também viram rótulos, como na tabela acima.
 2. Abra **Plan → Issue boards**. Para cada rótulo de coluna, use **New list** e escolha o rótulo, na ordem do fluxo.
 3. A lista **Closed**, sempre à direita, faz o papel de **Feito**: fechar a issue é aceitá-la. A lista **Open**, sempre à esquerda, mostra issues abertas sem rótulo de coluna; deixe-a vazia.
 4. Para estimar, aplique ao cartão um único rótulo `pontos-N`. Vale o mesmo para os rótulos de campo: um só `mvp-…` e um só `moscow-…` por cartão.
