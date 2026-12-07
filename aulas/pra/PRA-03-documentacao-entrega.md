@@ -178,7 +178,7 @@ de extensão CIN0136/UFPE.
 
 ## Pré-requisitos
 
-- Node.js 20+
+- Node.js 22.13 ou mais recente
 - PostgreSQL 15+
 - Variáveis de ambiente: copie `.env.example` para `.env` e preencha
 

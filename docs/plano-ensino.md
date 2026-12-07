@@ -219,7 +219,7 @@ Ver §3.
 | Git / GitHub | Versionamento e colaboração | Sprint 0 — desde o primeiro dia |
 | GitHub Projects | Gestão de projeto (Kanban) | Sprint 0 — desde o primeiro dia |
 | VS Code | IDE | Sprint 0 — nivelamento técnico |
-| Node.js 20+ | Runtime JavaScript | Sprint 0 — nivelamento técnico |
+| Node.js 22.13 ou mais recente | Runtime JavaScript | Sprint 0 — nivelamento técnico |
 | Express | Framework backend | Sprint 0 — nivelamento técnico |
 | React (via Vite) | Framework frontend | Sprint 0 — nivelamento técnico |
 | ESLint + Prettier | Linter e formatter | Sprint 0 — desde o primeiro código |

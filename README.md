@@ -8,6 +8,8 @@
 
 **Encontros:** duas aulas teóricas e um laboratório por semana. Dias, horários e salas do semestre corrente: [semestres/2026-2/](semestres/2026-2/).
 
+> Primeira vez por aqui? Comece pelo [ONBOARDING.md](ONBOARDING.md): um caminho para estudantes da disciplina e outro para quem está conhecendo o material.
+
 ---
 
 > Este repositório é a **fonte de verdade única** da disciplina CIN0136. Aqui você encontra o plano de ensino, os materiais de cada aula, os templates do projeto de extensão e o cronograma do semestre. Se há conflito entre este repositório e qualquer outra fonte, **este repositório prevalece**.
@@ -108,7 +110,7 @@ Este README e o [plano de ensino](docs/plano-ensino.md) descrevem a estrutura e 
 
 | Camada | Tecnologia | Quando entra |
 |--------|-----------|--------------|
-| Runtime | Node.js 20+ | Sprint 0 |
+| Runtime | Node.js 22.13 ou mais recente | Sprint 0 |
 | Backend | Express | Sprint 0 |
 | Frontend | React via Vite | Sprint 0 |
 | Banco de dados | SQLite *(local, versionável)* | Sprint 0 → sprints de construção |

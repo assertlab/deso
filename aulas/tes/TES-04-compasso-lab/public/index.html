@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <title>Compasso</title>
+  </head>
+  <body>
+    <h1>Compasso: registro de horas</h1>
+
+    <form id="form-entrada">
+      <label>Projeto <input name="projeto" /></label>
+      <label>Início <input name="inicio" placeholder="HH:MM" /></label>
+      <label>Fim <input name="fim" placeholder="HH:MM" /></label>
+      <label>Descrição <input name="descricao" /></label>
+      <button type="submit">Registrar</button>
+    </form>
+
+    <p role="status" id="mensagem"></p>
+
+    <table>
+      <caption>Totais por projeto</caption>
+      <thead>
+        <tr><th>Projeto</th><th>Total</th></tr>
+      </thead>
+      <tbody id="totais"></tbody>
+    </table>
+
+    <script>
+      const form = document.querySelector('#form-entrada');
+      const mensagem = document.querySelector('#mensagem');
+      const totais = document.querySelector('#totais');
+
+      async function carregarTotais() {
+        const resposta = await fetch('/time-entry/totais');
+        const dados = await resposta.json();
+        totais.innerHTML = '';
+        for (const [projeto, minutos] of Object.entries(dados)) {
+          const linha = document.createElement('tr');
+          linha.innerHTML = '<td></td><td></td>';
+          linha.cells[0].textContent = projeto;
+          linha.cells[1].textContent = `${minutos} min`;
+          totais.append(linha);
+        }
+      }
+
+      form.addEventListener('submit', async (evento) => {
+        evento.preventDefault();
+        const dados = Object.fromEntries(new FormData(form));
+        const resposta = await fetch('/time-entry', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(dados),
+        });
+        const corpo = await resposta.json();
+        // Atualiza os totais antes da mensagem: quando a mensagem aparece, a tabela já mudou.
+        await carregarTotais();
+        if (resposta.ok) {
+          form.reset();
+          mensagem.textContent = `Entrada registrada: ${corpo.minutos} min`;
+        } else {
+          mensagem.textContent = corpo.erros.join('; ');
+        }
+      });
+
+      carregarTotais();
+    </script>
+  </body>
+</html>
