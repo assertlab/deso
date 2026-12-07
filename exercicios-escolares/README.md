@@ -6,7 +6,9 @@
 
 > Esta pasta reúne os **Exercícios Escolares (EE) já aplicados** na disciplina, sempre acompanhados do respectivo **espelho de correção**. O objetivo é duplo: oferecer aos alunos mais um material de estudo e revisão, e disponibilizar a professores e profissionais um banco de questões comentadas que pode ser reutilizado e adaptado.
 >
-> Os Exercícios Escolares são as **provas** descritas em [docs/avaliacao.md](../docs/avaliacao.md#3-provas--40-2--20). O EE1 cobre as Semanas 1–7; o EE2, todo o conteúdo do semestre. A segunda chamada, para quem perdeu uma das provas, reaproveita questões do EE1 e do EE2. Não confundir com os Exercícios Individuais (EI1–EI4), que ficam em [`exercicios/`](../exercicios/).
+> Os Exercícios Escolares são as **provas** descritas em [docs/avaliacao.md](../docs/avaliacao.md#3-provas--40-2--20). Em 2026.2, o EE1 cobriu as Semanas 1–7; o EE2, todo o conteúdo do semestre. A segunda chamada de 2026.2, para quem perdeu uma das provas, reaproveitou questões do EE1 e do EE2. Não confundir com os Exercícios Individuais (EI1–EI4), que ficam em [`exercicios/`](../exercicios/).
+>
+> Em 2026.1, a disciplina teve duas provas dissertativas (EE1 e EE2) e uma segunda chamada no modelo somatório. A partir de 2026.2, as provas passaram a usar o modelo somatório com tipos paralelos.
 
 ---
 
@@ -14,6 +16,9 @@
 
 | Semestre | Avaliação | Data | Escopo | Formato | Prova | Espelho |
 |----------|-----------|------|--------|---------|-------|---------|
+| 2026.1 | [EE1](2026-1/EE1/) | 05/05/2026 | Semanas 1–7 | Dissertativa · 5 questões | [PDF](2026-1/EE1/CIN0136_2026_1_EE1.pdf) | [PDF](2026-1/EE1/CIN0136_2026_1_EE1_Espelho.pdf) |
+| 2026.1 | [EE2](2026-1/EE2/) | 09/06/2026 | Semanas 8–12 | Dissertativa · 4 questões + 1 extra | [PDF](2026-1/EE2/CIN0136_2026_1_EE2.pdf) | [PDF](2026-1/EE2/CIN0136_2026_1_EE2_Espelho.pdf) |
+| 2026.1 | [Segunda chamada](2026-1/SegundaChamada/) | 29/06/2026 | Todo o conteúdo do semestre | Somatório · 10 questões · versão única | [PDF](2026-1/SegundaChamada/CIN0136_2026_1_Segunda_Chamada.pdf) | [PDF](2026-1/SegundaChamada/CIN0136_2026_1_Segunda_Chamada_Espelho.pdf) |
 | 2026.2 | [EE1](2026-2/EE1/) | 13/10/2026 | Semanas 1–7 | Somatório · 10 questões + 1 bônus · 4 tipos (A–D) | [PDF](2026-2/EE1/CIN0136_2026_2_EE1.pdf) | [PDF](2026-2/EE1/CIN0136_2026_2_EE1_Espelho.pdf) |
 | 2026.2 | [EE2](2026-2/EE2/) | 17/11/2026 | Todo o conteúdo do semestre | Somatório · 10 questões + 2 bônus · 4 tipos (A–D) | [PDF](2026-2/EE2/CIN0136_2026_2_EE2.pdf) | [PDF](2026-2/EE2/CIN0136_2026_2_EE2_Espelho.pdf) |
 | 2026.2 | [Segunda chamada](2026-2/SegundaChamada/) | 01/12/2026 | Todo o conteúdo do semestre | Somatório · 10 questões + 2 bônus · versão única, questões do EE1 e do EE2 | [PDF](2026-2/SegundaChamada/CIN0136_2026_2_Segunda_Chamada.pdf) | [PDF](2026-2/SegundaChamada/CIN0136_2026_2_Segunda_Chamada_Espelho.pdf) |
@@ -54,8 +59,8 @@ O tipo D é o mais instrutivo para estudo: compare-o com o A e observe como **um
 
 ## Como estudar com este material
 
-1. **Resolva antes de olhar o espelho.** Escolha um tipo, cronometre o tempo da prova (EE1: 2h; EE2 e segunda chamada: 1h40) e responda sem consulta, como na prova real.
-2. **Corrija pelo espelho.** Para cada alternativa, o espelho indica se é verdadeira ou falsa e **por quê**. Leia as justificativas mesmo das alternativas que você acertou: acertar pelo motivo errado também é um erro.
+1. **Resolva antes de olhar o espelho.** Escolha um tipo, cronometre o tempo da prova (2026.2 — EE1: 2h; EE2 e segunda chamada: 1h40; 2026.1 — EE1 e EE2: 2h; segunda chamada: 1h50) e responda sem consulta, como na prova real.
+2. **Corrija pelo espelho.** Para cada alternativa, o espelho indica se é verdadeira ou falsa e **por quê**. Leia as justificativas mesmo das alternativas que você acertou: acertar pelo motivo errado também é um erro. Nas provas dissertativas (EE1 e EE2 de 2026.1), o espelho traz uma resposta modelo por questão, não V/F.
 3. **Resolva outro tipo da mesma questão**, principalmente o D, e veja se o seu raciocínio se sustenta quando o cenário muda.
 4. **Leve para o projeto.** Os cenários são análogos fictícios ao projeto de extensão (ONG Raízes Urbanas) e ao estudo de caso PetFood. Pergunte-se onde a mesma decisão aparece no trabalho da sua equipe.
 
@@ -76,6 +81,10 @@ Fique à vontade para usar, adaptar e redistribuir as questões, nos termos da l
 ```
 exercicios-escolares/
 ├── README.md                          ← Você está aqui
+├── 2026-1/
+│   ├── EE1/                           ← Dissertativa: README, prova e espelho
+│   ├── EE2/                           ← Dissertativa: README, prova e espelho
+│   └── SegundaChamada/                ← Somatório, versão única: README, prova e espelho
 └── 2026-2/
     ├── EE1/
     │   ├── README.md                  ← Escopo, temas e guia da avaliação
