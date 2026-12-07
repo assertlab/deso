@@ -110,7 +110,7 @@ Este README e o [plano de ensino](docs/plano-ensino.md) descrevem a estrutura e 
 
 | Camada | Tecnologia | Quando entra |
 |--------|-----------|--------------|
-| Runtime | Node.js 20+ | Sprint 0 |
+| Runtime | Node.js 22.13 ou mais recente | Sprint 0 |
 | Backend | Express | Sprint 0 |
 | Frontend | React via Vite | Sprint 0 |
 | Banco de dados | SQLite *(local, versionável)* | Sprint 0 → sprints de construção |
