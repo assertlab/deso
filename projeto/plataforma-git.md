@@ -17,6 +17,10 @@ Os recursos do GitLab listados aqui existem no plano gratuito, que é o do GitLa
 | Conceito | GitHub | GitLab | Fonte (GitLab) |
 |---|---|---|---|
 | Pedido para integrar uma branch | Pull request (PR) | Merge request (MR), em **Code → Merge requests** | [Merge requests](https://docs.gitlab.com/user/project/merge_requests/) |
+| Endereço para clonar | Botão **Code** do repositório | Botão **Code** da página do projeto → **Clone with HTTPS** | [Clone a Git repository](https://docs.gitlab.com/topics/git/clone/) |
+| Abrir o pedido | **Compare & pull request**, ou **Pull requests → New pull request** | **Code → Merge requests → New merge request** → escolha a branch de origem e a de destino → **Compare branches and continue** → **Create merge request** | [Create a merge request](https://docs.gitlab.com/user/project/merge_requests/creating_merge_requests/) |
+| Aprovar o pedido | **Review changes → Approve** | Botão **Approve** no MR (no plano gratuito, a aprovação é opcional e pede o papel Developer) | [Merge request approvals](https://docs.gitlab.com/user/project/merge_requests/approvals/) |
+| Apagar a branch depois do merge | **Delete branch** | Ao criar o MR, marque **Delete source branch when merge request is accepted** | [Merge requests](https://docs.gitlab.com/user/project/merge_requests/) |
 | Ver as mudanças do pedido | Aba **Files changed** | Aba **Changes** do MR | [Changes in merge requests](https://docs.gitlab.com/user/project/merge_requests/changes/) |
 | Abrir o arquivo inteiro na versão do pedido | Três pontos do arquivo → **View file** | Menu ⋮ no cabeçalho do arquivo, na aba **Changes** → **View file @ &lt;commit&gt;** | [Changes in merge requests](https://docs.gitlab.com/user/project/merge_requests/changes/) |
 | Resolver um conflito simples pela web | Botão **Resolve conflicts** no PR | Botão **Resolve conflicts** na aba **Overview** do MR (**Use ours**, **Use theirs** ou **Edit inline**) | [Merge conflicts](https://docs.gitlab.com/user/project/merge_requests/conflicts/) |

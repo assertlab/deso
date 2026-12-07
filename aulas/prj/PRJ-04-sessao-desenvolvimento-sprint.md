@@ -313,7 +313,7 @@ O backend fica na pasta `backend/` do repositório da equipe. É o mesmo ponto d
    git push -u origin chore/backend-inicial
    ```
 
-   Abra o pull request no GitHub, com a DoD na descrição.
+   Abra o pull request (no GitLab, merge request; ver [Plataforma Git: GitHub ou GitLab](../../projeto/plataforma-git.md)), com a DoD na descrição.
 
 ### Bloco 2 (50 min) — Do backend às primeiras features
 
@@ -392,7 +392,7 @@ Exemplo de entrada, com a ONG Raízes Urbanas:
 
 - [ ] A regra do dia está anotada na entrada da sessão; se é nova, está na DoD, com linha no histórico
 - [ ] Todo cartão em **Fazendo** tem dono; todo cartão em **Em revisão** tem pull request
-- [ ] Todo o trabalho da sessão está no GitHub, numa branch ou na `main`
+- [ ] Todo o trabalho da sessão está no repositório da equipe (GitHub ou GitLab), numa branch ou na `main`
 - [ ] Nenhum cartão foi para **Feito** sem merge e sem cumprir a DoD
 - [ ] A entrada da sessão está em `docs/sprints/sprint-N.md`, com o próximo passo de cada pessoa
 - [ ] Na primeira sessão: meta do sprint escrita, cartões em **A fazer** e o backend na `main`, rodando em todos os computadores
