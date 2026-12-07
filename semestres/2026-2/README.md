@@ -54,7 +54,7 @@ Dados em [`calendario.csv`](calendario.csv).
 | [14](semana-14.md) | 19/11 | qui | — | Reservado (qui): Entrega formal ao stakeholder (feira) |
 | 15 | 23/11 | seg | — | Sem tema na planilha |
 | 15 | 24/11 | ter | — | Sem tema na planilha |
-| 15 | 26/11 | qui | — | Reservado (qui): desenvolvimento e consolidação do MVP (a planilha repete 'Sprint 4 Review + Estabilização' da Sem 13) |
+| 15 | 26/11 | qui | — | Reservado (qui): desenvolvimento e consolidação do MVP |
 | 15 | 30/11 | seg | — | Sem tema na planilha; semana sem rótulo |
 | 15 | 01/12 | ter | — | Segunda chamada |
 | 16 | 03/12 | qui | — | Reservado (qui): Sprint 5 Review + estabilização final do MVP |
