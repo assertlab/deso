@@ -1,14 +1,14 @@
 # EI3 — Testes em JavaScript
 
-**CIN0136: Desenvolvimento de Software · CIn-UFPE · 2026.1**
-**Entrega:** até domingo, 17/05/2026 às 23:59
+**CIN0136: Desenvolvimento de Software · CIn-UFPE**
+**Entrega:** no prazo da página do semestre, às 23:59
 **Peso:** componente extra (+10%) · individual
 
 ---
 
 ## Contexto
 
-Nas Semanas 8 e 9 você aprendeu a pirâmide de testes, escreveu os primeiros testes com Vitest no projeto da equipe e viu Playwright em ação. Este exercício é a sua prova individual de que você sabe escrever testes de forma intencional — não apenas testes que passam, mas testes que **encontram bugs**.
+Este exercício depende de [TES-01 (Por que testar? Tipos de teste, pirâmide e cobertura)](../aulas/tes/TES-01-fundamentos-de-teste.md), de [TES-02 (Testes de aceitação, BDD e Gherkin)](../aulas/tes/TES-02-aceitacao-bdd-gherkin.md) e de [TES-03 (Laboratório de testes com Vitest)](../aulas/tes/TES-03-laboratorio-vitest.md): a pirâmide de testes, os primeiros testes com Vitest no projeto da equipe e o Playwright em ação. Este exercício é a sua prova individual de que você sabe escrever testes de forma intencional — não apenas testes que passam, mas testes que **encontram bugs**.
 
 Você vai receber um módulo JavaScript com bugs intencionais. Sua missão é escrever uma suite de testes que os descubra, documentar o que encontrou e escrever um teste de aceitação end-to-end com Playwright.
 
@@ -27,10 +27,10 @@ Ao completar este exercício, você será capaz de:
 
 ## Ponto de partida
 
-Clone ou baixe o repositório de base fornecido pelo professor:
+Clone ou baixe o repositório de base fornecido pelo professor, na organização da disciplina na edição (o endereço está na página do semestre):
 
 ```bash
-git clone https://github.com/cin0136-2026-1/EI3-base
+git clone <endereço-da-organização-da-disciplina>/EI3-base
 cd EI3-base
 npm install
 ```
@@ -210,7 +210,7 @@ npx playwright test --ui
 2. Adicione seus arquivos de teste e o ANALISE.md
 3. Certifique-se de que `npm test` passa **sem erros de sintaxe** (bugs nos testes são problema seu, não do módulo)
 4. Entregue o link do seu fork conforme instrução do professor
-5. Prazo: **17/05/2026 (domingo) às 23:59**
+5. Prazo: o da página do semestre, às **23:59**
 6. Atraso de até 48h → desconto de 20%. Após 48h → não pontua
 
 ---
@@ -231,4 +231,4 @@ Certifique-se de que o servidor está rodando antes de executar os testes de ace
 
 ---
 
-*CIN0136 — Desenvolvimento de Software · CIn-UFPE · 2026.1*
+*CIN0136 — Desenvolvimento de Software · CIn-UFPE*

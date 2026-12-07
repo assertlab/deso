@@ -201,13 +201,13 @@ git commit -m "docs: acrescenta os diagramas C4 N1 e N2"
 git push -u origin docs/c4
 ```
 
-Abra o pull request. Na aba **Files changed**, clique nos três pontos do arquivo e escolha **View file**: o GitHub mostra os diagramas desenhados. Se um diagrama aparecer como erro, compare com o que estava no Mermaid Live Editor.
+Abra o pull request. Na aba **Files changed**, clique nos três pontos do arquivo e escolha **View file**: a plataforma mostra os diagramas desenhados. No GitLab, a aba é **Changes**, e o menu ⋮ do arquivo tem **View file @ &lt;commit&gt;** (ver [Plataforma Git: GitHub ou GitLab](../../projeto/plataforma-git.md)). Se um diagrama aparecer como erro, compare com o que estava no Mermaid Live Editor.
 
 Outra pessoa revisa o PR com as listas da Fase 2 e faz o merge. O ADR do Bloco 2 mexe no mesmo arquivo; com o merge feito agora, não há conflito.
 
 ### Sua vez 1 (5 min)
 
-Ensaio para a Sprint Review. Quem vai demonstrar abre o N1 no GitHub e o explica para a equipe em até um minuto, sem falar de tecnologia. A equipe para a fala na primeira palavra que o stakeholder não entenderia ("endpoint", "deploy", "array").
+Ensaio para a Sprint Review. Quem vai demonstrar abre o N1 no repositório da equipe e o explica para a equipe em até um minuto, sem falar de tecnologia. A equipe para a fala na primeira palavra que o stakeholder não entenderia ("endpoint", "deploy", "array").
 
 > **Sua vez 2** *(opcional, se sobrar tempo)*. Desenhem o diagrama de Componentes (N3) da API, com as pastas de ARQ-06 como componentes, como no exemplo do Compasso da seção 6 de ARQ-04. Usem `C4Component`, `Container_Boundary` e `Component`, com uma frase de responsabilidade por componente. Acrescentem o N3 a `docs/arquitetura.md` num pull request próprio.
 
@@ -255,7 +255,7 @@ Commit, push e pull request, como na Fase 3.
 
 ### Fase 5 — As camadas, depois de ARQ-06 (10 min)
 
-Desde ARQ-06, a regra da sessão de desenvolvimento é "código novo entra na camada certa". Confiram se ela foi cumprida. Na aba **Commits** do GitHub, ou com o comando abaixo, vejam o que mudou em `backend/src/` desde o merge da refatoração:
+Desde ARQ-06, a regra da sessão de desenvolvimento é "código novo entra na camada certa". Confiram se ela foi cumprida. Na aba **Commits** do GitHub (no GitLab, **Code → Commits**), ou com o comando abaixo, vejam o que mudou em `backend/src/` desde o merge da refatoração:
 
 ```bash
 git log --oneline -- backend/src
@@ -370,7 +370,7 @@ Se a decisão de um ADR mudar depois, o ADR não é apagado. A equipe escreve um
 
 No repositório da equipe, com merge na `main`:
 
-- `docs/arquitetura.md` com a seção "Diagramas C4": N1 e N2 em Mermaid, desenhados pelo GitHub sem erro
+- `docs/arquitetura.md` com a seção "Diagramas C4": N1 e N2 em Mermaid, desenhados pela plataforma sem erro
 - `docs/adr/ADR-002-<slug>.md` no formato Nygard, com pelo menos uma consequência negativa, listado em "Decisões"
 - um cartão em **Backlog** para cada violação de camada encontrada na Fase 5
 - os pull requests da demonstração com merge, e a `main` rodando num computador limpo
@@ -383,7 +383,7 @@ No repositório da equipe, com merge na `main`:
 - [ ] Cada contêiner do N2 tem tecnologia e existe no código, ou está marcado como (planejado)
 - [ ] Sei dizer por que um array em memória não é um contêiner, e uma pasta também não
 - [ ] O ADR-002 tem pelo menos duas opções no Contexto e um custo nas Consequências
-- [ ] Os diagramas aparecem desenhados no GitHub
+- [ ] Os diagramas aparecem desenhados no repositório da equipe (GitHub ou GitLab)
 - [ ] A `main` roda num computador que não é o de quem escreveu as features
 
 ---
@@ -395,7 +395,7 @@ No repositório da equipe, com merge na `main`:
 | O editor mostra `references an unknown shape or boundary` | O apelido usado no `Rel` não é igual ao da caixa, ou falta uma aspa no nome da caixa | Copie o apelido da caixa para o `Rel`; conte as aspas da linha da caixa |
 | Uma caixa some do desenho, sem mensagem de erro | Falta fechar o parêntese da linha anterior, que engoliu a linha da caixa | Confira o `)` no fim de cada linha |
 | As caixas ficam sobrepostas ou a seta passa por cima do texto | O layout automático do Mermaid C4 é limitado | Mude a ordem das linhas, encurte as descrições ou tire relações que não ajudam |
-| No GitHub, o bloco aparece como texto | O bloco não começa com ` ```mermaid `, ou falta fechar com ` ``` ` | Confira as duas linhas do bloco |
+| No repositório, o bloco aparece como texto | O bloco não começa com ` ```mermaid `, ou falta fechar com ` ``` ` | Confira as duas linhas do bloco |
 | O N2 tem uma caixa para cada pasta | Mistura de Nível 2 com Nível 3 | Pastas são componentes; ficam no N3 |
 | O N2 tem "Docker" como contêiner | Contêiner C4 é diferente de contêiner Docker (ARQ-04) | O contêiner C4 é o processo (API, frontend, banco), rode ele em Docker ou não |
 | O PR do ADR tem conflito em `docs/arquitetura.md` | A branch saiu da `main` antes do merge dos diagramas | Atualize a branch com a `main` e resolva como em [PRA-04 (Laboratório de Git em equipe: branches, pull requests e conflitos)](../pra/PRA-04-laboratorio-git-equipe.md) |

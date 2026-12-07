@@ -186,7 +186,7 @@ Uma aplicação composta por serviços **pequenos e autônomos**, cada um execut
 
 **Princípio central:** cada microsserviço tem seu próprio banco de dados, sua própria equipe, seu próprio ciclo de deploy.
 
-**Bounded Context (só a intuição, por ora):** cada serviço tem o seu próprio modelo e os seus próprios dados, e os serviços não compartilham estado diretamente: comunicam-se por APIs ou eventos. Exemplo: num e-commerce, o Serviço de Pedidos não acessa diretamente o banco do Serviço de Pagamentos. O conceito vem do Domain-Driven Design (DDD) e será aprofundado na **[Impacto das decisões de design na qualidade (ARQ-05)](ARQ-05-impacto-design-na-qualidade.md)**.
+**Bounded Context (a intuição):** cada serviço tem o seu próprio modelo e os seus próprios dados, e os serviços não compartilham estado diretamente: comunicam-se por APIs ou eventos. Exemplo: num e-commerce, o Serviço de Pedidos não acessa diretamente o banco do Serviço de Pagamentos. O conceito vem do Domain-Driven Design (DDD); quem quiser ir além encontra o tema em Evans, *Domain-Driven Design*, na bibliografia da disciplina.
 
 **Forças:** escalabilidade independente por serviço, times autônomos, deploy isolado, tecnologias heterogêneas
 **Fraquezas:** complexidade operacional enorme, consistência de dados distribuída difícil, latência de rede em cada chamada, debugging complexo

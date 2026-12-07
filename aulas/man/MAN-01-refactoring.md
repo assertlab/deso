@@ -170,7 +170,9 @@ A sequência segura é:
 
 Se os testes ficaram vermelhos após a refatoração, você introduziu um bug. Undo. Tente novamente.
 
-**Conexão com o projeto:** Quantos testes automatizados o seu projeto tem hoje? Se a resposta for "poucos" ou "nenhum" — o Sprint 3 (que começa nesta semana) é o momento de mudar isso.
+**E se o código não tem testes?** Escreva primeiro um **teste de caracterização**: um teste que fixa o comportamento *atual* do código, mesmo que pareça errado, chamando a função e conferindo o que ela devolve hoje. Ele não diz se o código está certo; diz se a refatoração mudou alguma coisa. Com ele verde, a sequência acima vale.
+
+**Conexão com o projeto:** Quantos testes automatizados o seu projeto tem hoje? Se a resposta for "poucos" ou "nenhum", comece pelos testes de caracterização do código que a equipe quer refatorar.
 
 ```
 Testes no projeto hoje:

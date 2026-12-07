@@ -1,12 +1,12 @@
 # Roteiro para o 1º Contato com o Stakeholder
 
-**CIN0136: Desenvolvimento de Software · Semana 1 — Quinta-feira (05/03/2026)**
+**CIN0136: Desenvolvimento de Software · CIn-UFPE · Sprint 0**
 
 ---
 
 > **Para o professor:** Este roteiro é entregue às equipes antes da sessão. O encontro é guiado pelos alunos, não pelo professor. O papel do professor é observar e intervir apenas se necessário. Cada equipe tem aproximadamente 40 minutos com seu stakeholder.
 >
-> **Para a equipe:** Este não é um interrogatório. É uma conversa. Use as perguntas como guia, não como script rígido. Se o stakeholder puxar para outro assunto relevante, siga — ele sabe o que é importante. Ao final, você deve sair com uma compreensão básica do contexto, do problema e das expectativas. Tudo bem não entender tudo — há mais 8 encontros pela frente.
+> **Para a equipe:** Este não é um interrogatório. É uma conversa. Use as perguntas como guia, não como script rígido. Se o stakeholder puxar para outro assunto relevante, siga — ele sabe o que é importante. Ao final, você deve sair com uma compreensão básica do contexto, do problema e das expectativas. Tudo bem não entender tudo — há outros encontros com o stakeholder pela frente.
 
 ---
 
@@ -106,9 +106,9 @@ Antes de encontrar o stakeholder, a equipe deve:
 4. "Somos alunos do 2º período — ainda estamos aprendendo. O que você precisa que a gente saiba sobre como prefere se comunicar e dar feedback?"
 5. "Há alguma restrição que devemos conhecer? (prazo interno, privacidade de dados, acesso a sistemas existentes, etc.)"
 
-**Explique brevemente o funcionamento do semestre:**
+**Explique brevemente como o projeto funciona:**
 
-> "Ao longo do semestre, teremos 9 momentos formais com você — sessões de validação de protótipos, reviews das funcionalidades que formos construindo, e uma entrega formal ao final. Não esperamos que você seja técnico — sua função é nos dizer se o que construímos resolve o seu problema."
+> "Ao longo do projeto, teremos vários encontros formais com você — validação do protótipo e do escopo, uma review ao fim de cada sprint com as funcionalidades que formos construindo, e uma entrega formal ao final. Não esperamos que você seja técnico — sua função é nos dizer se o que construímos resolve o seu problema."
 
 **O que o escriba deve anotar:**
 - Expectativas do stakeholder (em suas próprias palavras)
@@ -126,7 +126,7 @@ Antes de encontrar o stakeholder, a equipe deve:
 > "Muito obrigado pelo seu tempo. Foi muito útil para nós. Temos muito o que aprender sobre o seu contexto, mas já podemos começar a trabalhar."
 
 **Combine os próximos passos:**
-- "Nosso próximo encontro será em [data — Semana 3, 19/03], quando vamos trazer os primeiros esboços de interface para você avaliar."
+- "Nosso próximo encontro será em [data do próximo encontro, na página do semestre], quando vamos trazer [o que a equipe vai mostrar] para você avaliar."
 - "Qual é a melhor forma de entrar em contato com você entre os encontros se tivermos dúvidas?"
 - Troque contatos (e-mail, telefone, WhatsApp — conforme preferência do stakeholder)
 
@@ -146,7 +146,7 @@ Logo após o encontro, enquanto a memória está fresca, a equipe preenche o **R
 ```markdown
 # Registro do 1º Contato com o Stakeholder
 
-**Data:** ___/___/2026
+**Data:** ___/___/______
 **Duração:** ___ minutos
 **Formato:** ☐ Presencial  ☐ Remoto (plataforma: _______)
 **Participantes da equipe:**
@@ -198,7 +198,7 @@ Logo após o encontro, enquanto a memória está fresca, a equipe preenche o **R
 
 ## Combinados
 
-- Próximo contato: ___/___/2026 (Semana 3 — 19/03 — validação de protótipos)
+- Próximo contato: ___/___/______ (pauta: ______________)
 - Canal de comunicação preferido:
 - Contato do stakeholder:
 ```
@@ -215,5 +215,5 @@ Logo após o encontro, enquanto a memória está fresca, a equipe preenche o **R
 
 ---
 
-*CIN0136 — Desenvolvimento de Software · CIn-UFPE · 2026.1*
+*CIN0136 — Desenvolvimento de Software · CIn-UFPE*
 *Projeto de Extensão — curricularização conforme Resolução CNE/CES nº 7/2018*

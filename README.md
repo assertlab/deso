@@ -117,8 +117,8 @@ Este README e o [plano de ensino](docs/plano-ensino.md) descrevem a estrutura e 
 | Testes unitários | Vitest | Sprint 2 |
 | Testes e2e / aceitação | Playwright | Sprint 2 |
 | Linter / Formatter | ESLint + Prettier | Sprint 0 |
-| Versionamento | Git + GitHub | Sprint 0 |
-| Gestão do projeto | GitHub Projects (ou Jira) | Sprint 0 |
+| Versionamento | Git + GitHub ou GitLab do CIn, conforme a edição (ver a página do semestre e [`projeto/plataforma-git.md`](projeto/plataforma-git.md)) | Sprint 0 |
+| Gestão do projeto | Quadro Kanban da plataforma: GitHub Projects ou Issue boards do GitLab (ou Jira) | Sprint 0 |
 | Diagramas | Mermaid / draw.io — C4 e UML (Classe, ER, Sequência) | Sprint 1 |
 | Decisões arquiteturais | ADR (Markdown no repositório) | Sprint 1 |
 | Prototipagem | Figma / Excalidraw | Sprint 0 |
@@ -197,7 +197,6 @@ Para seguir o semestre, comece por [`semestres/2026-2/`](semestres/2026-2/). Par
 6. EVANS, E. *Domain-Driven Design.* Alta Books, 3ª ed.
 7. SMART, J. *BDD in Action.* Manning Publications, 1st ed.
 8. FORSGREN, N.; HUMBLE, J.; KIM, G. *Accelerate.* IT Revolution Press, 2018.
-9. GARCIA, V. C.; MEDEIROS, R. P. *Sinfonia: Metodologia para Desenvolvimento de Produtos de IA.* TDS Books, 2025.
 
 ### Referências de apoio (temas fora dos livros-texto)
 - NYGARD, M. *Documenting Architecture Decisions.* 2011. — cognitect.com/blog/2011/11/15/documenting-architecture-decisions

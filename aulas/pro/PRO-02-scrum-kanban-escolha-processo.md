@@ -97,7 +97,7 @@ Kanban é uma abordagem de gestão de fluxo. Não tem sprints nem papéis fixos 
 
 Torne todo o trabalho visível num board. Cada item tem um estado claro: Backlog → To Do → In Progress → Review → Done.
 
-Vocês já fizeram isso no Workshop Ágil do laboratório — o board do GitHub Projects é o Kanban da equipe.
+Vocês já fizeram isso no Workshop Ágil do laboratório — o quadro da equipe é o Kanban.
 
 **2. Limite o trabalho em progresso (WIP)**
 
@@ -151,7 +151,7 @@ Desperdícios prováveis na nossa equipe:
 |Revisão com stakeholder|Final de cada sprint (planejada)|A cada item concluído (contínua)|
 |Melhor para...|Projetos com escopo e prazo definidos|Suporte, manutenção, operações contínuas|
 
-**Atenção:** os dois não são mutuamente exclusivos. É comum usar o board Kanban como ferramenta de visualização dentro de um processo Scrum — que é exatamente o que o GitHub Projects permite.
+**Atenção:** os dois não são mutuamente exclusivos. É comum usar o board Kanban como ferramenta de visualização dentro de um processo Scrum — que é exatamente o que o quadro da equipe permite.
 
 ---
 
@@ -232,7 +232,7 @@ Sua questão escolhida e resposta inicial:
 
 **Prepare-se:**
 
-- Tenha o board do GitHub Projects acessível
+- Tenha o quadro da equipe acessível
 - Releia os itens de backlog que a equipe levantou no primeiro contato com o stakeholder
 - Pense: quais itens estão vagos demais para entrar num sprint? Quais já têm clareza suficiente?
 

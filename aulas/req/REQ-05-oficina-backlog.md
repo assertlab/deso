@@ -46,7 +46,7 @@ Ao final do laboratório, você será capaz de:
 ## Pré-requisitos
 
 - **[PRJ-05 (Construção do backlog com o stakeholder)](../prj/PRJ-05-construcao-backlog-stakeholder.md):** o backlog inicial no quadro da equipe, ordenado pelo stakeholder, com o campo **MVP** (Sim, Não, Talvez) e a frase do stakeholder na descrição de cada cartão. O registro do encontro em `docs/contatos/contato-01.md`.
-- **No computador:** navegador, acesso ao quadro da equipe no GitHub Projects e ao repositório.
+- **No computador:** navegador, acesso ao quadro da equipe e ao repositório.
 
 [REQ-01 (Requisitos funcionais, não funcionais e elicitação)](REQ-01-requisitos-e-elicitacao.md) e [REQ-02 (User Stories, backlog e priorização formal)](REQ-02-user-stories-backlog-priorizacao.md) aprofundam o que este laboratório pratica. O laboratório traz o mínimo de cada técnica e funciona antes ou depois dessas aulas.
 
@@ -164,7 +164,7 @@ Um critério é verificável quando duas pessoas que o leem chegam ao mesmo resu
 | **Could** | Desejável; sai sem grande prejuízo | "Alguém sentiria falta na primeira versão?" |
 | **Won't** | Fora desta versão. Não é "nunca", é "não agora" | "Podemos dizer ao stakeholder que isto fica para depois?" |
 
-1. No quadro, criem um campo de seleção chamado **MoSCoW**, com as opções **Must**, **Should**, **Could** e **Won't**.
+1. No quadro, criem um campo de seleção chamado **MoSCoW**, com as opções **Must**, **Should**, **Could** e **Won't**. No GitLab, criem os rótulos `moscow-must`, `moscow-should`, `moscow-could` e `moscow-wont` (ver [Plataforma Git: GitHub ou GitLab](../../projeto/plataforma-git.md)).
 2. Classifiquem cada cartão. Duas regras para forçar a escolha:
    - no máximo **40%** das histórias são **Must**;
    - pelo menos **20%** são **Won't**.
@@ -248,6 +248,7 @@ No repositório da equipe:
 - Garcia, V. C. *Engenharia de Software em Dimensões*. ASSERT Lab, 2025. Cap. 7, seções 7.1.2–7.2.4.
 - Valente, M. T. *Engenharia de Software Moderna*. Cap. 3 — Requisitos. [engsoftmoderna.info](https://engsoftmoderna.info)
 - [Canvas de Visão do Projeto](../../projeto/canvas-visao-template.md)
+- [GitLab Docs — Labels](https://docs.gitlab.com/user/project/labels/)
 - [GitHub Docs — About Projects](https://docs.github.com/en/issues/planning-and-tracking-with-projects/learning-about-projects/about-projects)
 
 ---

@@ -36,7 +36,7 @@ São dois blocos de 50 minutos. O stakeholder participa de 75 minutos; os 10 pri
 
 - [ ] Leiam o [Roteiro para o 1º Contato com o Stakeholder](../../projeto/roteiro-primeiro-contato.md), blocos 1 a 3 e bloco 5.
 - [ ] Confiram o quadro da equipe montado em [PRO-03 (Workshop Ágil: processo na prática)](../pro/PRO-03-workshop-agil.md): colunas prontas, cartões de treino arquivados.
-- [ ] No quadro, criem um campo de seleção chamado **MVP**, com as opções **Sim**, **Não** e **Talvez**.
+- [ ] No quadro, criem um campo de seleção chamado **MVP**, com as opções **Sim**, **Não** e **Talvez**. No GitLab, criem os rótulos `mvp-sim`, `mvp-nao` e `mvp-talvez` (ver [Plataforma Git: GitHub ou GitLab](../../projeto/plataforma-git.md)).
 - [ ] Confiram em [equipes.md](../../equipes.md) quem é o stakeholder e como falar com ele.
 - [ ] Se o stakeholder vai participar por videochamada: o contato com o stakeholder envia o link na véspera, e a equipe testa áudio, câmera e o compartilhamento de tela antes do início.
 - [ ] Tragam post-its e canetas, ou combinem um quadro colaborativo para anotar durante a conversa.

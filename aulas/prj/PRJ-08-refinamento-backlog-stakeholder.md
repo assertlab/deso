@@ -46,7 +46,7 @@ O refinamento mexe só na coluna **Backlog** do quadro. O sprint em curso contin
 
 ## Antes da sessão
 
-A tarefa de transferência de REQ-04 pede um backlog de 5 a 8 histórias. A equipe já tem o backlog construído com o stakeholder em [PRJ-05 (Construção do backlog com o stakeholder)](PRJ-05-construcao-backlog-stakeholder.md) e aprovado em [PRJ-06 (Validação do protótipo e fechamento de escopo)](PRJ-06-validacao-prototipo-escopo.md). Então a tarefa vira uma **auditoria do que existe**:
+A tarefa de transferência de REQ-04 pede a auditoria do Canvas e de 5 a 8 histórias da coluna Backlog. A equipe já tem o backlog construído com o stakeholder em [PRJ-05 (Construção do backlog com o stakeholder)](PRJ-05-construcao-backlog-stakeholder.md) e aprovado em [PRJ-06 (Validação do protótipo e fechamento de escopo)](PRJ-06-validacao-prototipo-escopo.md). A auditoria parte do que existe:
 
 - [ ] **Canvas.** Com a instrução de projeto da equipe, usem a IA para auditar `docs/canvas-visao.md`, como em [REQ-03 (Escopo do produto assistido por IA)](../req/REQ-03-escopo-produto-assistido-ia.md): que persona ficou de fora, que requisito não funcional está implícito, onde a fronteira do MVP é ambígua. Não mudem o Canvas: anotem.
 - [ ] **Histórias.** Escolham de 5 a 8 histórias da coluna **Backlog**, começando pelas **Must** que a equipe vai construir em seguida. Para cada uma, façam a crítica INVEST de vocês (não a peçam pronta à IA) e confiram se há critério em Gherkin com caso de falha.

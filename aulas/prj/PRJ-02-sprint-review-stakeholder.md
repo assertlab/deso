@@ -40,7 +40,7 @@ Só se demonstra o que está em **Feito**: com merge na `main` e cumprindo a Def
 - [ ] **A `main` roda num computador limpo.** Uma pessoa que não escreveu as últimas features atualizou a `main`, rodou o projeto do zero e fez o caminho da demonstração.
 - [ ] **Roteiro da demonstração** preenchido (modelo abaixo), com os cartões em **Feito** na ordem em que serão mostrados.
 - [ ] **Dados de exemplo do domínio** cadastrados: nomes, datas e lugares que o stakeholder reconhece. Nada de "teste123".
-- [ ] O diagrama de Contexto (N1) de `docs/arquitetura.md` aberto no GitHub, se a equipe já tem.
+- [ ] O diagrama de Contexto (N1) de `docs/arquitetura.md` aberto no repositório da equipe, se a equipe já tem.
 - [ ] Se o stakeholder vai participar por videochamada: o contato com o stakeholder envia o link na véspera, e quem demonstra testa o compartilhamento de tela com o produto aberto.
 
 Modelo do roteiro da demonstração (fica em `docs/sprints/sprint-N.md`, antes da seção "Sprint Review"):

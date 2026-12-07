@@ -1,7 +1,7 @@
 # EI1 — Portfólio Git
 
-**CIN0136: Desenvolvimento de Software · CIn-UFPE · 2026.1**
-**Entrega:** até domingo, 29/03/2026 às 23:59
+**CIN0136: Desenvolvimento de Software · CIn-UFPE**
+**Entrega:** no prazo da página do semestre, às 23:59
 **Peso:** componente extra (+10%) · individual
 
 ---
@@ -10,7 +10,7 @@
 
 Git não é uma ferramenta que se aprende lendo — se aprende usando. Este exercício é a sua primeira prova prática de que você sabe trabalhar com controle de versão de forma profissional: não apenas commitar arquivos, mas comunicar intenções, organizar trabalho em branches e colaborar de forma estruturada.
 
-Você vai construir um **repositório Git pessoal** que documenta sua evolução com a ferramenta ao longo das Semanas 2 e 3. O repositório em si é o exercício — o que está dentro dele é a evidência.
+Você vai construir um **repositório Git pessoal** que documenta sua evolução com a ferramenta, de [PRA-01 (Por que versionar? Fundamentos de Git)](../aulas/pra/PRA-01-fundamentos-git.md) até depois do [PRA-04 (Laboratório de Git em equipe: branches, pull requests e conflitos)](../aulas/pra/PRA-04-laboratorio-git-equipe.md). O repositório em si é o exercício — o que está dentro dele é a evidência.
 
 ---
 
@@ -154,7 +154,7 @@ O que você fez funcionar sem entender completamente por quê? Que dúvida sobro
 
 1. Certifique-se de que o repositório está **público**
 2. Preencha o campo `Repositório` na sua linha do arquivo [`equipes.md`](../equipes.md) do repositório da disciplina — ou envie o link conforme instrução do professor
-3. Prazo: **29/03/2026 (domingo) às 23:59**
+3. Prazo: o da página do semestre, às **23:59**
 4. Atraso de até 48h → desconto de 20%. Após 48h → não pontua
 
 ---
@@ -175,4 +175,4 @@ Não. Este exercício é individual e requer um repositório pessoal separado.
 
 ---
 
-*CIN0136 — Desenvolvimento de Software · CIn-UFPE · 2026.1*
+*CIN0136 — Desenvolvimento de Software · CIn-UFPE*

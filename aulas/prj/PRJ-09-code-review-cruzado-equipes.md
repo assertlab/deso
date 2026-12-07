@@ -17,6 +17,7 @@ fontes:
   - "Checklist avançado de PRA-02 (aulas/pra/PRA-02-code-review.md), seção 3"
   - "Rubrica de code review (projeto/rubrica-code-review.md): guia de tom e escala de severidade"
   - "Documentação do GitHub (docs.github.com): revisar mudanças em pull requests; níveis de permissão de repositório"
+  - "Documentação do GitLab (docs.gitlab.com): papéis e permissões"
 ---
 
 # PRJ-09 — Ritual do projeto
@@ -73,6 +74,8 @@ Modelo da descrição do PR:
 - Se o repositório está numa conta pessoal, o GitHub não oferece o papel Read: todo colaborador recebe escrita. Combinem que a equipe parceira só comenta. Depois da sessão, removam o acesso, se quiserem.
 - Repositório público dispensa esse passo.
 
+> **No GitLab:** **Manage → Members → Invite members**, com o papel **Reporter**: ele lê, clona e comenta no merge request, sem push. Os demais nomes estão em [Plataforma Git: GitHub ou GitLab](../../projeto/plataforma-git.md).
+
 Confiram antes da sessão: cada integrante da equipe parceira aceitou o convite e abre o PR.
 
 ---
@@ -85,7 +88,7 @@ Os papéis seguem `docs/acordos.md`. Na revisão, a equipe se divide em duas dup
 |---|---|
 | **Facilitador** | Cuida do tempo; na consolidação, lê os comentários da equipe antes do envio; conduz a conversa com a equipe parceira |
 | **Dupla do README** | Testa o README num computador que nunca teve o projeto; depois, revisa Funcionalidade e Testes |
-| **Dupla do código** | Revisa Legibilidade, Arquitetura e Documentação a partir da aba **Files changed** |
+| **Dupla do código** | Revisa Legibilidade, Arquitetura e Documentação a partir da aba **Files changed** (no GitLab, **Changes**) |
 | **Escriba** | No Bloco 2, anota o destino de cada comentário recebido e escreve a seção do registro |
 
 Com cinco pessoas, a terceira fica na dupla do código. Com três, a dupla do README revisa as cinco dimensões e a terceira pessoa testa o README. O facilitador e o escriba também revisam: o papel soma tarefas, não tira ninguém da revisão.
@@ -133,9 +136,9 @@ No projeto de vocês, os comandos são os do README da equipe parceira, na pasta
 | Dupla | Dimensões | Onde olhar |
 |---|---|---|
 | Dupla do README | 1. Funcionalidade · 2. Testes | O PR rodando na branch dele; os testes; onde mais o código alterado é chamado |
-| Dupla do código | 3. Legibilidade · 4. Arquitetura · 5. Documentação | A aba **Files changed**; `docs/arquitetura.md`, `docs/adr/` e o README, se o PR os afeta |
+| Dupla do código | 3. Legibilidade · 4. Arquitetura · 5. Documentação | A aba **Files changed** (no GitLab, **Changes**); `docs/arquitetura.md`, `docs/adr/` e o README, se o PR os afeta |
 
-A dupla do README passa para a branch do PR no clone que acabou de fazer. No GitHub, o nome da branch aparece no topo do PR. Com o Compasso:
+A dupla do README passa para a branch do PR no clone que acabou de fazer. O nome da branch aparece no topo do PR (ou do MR, no GitLab). Com o Compasso:
 
 ```bash
 git switch feat/hora-sem-zero
@@ -178,7 +181,7 @@ src/services/horas.js:15:export function calcularDuracaoMinutos(inicio, fim) {
 
 A mudança chega à rota `POST /time-entry` (`src/app.js:20`), e o PR não tem teste dessa rota com o formato novo. É um comentário.
 
-**Como comentar.** Na aba **Files changed**, passem o mouse sobre a linha, cliquem no **+** e escrevam. Escolham **Start a review**, não **Add single comment**: os comentários ficam pendentes até o envio. Cada comentário começa com uma etiqueta da [rubrica de code review](../../projeto/rubrica-code-review.md):
+**Como comentar.** Na aba **Files changed**, passem o mouse sobre a linha, cliquem no **+** e escrevam. Escolham **Start a review**, não **Add single comment**: os comentários ficam pendentes até o envio. No GitLab, na aba **Changes**, passem o mouse sobre o número da linha para comentar; escolham **Start a review**, não **Add comment now**, e enviem em **Your review → Submit review**. Cada comentário começa com uma etiqueta da [rubrica de code review](../../projeto/rubrica-code-review.md):
 
 | Etiqueta | Quando usar |
 |---|---|
@@ -295,8 +298,8 @@ Exemplo, com o Compasso:
 ## Code review cruzado
 
 - **Equipe parceira:** equipe Ipê
-- **PR que revisamos:** https://github.com/<conta-da-equipe-ipe>/<repo>/pull/14
-- **PR que recebemos:** https://github.com/<conta-da-nossa-equipe>/<repo>/pull/9
+- **PR que revisamos:** <link do PR 14 da equipe Ipê>
+- **PR que recebemos:** <link do nosso PR 9>
 
 ### O que recebemos
 
@@ -333,10 +336,10 @@ Exemplo, com o Compasso:
 
 | Sintoma | Causa | Solução |
 |---|---|---|
-| A equipe parceira recebe 404 ao abrir o repositório | Convite não aceito, ou enviado para o usuário errado | O convite chega por e-mail e em github.com/notifications; confiram o nome de usuário em **Settings** → **Collaborators** |
+| A equipe parceira recebe 404 ao abrir o repositório | Convite não aceito, ou enviado para o usuário errado | O convite chega por e-mail (no GitHub, também em github.com/notifications); confiram o nome de usuário em **Settings** → **Collaborators** (no GitLab, **Manage → Members**) |
 | O comentário aparece na hora, um por um, e não como revisão | Foi usado **Add single comment** | Para os próximos, usem **Start a review**. Os que já foram ficam valendo |
 | `git switch <branch>` responde "invalid reference" | O clone foi feito antes de a branch subir, ou o nome tem erro de digitação | `git fetch` e copiem o nome da branch do topo do PR |
-| O projeto não sobe em 15 minutos | O README não basta | Parem: esse é o resultado do teste. Anotem onde travaram e sigam a revisão pela aba **Files changed** |
+| O projeto não sobe em 15 minutos | O README não basta | Parem: esse é o resultado do teste. Anotem onde travaram e sigam a revisão pela aba **Files changed** (no GitLab, **Changes**) |
 | O PR tem mais de 400 linhas | Muitas mudanças juntas | Revisem os arquivos de `src/` e os testes; comentem `[sugestão]` sobre o tamanho (rubrica, dimensão 5) |
 | A equipe autora quer discutir cada comentário | Leitura como ataque | Na conversa, discutam só os comentários anotados na leitura. O resto se resolve com a resposta escrita no PR |
 
@@ -357,6 +360,7 @@ Exemplo, com o Compasso:
 - [PRA-03 (Documentação, README e preparação para entrega)](../pra/PRA-03-documentacao-entrega.md): checklist de documentação (seção 5).
 - [Rubrica de code review](../../projeto/rubrica-code-review.md): guia de tom e escala de severidade.
 - GitHub Docs: "Reviewing proposed changes in a pull request" e "Permission levels for a personal account repository".
+- GitLab Docs: [Roles and permissions](https://docs.gitlab.com/user/permissions/).
 
 ---
 

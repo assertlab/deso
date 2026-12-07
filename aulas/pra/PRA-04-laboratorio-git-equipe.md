@@ -36,7 +36,7 @@ Ao final do laboratório, você será capaz de:
 
 1. Criar uma branch a partir da `main` atualizada, com nome no padrão `tipo/descricao`
 2. Fazer commits com mensagens no padrão Conventional Commits e enviá-los com `git push`
-3. Abrir, revisar e fazer o merge de um pull request no GitHub
+3. Abrir, revisar e fazer o merge de um pull request (no GitLab, merge request)
 4. Resolver um conflito de merge no terminal e atualizar o pull request
 
 ---
@@ -44,16 +44,18 @@ Ao final do laboratório, você será capaz de:
 ## Pré-requisitos
 
 - **[PRA-01 (Por que versionar? Fundamentos de Git)](PRA-01-fundamentos-git.md):** leitura prévia. O laboratório usa o modelo das três áreas (working directory, staging, repositório) e os conceitos de commit, branch e merge.
-- **Repositório da equipe** no GitHub, com acesso de escrita para todas as pessoas da equipe.
+- **Repositório da equipe** no GitHub ou no GitLab do CIn, conforme a edição, com acesso de escrita para todas as pessoas da equipe.
+
+> **No GitLab:** os comandos `git` deste roteiro valem sem mudança. O pull request se chama *merge request* (MR), e os botões têm outros nomes; cada passo da interface web tem o equivalente em [Plataforma Git: GitHub ou GitLab](../../projeto/plataforma-git.md).
 - **No computador:** Git instalado e um terminal. O VS Code ajuda a resolver o conflito, mas não é obrigatório.
 
 ---
 
 ## Preparação (antes do laboratório)
 
-Cada pessoa faz em casa. Problemas de acesso ao GitHub tomam o bloco inteiro se ficarem para a aula.
+Cada pessoa faz em casa. Problemas de acesso à plataforma tomam o bloco inteiro se ficarem para a aula.
 
-1. Configure seu nome e e-mail no Git (uma vez por computador). Use o e-mail da sua conta do GitHub:
+1. Configure seu nome e e-mail no Git (uma vez por computador). Use o e-mail da sua conta na plataforma (GitHub ou GitLab):
 
    ```bash
    git config --global user.name "Seu Nome"
@@ -62,7 +64,7 @@ Cada pessoa faz em casa. Problemas de acesso ao GitHub tomam o bloco inteiro se 
 
    Confira com `git config --global user.name` e `git config --global user.email`: cada um mostra o valor que você configurou.
 
-2. Clone o repositório da equipe e entre na pasta. O endereço está no botão **Code** do repositório no GitHub:
+2. Clone o repositório da equipe e entre na pasta. O endereço está no botão **Code** do repositório no GitHub (no GitLab, **Code → Clone with HTTPS**):
 
    ```bash
    git clone https://github.com/<organizacao>/<repositorio-da-equipe>.git
@@ -79,7 +81,7 @@ Cada pessoa faz em casa. Problemas de acesso ao GitHub tomam o bloco inteiro se 
    nothing to commit, working tree clean
    ```
 
-3. Confira que você consegue enviar para o GitHub:
+3. Confira que você consegue enviar para a plataforma:
 
    ```bash
    git push --dry-run
@@ -132,7 +134,7 @@ Crie o arquivo abaixo. A tabela começa vazia; cada pessoa acrescenta a sua linh
 ```markdown
 # Equipe
 
-| Nome | Usuário no GitHub | O que faço bem | O que quero aprender |
+| Nome | Usuário na plataforma | O que faço bem | O que quero aprender |
 |---|---|---|---|
 ```
 
@@ -154,7 +156,7 @@ Resultado esperado do commit (o código do commit varia):
 
 O `push` termina com `branch 'docs/cria-equipe' set up to track 'origin/docs/cria-equipe'`. O `-u` liga a branch local à branch do GitHub: nos próximos envios desta branch, basta `git push`. O GitHub também mostra um link para abrir o pull request.
 
-No GitHub:
+No GitHub (no GitLab: **Code → Merge requests → New merge request**, e o revisor usa a aba **Changes** e o botão **Approve**):
 
 1. Na página do repositório, clique em **Compare & pull request** (ou vá em **Pull requests → New pull request** e escolha a branch).
 2. Escreva um título (pode ser a mensagem do commit) e uma descrição de uma ou duas frases: o que muda e por quê.
@@ -243,7 +245,7 @@ Unmerged paths:
 Abra `docs/equipe.md`. O Git marcou o trecho em conflito:
 
 ```
-| Nome | Usuário no GitHub | O que faço bem | O que quero aprender |
+| Nome | Usuário na plataforma | O que faço bem | O que quero aprender |
 |---|---|---|---|
 <<<<<<< HEAD
 | Bruno | bruno-gh | Desenho de telas | Backend com Express |
@@ -258,7 +260,7 @@ Abra `docs/equipe.md`. O Git marcou o trecho em conflito:
 Resolver é decidir o texto final e apagar as três linhas de marcação. Aqui, as duas linhas ficam, na ordem dos merges:
 
 ```
-| Nome | Usuário no GitHub | O que faço bem | O que quero aprender |
+| Nome | Usuário na plataforma | O que faço bem | O que quero aprender |
 |---|---|---|---|
 | Ana | ana-gh | Organizar tarefas | Testes automatizados |
 | Bruno | bruno-gh | Desenho de telas | Backend com Express |
@@ -280,7 +282,7 @@ O `git status` entre o `add` e o `commit` mostra `All conflicts fixed but you ar
 [docs/equipe-bruno 95d882a] Merge remote-tracking branch 'origin/main' into docs/equipe-bruno
 ```
 
-Depois do `push`, o PR no GitHub deixa de mostrar o conflito. O revisor confere a aba **Files changed** (só a linha nova da pessoa deve aparecer), aprova e faz o merge.
+Depois do `push`, o PR deixa de mostrar o conflito. O revisor confere a aba **Files changed** (no GitLab, **Changes**; só a linha nova da pessoa deve aparecer), aprova e faz o merge.
 
 A próxima pessoa da ordem repete o Passo 3: `git fetch origin`, `git merge origin/main`, resolve, `add`, `commit --no-edit`, `push`. Quem já resolveu um conflito ajuda a próxima pessoa.
 
@@ -364,7 +366,7 @@ No repositório da equipe:
 
 | Sintoma | Causa provável | Solução |
 |---|---|---|
-| O terminal pede usuário e senha, e a senha da conta não funciona | O GitHub não aceita a senha da conta no terminal | Entre com a conta do GitHub pelo VS Code (**Accounts → Sign in**), ou siga "Caching your GitHub credentials in Git" na documentação do GitHub |
+| O terminal pede usuário e senha, e a senha da conta não funciona | O GitHub não aceita a senha da conta no terminal; o GitLab não a aceita com autenticação em dois fatores | Entre com a conta pelo VS Code (**Accounts → Sign in**), ou siga "Caching your GitHub credentials in Git" na documentação do GitHub. No GitLab, use um *personal access token* no lugar da senha |
 | `Permission denied` ou `403` no `push` | Sem acesso de escrita ao repositório | Peça a quem criou o repositório para dar acesso de escrita a você |
 | `Author identity unknown` no `commit` | Nome e e-mail não configurados | Faça o passo 1 da preparação |
 | O `git commit` abriu uma tela estranha no terminal | Faltou `--no-edit` (ou `-m`) e o Git abriu o editor Vim | Digite `:wq` e `Enter` para salvar e sair |
@@ -378,8 +380,8 @@ No repositório da equipe:
 
 ## Para ir além
 
-- **Proteger a `main`.** Em **Settings** do repositório, uma regra pode impedir push direto na `main` e exigir PR. Veja "About protected branches" na documentação do GitHub.
-- **Resolver pelo GitHub.** Para conflitos simples, o próprio PR tem o botão **Resolve conflicts**. Ele é prático, mas não funciona em todos os casos: aprenda primeiro pelo terminal.
+- **Proteger a `main`.** Em **Settings** do repositório, uma regra pode impedir push direto na `main` e exigir PR. Veja "About protected branches" na documentação do GitHub. No GitLab, a `main` já vem protegida; o ajuste fica em **Settings → Repository → Branch rules**.
+- **Resolver pela web.** Para conflitos simples, o próprio PR tem o botão **Resolve conflicts** (no GitLab, na aba **Overview** do MR). Ele é prático, mas não funciona em todos os casos: aprenda primeiro pelo terminal.
 
 ---
 
@@ -388,6 +390,7 @@ No repositório da equipe:
 - Garcia, V. C. *Engenharia de Software em Dimensões*. ASSERT Lab, 2025. Cap. 3, seções 3.1–3.3.
 - [GitHub Docs — About pull requests](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests)
 - [GitHub Docs — Resolving a merge conflict using the command line](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/addressing-merge-conflicts/resolving-a-merge-conflict-using-the-command-line)
+- [GitLab Docs — Merge requests](https://docs.gitlab.com/user/project/merge_requests/)
 - [Conventional Commits](https://www.conventionalcommits.org/pt-br/v1.0.0/)
 - Exercício relacionado: [EI1 — Portfólio Git](../../exercicios/EI1-portfolio-git.md)
 

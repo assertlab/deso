@@ -8,7 +8,7 @@ blocos: 2
 pre_requisitos: [FUN-02]
 stakeholder: nao
 entregaveis:
-  - "Quadro Kanban da equipe no GitHub Projects, com colunas e campo de estimativa"
+  - "Quadro Kanban da equipe (GitHub Projects ou Issue boards do GitLab), com colunas e campo de estimativa"
   - "Histórias de treino da ONG Raízes Urbanas estimadas com planning poker"
 fontes:
   - "Garcia, Engenharia de Software em Dimensões — Cap. 4 (seções 4.3–4.4): Scrum e Kanban"
@@ -23,7 +23,7 @@ fontes:
 
 ---
 
-Neste laboratório a equipe sente na prática por que um processo existe. Primeiro, vocês constroem algo para um "cliente" sem nenhum plano. Depois, constroem de novo com backlog, quadro e ciclos curtos, e comparam. No segundo bloco, vocês montam o quadro Kanban da equipe no GitHub Projects e estimam histórias com planning poker.
+Neste laboratório a equipe sente na prática por que um processo existe. Primeiro, vocês constroem algo para um "cliente" sem nenhum plano. Depois, constroem de novo com backlog, quadro e ciclos curtos, e comparam. No segundo bloco, vocês montam o quadro Kanban da equipe (GitHub Projects ou Issue boards do GitLab) e estimam histórias com planning poker.
 
 São dois blocos de 50 minutos, com a equipe formada em [FUN-02 (Ecossistema do desenvolvimento de software)](../fun/FUN-02-ecossistema-desenvolvimento-software.md). O quadro que sai daqui recebe o backlog construído com o stakeholder em [PRJ-05 (Construção do backlog com o stakeholder)](../prj/PRJ-05-construcao-backlog-stakeholder.md).
 
@@ -34,7 +34,7 @@ São dois blocos de 50 minutos, com a equipe formada em [FUN-02 (Ecossistema do 
 Ao final do laboratório, você será capaz de:
 
 1. Descrever, a partir da própria experiência, o que muda quando a equipe trabalha com backlog, quadro e ciclos curtos
-2. Configurar um quadro Kanban no GitHub Projects com colunas de fluxo e um campo de estimativa
+2. Configurar um quadro Kanban (GitHub Projects ou Issue boards do GitLab) com colunas de fluxo e um campo de estimativa
 3. Escrever um item de backlog como cartão, com título claro e descrição curta
 4. Estimar itens com planning poker e explicar por que a equipe discute as estimativas diferentes
 
@@ -43,8 +43,8 @@ Ao final do laboratório, você será capaz de:
 ## Pré-requisitos
 
 - **FUN-02 (Ecossistema do desenvolvimento de software):** equipe formada e projeto alocado.
-- **Conta no GitHub** para cada pessoa da equipe e o repositório da equipe criado. O repositório é o mesmo que recebe os registros do projeto; o fluxo com branches e pull requests vem em [PRA-04 (Laboratório de Git em equipe: branches, pull requests e conflitos)](../pra/PRA-04-laboratorio-git-equipe.md).
-- **No computador:** navegador e acesso ao GitHub.
+- **Conta no GitHub ou no GitLab do CIn**, conforme a edição, para cada pessoa da equipe e o repositório da equipe criado. O repositório é o mesmo que recebe os registros do projeto; o fluxo com branches e pull requests vem em [PRA-04 (Laboratório de Git em equipe: branches, pull requests e conflitos)](../pra/PRA-04-laboratorio-git-equipe.md).
+- **No computador:** navegador e acesso à plataforma da equipe (GitHub ou GitLab).
 
 [PRO-01 (Modelos de processo de software (Do caos ao processo))](../pro/PRO-01-modelos-de-processo.md) e [PRO-02 (Metodologias ágeis: Scrum, Kanban e escolha do processo)](../pro/PRO-02-scrum-kanban-escolha-processo.md) dão nome ao que este laboratório pratica: modelos de processo, Kanban e Scrum. O laboratório funciona antes ou depois dessas aulas.
 
@@ -52,7 +52,7 @@ Ao final do laboratório, você será capaz de:
 
 ## Preparação (antes do laboratório)
 
-- [ ] Confirme que consegue entrar no GitHub e abrir o repositório da equipe.
+- [ ] Confirme que consegue entrar na plataforma da equipe (GitHub ou GitLab) e abrir o repositório.
 - [ ] Confirme que todas as pessoas da equipe têm acesso de escrita ao repositório.
 - [ ] Combine quem leva o computador que vai projetar o quadro para a equipe.
 
@@ -99,11 +99,13 @@ O professor abre a conversa para a turma nos últimos minutos.
 
 ---
 
-## Bloco 2 (50 min) — Quadro no GitHub Projects e planning poker
+## Bloco 2 (50 min) — Quadro Kanban da equipe e planning poker
 
 ### Fase 1 — O quadro Kanban da equipe (20 min)
 
-O quadro de papel da rodada 2 vira o quadro do projeto. Uma pessoa opera o computador; as outras acompanham e conferem.
+O quadro de papel da rodada 2 vira o quadro do projeto. Uma pessoa opera o computador; as outras acompanham e conferem. Os passos abaixo são do GitHub Projects.
+
+> **No GitLab:** no lugar dos passos 1 a 4, monte o quadro em **Plan → Issue boards** como na seção 2 de [Plataforma Git: GitHub ou GitLab](../../projeto/plataforma-git.md): colunas por rótulo, **Closed** como **Feito** e estimativa pelos rótulos `pontos-N`. O passo 5 vale igual, com *issues* no lugar de itens e o rótulo `treino`.
 
 1. No repositório da equipe, abra a aba **Projects** e crie um projeto novo no modelo **Board**.
 2. Dê ao projeto o nome da equipe.
@@ -144,7 +146,7 @@ Para cada história:
 3. Todos mostram ao mesmo tempo.
 4. Se as cartas forem iguais ou vizinhas (ex.: 3 e 5), registrem o valor mais votado.
 5. Se forem distantes (ex.: 2 e 8), quem deu o menor e quem deu o maior explicam em 1 minuto cada. Votem de novo, uma vez.
-6. Registrem o valor no campo **Estimativa** do cartão.
+6. Registrem o valor no campo **Estimativa** do cartão (no GitLab, o rótulo `pontos-N`).
 
 Comecem por uma história que pareça pequena e deem a ela o valor 2. Ela é a **referência**: as outras se comparam com ela.
 
@@ -160,10 +162,10 @@ Arquivem os cartões **[treino]** ou movam-nos para uma visão separada: o quadr
 
 ## Entregável
 
-No GitHub Projects da equipe:
+No quadro da equipe (GitHub Projects ou, no GitLab, Issue boards):
 
 - quadro com as colunas Backlog, A fazer, Fazendo, Em revisão e Feito
-- campo numérico **Estimativa**
+- campo numérico **Estimativa** (no GitLab, os rótulos `pontos-N`)
 - as seis histórias de treino estimadas (arquivadas ou numa visão separada)
 - as respostas da conversa do Bloco 1, na descrição do projeto ou num arquivo do repositório
 
@@ -181,6 +183,8 @@ No GitHub Projects da equipe:
 
 ## Problemas comuns
 
+A tabela fala do GitHub Projects. No GitLab, quem não consegue criar ou mover cartões precisa do papel **Developer** no projeto (ver [plataforma-git.md](../../projeto/plataforma-git.md)).
+
 | Sintoma | Causa provável | Solução |
 |---|---|---|
 | Uma pessoa não consegue mover cartões | Ela não tem acesso de escrita ao projeto | Nas configurações do projeto, dê acesso à equipe ou a cada pessoa |
@@ -197,6 +201,7 @@ No GitHub Projects da equipe:
 - Garcia, V. C. *Engenharia de Software em Dimensões*. ASSERT Lab, 2025. Cap. 4, seções 4.3–4.4.
 - Valente, M. T. *Engenharia de Software Moderna*. Cap. 2 — Processos. [engsoftmoderna.info](https://engsoftmoderna.info)
 - [GitHub Docs — About Projects](https://docs.github.com/en/issues/planning-and-tracking-with-projects/learning-about-projects/about-projects)
+- [GitLab Docs — Issue boards](https://docs.gitlab.com/user/project/issue_board/)
 - [Kanban Guide](https://kanbanguides.org)
 
 ---

@@ -171,7 +171,7 @@ Ver §3.
 | Construção do backlog | Sprint 0 | Entender contexto e problema; priorizar funcionalidades juntos |
 | Fechamento de escopo | Sprint 0 | Validar protótipo hi-fi e aprovar o MVP · ✅ Review Sprint 0 |
 | Primeiro contato estruturado | Sprint 0 | Aprofundar entendimento das necessidades com roteiro guiado |
-| Refinamento do backlog (Strateegia) | Sprint 0 | Apresentar visão de escopo e user stories; coletar feedback estruturado |
+| Refinamento do backlog (no quadro da equipe, ou no Strateegia, se a turma usar) | Sprint 0 | Apresentar visão de escopo e user stories; coletar feedback estruturado |
 | Sprint 1 Review | Sprint 1 | Validar primeiras funcionalidades sobre a arquitetura definida |
 | Sprint 2 Review | Sprint 2 | Validar features core do MVP |
 | Sprint 3 Review | Sprint 3 | Validar qualidade e ajustes |
@@ -209,15 +209,14 @@ Ver §3.
 1. MARTIN, R. C. *Clean Code: A Handbook of Agile Software Craftsmanship.* Prentice Hall, 2008.
 2. EVANS, E. *Domain-Driven Design.* Alta Books, 3ª ed.
 3. SMART, J. *BDD in Action.* Manning Publications, 1st ed.
-4. **GARCIA, V. C.; MEDEIROS, R. P.** *Sinfonia: Metodologia para Desenvolvimento de Produtos de IA.* TDS Books, 2025.
-5. FORSGREN, N.; HUMBLE, J.; KIM, G. *Accelerate.* IT Revolution Press, 2018.
+4. FORSGREN, N.; HUMBLE, J.; KIM, G. *Accelerate.* IT Revolution Press, 2018.
 
 ### 7.3 Stack Tecnológica e Ferramentas
 
 | Ferramenta | Propósito | Quando entra no projeto |
 |------------|-----------|-------------------------|
-| Git / GitHub | Versionamento e colaboração | Sprint 0 — desde o primeiro dia |
-| GitHub Projects | Gestão de projeto (Kanban) | Sprint 0 — desde o primeiro dia |
+| Git + GitHub ou GitLab do CIn | Versionamento e colaboração; cada pessoa precisa de conta no GitHub ou no GitLab do CIn, conforme a edição (declarada na página do semestre) | Sprint 0 — desde o primeiro dia |
+| GitHub Projects ou Issue boards do GitLab | Gestão de projeto (Kanban) | Sprint 0 — desde o primeiro dia |
 | VS Code | IDE | Sprint 0 — nivelamento técnico |
 | Node.js 22.13 ou mais recente | Runtime JavaScript | Sprint 0 — nivelamento técnico |
 | Express | Framework backend | Sprint 0 — nivelamento técnico |

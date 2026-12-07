@@ -1,9 +1,11 @@
-# Equipes e Stakeholders — CIN0136 · 2026.1
+# Equipes e Stakeholders — CIN0136
 
 **Centro de Informática · UFPE**
 **Professores:** Kiev Santos da Gama e Vinicius Cardoso Garcia
 
-> Este arquivo é atualizado no início do semestre após a formação das equipes e alocação dos projetos (Semana 1, terça-feira).
+> Este arquivo é atualizado depois da formação das equipes e da alocação dos projetos, em [FUN-02 (Ecossistema do desenvolvimento de software)](aulas/fun/FUN-02-ecossistema-desenvolvimento-software.md).
+>
+> Cada equipe registra os seus acordos em `docs/acordos.md` no próprio repositório, a partir do [template de acordos de equipe](projeto/acordos-equipe-template.md).
 
 ---
 
@@ -116,19 +118,18 @@
 
 ## Calendário de Interações com Stakeholders
 
-| Semana | Data | Momento | Propósito |
-|--------|------|---------|-----------|
-| 1 | 05/03 | 1º contato | Entender contexto, problema e expectativas |
-| 3 | 19/03 | Prototipagem | Validar wireframes e fluxos iniciais |
-| 4 | 26/03 | Backlog | Priorizar funcionalidades juntos |
-| 5 | 09/04 | Fechamento de escopo | Validar protótipo hi-fi, aprovar MVP |
-| 7 | 30/04 | Sprint 1 Review | Validar primeiras funcionalidades |
-| 9 | 14/05 | Sprint 2 Review | Validar features core do MVP |
-| 11 | 28/05 | Sprint 3 Review | Validar qualidade e ajustes |
-| 13 | 11/06 | Sprint 4 Review | Validação final antes da entrega |
-| 14 | 18/06 | Entrega formal | Entrega do produto + feedback estruturado |
+> As datas de cada momento estão na página do semestre.
+
+| Fase | Momento | Propósito |
+|------|---------|-----------|
+| Sprint 0 | 1º contato | Entender contexto, problema e expectativas |
+| Sprint 0 | Backlog | Priorizar funcionalidades juntos |
+| Sprint 0 | Entrevista e prototipagem | Aprofundar necessidades e validar fluxos iniciais |
+| Sprint 0 | Fechamento de escopo | Validar protótipo hi-fi, aprovar MVP |
+| Sprints 1–4 | Sprint Review (uma por sprint) | Validar o que foi entregue e priorizar o próximo ciclo |
+| Encerramento | Entrega formal | Entrega do produto + feedback estruturado |
 
 ---
 
-*CIN0136 — Desenvolvimento de Software · CIn-UFPE · 2026.1*
-*Atualizado em: ___/___/2026*
+*CIN0136 — Desenvolvimento de Software · CIn-UFPE*
+*Atualizado em: ___/___/______*

@@ -187,7 +187,7 @@ A composição das equipes e a alocação dos stakeholders está em → [equipes
 
 **No laboratório você vai:**
 - Participar de um workshop ágil: como um processo de trabalho ajuda uma equipe a colaborar
-- Configurar o quadro Kanban da equipe (GitHub Projects)
+- Configurar o quadro Kanban da equipe
 - Ter o primeiro encontro com o stakeholder do seu projeto para construir o backlog inicial
 
 **Prepare-se:**

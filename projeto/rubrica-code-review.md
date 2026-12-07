@@ -1,10 +1,10 @@
 # Rubrica de Code Review
 
-**CIN0136: Desenvolvimento de Software · CIn-UFPE · 2026.1**
+**CIN0136: Desenvolvimento de Software · CIn-UFPE**
 
 ---
 
-> **Como usar esta rubrica:** Aplique a cada Pull Request que você revisar. Avalie cada dimensão, registre comentários no próprio PR do GitHub e informe a decisão final ao final da revisão. O objetivo não é punir — é garantir que o código que entra no repositório principal atende a um padrão acordado por toda a equipe.
+> **Como usar esta rubrica:** Aplique a cada Pull Request que você revisar. Avalie cada dimensão, registre comentários no próprio PR (no GitLab, merge request) e informe a decisão final ao final da revisão. O objetivo não é punir — é garantir que o código que entra no repositório principal atende a um padrão acordado por toda a equipe.
 >
 > A rubrica é usada pelo revisor. O autor do PR não preenche — ele responde aos comentários.
 
@@ -68,7 +68,7 @@
 
 | Critério | ✅ OK | ⚠️ Ajuste necessário | ❌ Bloqueante |
 |----------|-------|---------------------|--------------|
-| Nomes de variáveis, funções e arquivos são descritivos e em inglês | | | |
+| Nomes de variáveis, funções e arquivos são descritivos e consistentes com a convenção da equipe | | | |
 | Funções têm uma responsabilidade clara (não fazem "tudo") | | | |
 | Não há código comentado ou `console.log` de debug esquecido | | | |
 | Não há duplicação de lógica que poderia ser extraída | | | |
@@ -158,7 +158,7 @@ A forma como você comenta importa tanto quanto o que você comenta. Siga estas 
 
 ---
 
-## Escala de severidade dos comentários no GitHub
+## Escala de severidade dos comentários no PR
 
 Use etiquetas nos comentários para clareza:
 
@@ -172,4 +172,4 @@ Use etiquetas nos comentários para clareza:
 
 ---
 
-*CIN0136 — Desenvolvimento de Software · CIn-UFPE · 2026.1*
+*CIN0136 — Desenvolvimento de Software · CIn-UFPE*

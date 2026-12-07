@@ -111,7 +111,7 @@ To <endereço do repositório da equipe>
 v1.0
 ```
 
-A tag aparece no GitHub, em **Code** → **Tags**. O deploy precisa estar rodando essa versão.
+A tag aparece na página do repositório, em **Code** → **Tags** (o mesmo caminho no GitHub e no GitLab). O deploy precisa estar rodando essa versão.
 
 ---
 
@@ -250,7 +250,7 @@ Exemplo da seção "Feira", com a ONG Raízes Urbanas:
 
 ## Checklist de saída
 
-- [ ] A tag `v1.0` está no GitHub, e o deploy roda essa versão
+- [ ] A tag `v1.0` está no repositório da equipe, e o deploy roda essa versão
 - [ ] Repositório e deploy sem dados pessoais; conferência registrada em `docs/entrega.md`
 - [ ] O stakeholder usou o produto sozinho, e os pontos em que travou estão registrados
 - [ ] O formulário foi entregue ao professor pelo stakeholder
