@@ -17,7 +17,7 @@ Prepare contas e ferramentas. Os laboratórios pedem que cada pessoa monte o amb
 
 | Requisito | Para quê | Fonte |
 |---|---|---|
-| Conta no GitHub | Repositório da equipe, pull requests, GitHub Projects, EI1 | [`docs/plano-ensino.md`](docs/plano-ensino.md) (§7.3), [PRA-04](aulas/pra/PRA-04-laboratorio-git-equipe.md) |
+| Conta no GitHub ou no GitLab do CIn, conforme a edição (a página do semestre diz qual) | Repositório da equipe, pull requests, quadro Kanban, EI1 | [`docs/plano-ensino.md`](docs/plano-ensino.md) (§7.3), [PRA-04](aulas/pra/PRA-04-laboratorio-git-equipe.md), [`projeto/plataforma-git.md`](projeto/plataforma-git.md) |
 | Git | Versionar o código da equipe | [FUN-03](aulas/fun/FUN-03-nivelamento-javascript-node-express.md), [PRA-04](aulas/pra/PRA-04-laboratorio-git-equipe.md) |
 | Node.js 22.13 ou mais recente (versão LTS), com npm | Rodar o backend, os testes e o ESLint | [FUN-03](aulas/fun/FUN-03-nivelamento-javascript-node-express.md) |
 | VS Code | Editor usado nos roteiros dos laboratórios | [FUN-03](aulas/fun/FUN-03-nivelamento-javascript-node-express.md), [`docs/plano-ensino.md`](docs/plano-ensino.md) (§7.3) |
@@ -30,7 +30,7 @@ npm --version    # 10 ou maior
 git --version    # qualquer versão
 ```
 
-Na [PRA-04 (Laboratório de Git em equipe)](aulas/pra/PRA-04-laboratorio-git-equipe.md) você configura o Git com o e-mail da sua conta do GitHub.
+Na [PRA-04 (Laboratório de Git em equipe)](aulas/pra/PRA-04-laboratorio-git-equipe.md) você configura o Git com o e-mail da sua conta na plataforma da edição (GitHub ou GitLab).
 
 ### 2. Como a semana funciona
 

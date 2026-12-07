@@ -215,8 +215,8 @@ Ver §3.
 
 | Ferramenta | Propósito | Quando entra no projeto |
 |------------|-----------|-------------------------|
-| Git / GitHub | Versionamento e colaboração | Sprint 0 — desde o primeiro dia |
-| GitHub Projects | Gestão de projeto (Kanban) | Sprint 0 — desde o primeiro dia |
+| Git + GitHub ou GitLab do CIn | Versionamento e colaboração; cada pessoa precisa de conta no GitHub ou no GitLab do CIn, conforme a edição (declarada na página do semestre) | Sprint 0 — desde o primeiro dia |
+| GitHub Projects ou Issue boards do GitLab | Gestão de projeto (Kanban) | Sprint 0 — desde o primeiro dia |
 | VS Code | IDE | Sprint 0 — nivelamento técnico |
 | Node.js 22.13 ou mais recente | Runtime JavaScript | Sprint 0 — nivelamento técnico |
 | Express | Framework backend | Sprint 0 — nivelamento técnico |
