@@ -6,7 +6,7 @@
 
 > Esta pasta reúne os **Exercícios Escolares (EE) já aplicados** na disciplina, sempre acompanhados do respectivo **espelho de correção**. O objetivo é duplo: oferecer aos alunos mais um material de estudo e revisão, e disponibilizar a professores e profissionais um banco de questões comentadas que pode ser reutilizado e adaptado.
 >
-> Os Exercícios Escolares são as **provas** descritas em [docs/avaliacao.md](../docs/avaliacao.md#3-provas--40-2--20). O EE1 cobre as Semanas 1–7; o EE2, todo o conteúdo do semestre. Não confundir com os Exercícios Individuais (EI1–EI4), que ficam em [`exercicios/`](../exercicios/).
+> Os Exercícios Escolares são as **provas** descritas em [docs/avaliacao.md](../docs/avaliacao.md#3-provas--40-2--20). O EE1 cobre as Semanas 1–7; o EE2, todo o conteúdo do semestre. A segunda chamada, para quem perdeu uma das provas, reaproveita questões do EE1 e do EE2. Não confundir com os Exercícios Individuais (EI1–EI4), que ficam em [`exercicios/`](../exercicios/).
 
 ---
 
@@ -16,6 +16,7 @@
 |----------|-----------|------|--------|---------|-------|---------|
 | 2026.2 | [EE1](2026-2/EE1/) | 13/10/2026 | Semanas 1–7 | Somatório · 10 questões + 1 bônus · 4 tipos (A–D) | [PDF](2026-2/EE1/CIN0136_2026_2_EE1.pdf) | [PDF](2026-2/EE1/CIN0136_2026_2_EE1_Espelho.pdf) |
 | 2026.2 | [EE2](2026-2/EE2/) | 17/11/2026 | Todo o conteúdo do semestre | Somatório · 10 questões + 2 bônus · 4 tipos (A–D) | [PDF](2026-2/EE2/CIN0136_2026_2_EE2.pdf) | [PDF](2026-2/EE2/CIN0136_2026_2_EE2_Espelho.pdf) |
+| 2026.2 | [Segunda chamada](2026-2/SegundaChamada/) | 01/12/2026 | Todo o conteúdo do semestre | Somatório · 10 questões + 2 bônus · versão única, questões do EE1 e do EE2 | [PDF](2026-2/SegundaChamada/CIN0136_2026_2_Segunda_Chamada.pdf) | [PDF](2026-2/SegundaChamada/CIN0136_2026_2_Segunda_Chamada_Espelho.pdf) |
 
 > Uma avaliação só é publicada aqui **depois** de aplicada e corrigida.
 
@@ -23,22 +24,22 @@
 
 ## O modelo somatório
 
-Os Exercícios Escolares podem ser objetivos diretos, objetivos no modelo somatório ou mistos (objetivas + dissertativas); ver [docs/avaliacao.md](../docs/avaliacao.md#3-provas--40-2--20). O EE1 e o EE2 de 2026.2 usaram o **modelo somatório com nota parcial**:
+Os Exercícios Escolares podem ser objetivos diretos, objetivos no modelo somatório ou mistos (objetivas + dissertativas); ver [docs/avaliacao.md](../docs/avaliacao.md#3-provas--40-2--20). O EE1, o EE2 e a segunda chamada de 2026.2 usaram o **modelo somatório com nota parcial**:
 
-- Cada questão traz um cenário e de 4 a 7 alternativas (EE1: 5 a 7; EE2: 4 a 7).
+- Cada questão traz um cenário e de 4 a 7 alternativas (EE1: 5 a 7; EE2 e segunda chamada: 4 a 7).
 - Cada alternativa vale uma potência de 2 conforme a sua posição: a 1ª vale 2, a 2ª vale 4, a 3ª vale 8, e assim por diante (2, 4, 8, 16, 32, 64, 128).
 - O aluno marca as alternativas que julga verdadeiras e escreve a **soma** dos valores marcados.
 - Correção de cada questão (vale 1,0 ponto):
   - marcou **qualquer alternativa falsa** → a questão vale 0,0;
   - marcou **só verdadeiras, mas não todas** → nota proporcional: (corretas marcadas ÷ total de corretas) × 1,0;
   - marcou **todas as corretas e nenhuma falsa** → 1,0.
-- Questões bônus somam por cima, de modo que a nota pode passar de 10,0 (EE1: Q11; EE2: Q11 e Q12).
+- Questões bônus somam por cima, de modo que a nota pode passar de 10,0 (EE1: Q11; EE2 e segunda chamada: Q11 e Q12).
 
 Como cada soma corresponde a uma única combinação de alternativas, o número escrito identifica exatamente o que foi marcado.
 
 ### Por que há "tipos" (A, B, C, D)?
 
-Para turmas grandes, a mesma avaliação é aplicada em quatro tipos paralelos. Eles cobrem os mesmos temas com o mesmo nível de dificuldade, mas diferem em pontos controlados:
+Para turmas grandes, a mesma avaliação é aplicada em quatro tipos paralelos (a segunda chamada, com turma pequena, tem versão única). Eles cobrem os mesmos temas com o mesmo nível de dificuldade, mas diferem em pontos controlados:
 
 | Tipo | O que muda em relação ao A |
 |------|----------------------------|
@@ -53,7 +54,7 @@ O tipo D é o mais instrutivo para estudo: compare-o com o A e observe como **um
 
 ## Como estudar com este material
 
-1. **Resolva antes de olhar o espelho.** Escolha um tipo, cronometre o tempo da prova (EE1: 2h; EE2: 1h40) e responda sem consulta, como na prova real.
+1. **Resolva antes de olhar o espelho.** Escolha um tipo, cronometre o tempo da prova (EE1: 2h; EE2 e segunda chamada: 1h40) e responda sem consulta, como na prova real.
 2. **Corrija pelo espelho.** Para cada alternativa, o espelho indica se é verdadeira ou falsa e **por quê**. Leia as justificativas mesmo das alternativas que você acertou: acertar pelo motivo errado também é um erro.
 3. **Resolva outro tipo da mesma questão**, principalmente o D, e veja se o seu raciocínio se sustenta quando o cenário muda.
 4. **Leve para o projeto.** Os cenários são análogos fictícios ao projeto de extensão (ONG Raízes Urbanas) e ao estudo de caso PetFood. Pergunte-se onde a mesma decisão aparece no trabalho da sua equipe.
@@ -80,10 +81,14 @@ exercicios-escolares/
     │   ├── README.md                  ← Escopo, temas e guia da avaliação
     │   ├── CIN0136_2026_2_EE1.pdf          ← Prova (tipos A, B, C e D)
     │   └── CIN0136_2026_2_EE1_Espelho.pdf  ← Espelho de correção comentado
-    └── EE2/
-        ├── README.md                  ← Escopo, temas e guia da avaliação
-        ├── CIN0136_2026_2_EE2.pdf          ← Prova (tipos A, B, C e D)
-        └── CIN0136_2026_2_EE2_Espelho.pdf  ← Espelho de correção comentado
+    ├── EE2/
+    │   ├── README.md                  ← Escopo, temas e guia da avaliação
+    │   ├── CIN0136_2026_2_EE2.pdf          ← Prova (tipos A, B, C e D)
+    │   └── CIN0136_2026_2_EE2_Espelho.pdf  ← Espelho de correção comentado
+    └── SegundaChamada/
+        ├── README.md                  ← Origem das questões, temas e guia
+        ├── CIN0136_2026_2_Segunda_Chamada.pdf          ← Prova (versão única)
+        └── CIN0136_2026_2_Segunda_Chamada_Espelho.pdf  ← Espelho de correção comentado
 ```
 
 ---

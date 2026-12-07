@@ -172,7 +172,8 @@ cin0136-2026-1/
     ├── README.md
     └── 2026-2/
         ├── EE1/
-        └── EE2/
+        ├── EE2/
+        └── SegundaChamada/
 ```
 
 ---
@@ -201,6 +202,7 @@ cin0136-2026-1/
 - ✏️ [Exercícios Escolares + espelhos de correção](exercicios-escolares/) · material de estudo e banco de questões comentadas
 - [EE1 — 2026.2](exercicios-escolares/2026-2/EE1/) · Semanas 1–7 · prova (tipos A–D) + espelho
 - [EE2 — 2026.2](exercicios-escolares/2026-2/EE2/) · Todo o conteúdo do semestre · prova (tipos A–D) + espelho
+- [Segunda chamada — 2026.2](exercicios-escolares/2026-2/SegundaChamada/) · Todo o conteúdo do semestre · prova (versão única, questões do EE1 e do EE2) + espelho
 
 ### Materiais por semana
 | Semana | Tema central |
