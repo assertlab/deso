@@ -21,7 +21,7 @@ fontes:
 
 📖 _Engenharia de Software em Dimensões_ — Cap. 9, seção 9.2.4 (Testes de Aceitação) + revisitar Cap. 7 (User Stories)
 
-**Traga para a aula:** o backlog do projeto com os critérios de aceitação Gherkin escritos em [Engenharia de requisitos assistida por IA (REQ-04)](../req/REQ-04-requisitos-assistidos-ia.md), no quadro da equipe (ou no Strateegia, se a turma usar).
+**Traga para a aula:** o backlog do projeto com os critérios de aceitação Gherkin escritos em [REQ-04 (Engenharia de requisitos assistida por IA)](../req/REQ-04-requisitos-assistidos-ia.md), no quadro da equipe (ou no Strateegia, se a turma usar).
 
 ---
 
@@ -62,9 +62,9 @@ Requisito → Comportamento esperado → Cenário Gherkin → Código → Teste 
 
 Vocês já percorreram as primeiras etapas desse caminho:
 
-- **[Requisitos funcionais, não funcionais e elicitação (REQ-01)](../req/REQ-01-requisitos-e-elicitacao.md) e [User Stories, backlog e priorização formal (REQ-02)](../req/REQ-02-user-stories-backlog-priorizacao.md):** user stories escritas
+- **[REQ-01 (Requisitos funcionais, não funcionais e elicitação)](../req/REQ-01-requisitos-e-elicitacao.md) e [REQ-02 (User Stories, backlog e priorização formal)](../req/REQ-02-user-stories-backlog-priorizacao.md):** user stories escritas
 - **REQ-04:** critérios de aceitação em Gherkin, no quadro da equipe (ou no Strateegia, se a turma usar)
-- **[O que é qualidade de software? Atributos e critérios (QUA-01)](../qua/QUA-01-o-que-e-qualidade.md) e [Medição de qualidade e cultura de qualidade contínua (QUA-02)](../qua/QUA-02-medicao-cultura-qualidade.md):** Definition of Done com "funcionalidade testada"
+- **[QUA-01 (O que é qualidade de software? Atributos e critérios)](../qua/QUA-01-o-que-e-qualidade.md) e [QUA-02 (Medição de qualidade e cultura de qualidade contínua)](../qua/QUA-02-medicao-cultura-qualidade.md):** Definition of Done com "funcionalidade testada"
 - **Laboratório de Vitest:** testes unitários e de integração com Vitest
 - **Hoje:** cenários BDD formais → amanhã: testes automatizados com Playwright
 
