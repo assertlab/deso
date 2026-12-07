@@ -101,7 +101,7 @@ Cinco momentos formais de avaliação, cada um com o stakeholder presente. A equ
 
 **Entrega formal ao stakeholder — fase de Encerramento**
 
-A equipe entrega ao parceiro: repositório com código, deploy funcional, README completo e guia de uso. O stakeholder preenche o [Formulário de Feedback](../projeto/formulario-feedback-stakeholder.md), que integra a avaliação deste bloco.
+A equipe entrega ao parceiro: repositório com código, deploy funcional e README completo, incluindo a seção "Como usar" (ver [PRJ-10 (Entrega formal ao stakeholder (feira))](../aulas/prj/PRJ-10-entrega-formal-stakeholder-feira.md)). O stakeholder preenche o [Formulário de Feedback](../projeto/formulario-feedback-stakeholder.md), que integra a avaliação deste bloco.
 
 **Apresentação acadêmica — fase de Encerramento**
 
@@ -120,6 +120,16 @@ A equipe entrega ao parceiro: repositório com código, deploy funcional, README
 | **Profundidade técnica** | 30% | As decisões técnicas são explicadas com fundamento? Os desafios são apresentados honestamente? |
 | **Demonstração do produto** | 25% | O produto funciona ao vivo? A demo cobre os casos de uso principais? |
 | **Reflexão sobre o impacto** | 20% | A equipe articula o que o produto mudou para o stakeholder? O que faria diferente? |
+
+### 2.3 Avaliação por pares dentro da equipe
+
+**Instrumento.** Cada estudante avalia cada colega da própria equipe, de 1 (raramente) a 5 (sempre), nos quatro compromissos com a equipe do [código de conduta](codigo-conduta.md), seção 2: presença e responsabilidade, contribuição equitativa, comunicação respeitosa e transparência sobre dificuldades. Toda nota 1, 2 ou 5 vem com um exemplo concreto. O instrumento completo está em [PRJ-11 (Apresentações acadêmicas)](../aulas/prj/PRJ-11-apresentacoes-academicas.md).
+
+**Momento.** Na sessão das apresentações acadêmicas, individualmente e em silêncio. A avaliação cobre o projeto inteiro, não a apresentação do dia.
+
+**Uso.** As respostas vão só para o professor; a equipe não vê as notas individuais. Notas sem exemplo pesam menos, e notas extremas sem exemplo levam a uma conversa individual. O código de conduta (seção 4.4) pede honestidade: "nem por amizade nem por ressentimento".
+
+**Peso na nota:** ⚠️ *[A DEFINIR PELO PROFESSOR]*
 
 ---
 
