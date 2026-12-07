@@ -3,6 +3,8 @@
 Trechos semanais do plano de ensino (v8), movidos de [`docs/plano-ensino.md`](../../docs/plano-ensino.md) sem alteração de conteúdo. O plano de ensino guarda só a parte permanente; a ordem das aulas por ID está no [calendário do semestre](README.md).
 
 > A §4 é de uma versão anterior do plano e diverge da §3.1. Vale a §3.1, conferida com o calendário.
+>
+> A reta final (Sprint 5, apresentações acadêmicas e prova final) foi ajustada à planilha corrigida em 07/12/2026.
 
 ## Horários
 
@@ -38,11 +40,12 @@ Trechos semanais do plano de ensino (v8), movidos de [`docs/plano-ensino.md`](..
 │  → Cada sprint: Review com stakeholder na quinta da semana de fecho     │
 ├─────────────────────────────────────────────────────────────────────────┤
 │                    ENCERRAMENTO — Entrega e Reflexão                    │
-│                        Semanas 14–16 (3 semanas)                        │
+│                        Semanas 14–17 (4 semanas)                        │
 │                                                                         │
 │  Sem 14: Reflexão + Prova 2 + Entrega formal ao stakeholder (feira)     │
-│  Sem 15: Estabilização + Apresentações Acadêmicas + Segunda-chamada     │
-│  Sem 16: Apresentações + Prova Final                                    │
+│  Sem 15: Estabilização (Sprint 5) + Segunda-chamada                     │
+│  Sem 16: Sprint 5 Review + Apresentações Acadêmicas                     │
+│  Sem 17: Prova Final                                                    │
 │                                                                         │
 │  → Entrega: Produto funcional + Feedback + Reflexão individual          │
 └─────────────────────────────────────────────────────────────────────────┘
@@ -55,7 +58,7 @@ Trechos semanais do plano de ensino (v8), movidos de [`docs/plano-ensino.md`](..
 | **Sprint 0** — Descoberta e Preparação | Entender o problema, elicitar requisitos, prototipar e fechar escopo | 1–4 | Protótipo hi-fi validado + Backlog priorizado + Escopo fechado com stakeholder |
 | **Sprint Week (CBSOFT)** — Ponte | Primeiras features de forma autônoma; gerar dores de código que motivam Arquitetura | 5 | Mínimo 2 features funcionando + registro de decisões técnicas |
 | **Sprints 1–4** — Construção Incremental | Arquitetura, testes, refactoring, code review e estabilização | 6–13 | MVP funcional, testado e documentado |
-| **Encerramento** — Entrega e Reflexão | Entrega formal, apresentações e reflexão | 14–16 | Produto entregue ao stakeholder + Feedback formal + Documento de Reflexão individual |
+| **Encerramento** — Entrega e Reflexão | Entrega formal, Sprint 5 (estabilização final), apresentações e reflexão | 14–17 | Produto entregue ao stakeholder + Feedback formal + Documento de Reflexão individual |
 
 ## Ementa → livro-texto → semanas
 
@@ -113,7 +116,7 @@ O semestre é organizado em **quatro fases**, conduzidas como ciclos ágeis base
 
 **Sprints 1–4 — Construção Incremental (Semanas 6–13).** Construção do MVP em ciclos de ~2 semanas, cada um encerrado por uma *review* com o stakeholder. A teoria de cada quinzena é calibrada para o que a equipe precisa naquele momento: arquitetura e C4 (Sprint 1), testes (Sprint 2), refactoring e manutenção (Sprint 3), code review e containerização (Sprint 4).
 
-**Encerramento — Entrega e Reflexão (Semanas 14–16).** Entrega formal do produto ao stakeholder em formato feira, apresentações acadêmicas, provas e reflexão individual sobre a jornada.
+**Encerramento — Entrega e Reflexão (Semanas 14–17).** Entrega formal do produto ao stakeholder em formato feira, Sprint 5 (estabilização final, com review na Semana 16), apresentações acadêmicas, provas e reflexão individual sobre a jornada.
 
 ### 3.1 Estrutura Semana a Semana
 
@@ -133,8 +136,9 @@ O semestre é organizado em **quatro fases**, conduzidas como ciclos ágeis base
 | 12 | Code Review avançado + Documentação | Sprint 4 | Code review cruzado + documentação atualizada |
 | 13 | Containerização (Docker/Compose) + Estabilização | Sprint 4 | MVP estabilizado + EI4 (Reflexão) · ✅ Review Sprint 4 |
 | 14 | Reflexão + Prova 2 + Entrega formal (feira) | Encerramento | Produto entregue + feedback do stakeholder |
-| 15 | Estabilização + Apresentações Acadêmicas | Encerramento | Apresentação formal + peer evaluation |
-| 16 | Apresentações + Prova Final | Encerramento | — |
+| 15 | Estabilização (Sprint 5) + Segunda-chamada | Encerramento | MVP estabilizado |
+| 16 | Sprint 5 Review + Apresentações Acadêmicas | Encerramento | Apresentação formal + peer evaluation · ✅ Review Sprint 5 |
+| 17 | Prova Final | Encerramento | — |
 
 > **Feriados de segunda-feira em 2026.2:** 07/09 (Independência), 12/10 (N. Sra. Aparecida) e 02/11 (Finados). Os ajustes de calendário decorrentes estão refletidos na planilha de plano de aulas.
 
@@ -175,6 +179,7 @@ O semestre é organizado em **quatro fases**, conduzidas como ciclos ágeis base
 | Sprint 3 Review | Sprint 3 | ~ Semana 11 | Validar qualidade e ajustes |
 | Sprint 4 Review | Sprint 4 | ~ Semana 13 | Validar estabilização do MVP |
 | Entrega formal (feira) | Encerramento | ~ Semana 14 | Entrega do produto + feedback estruturado do demandante |
+| Sprint 5 Review | Encerramento | ~ Semana 16 | Validar a estabilização final do MVP |
 
 ## Provas
 
@@ -189,7 +194,7 @@ Escopo e época das provas como estavam em `docs/avaliacao.md` (§3) e no plano 
 
 Plano de ensino, §1.5: "Duas provas escritas individuais (previstas para as Semanas 9 e 14; a semana pode mudar conforme o calendário, mas a Prova 1 cobre sempre as Semanas 1–7 e a Prova 2, todo o semestre)".
 
-**Registro 2026.2:** a Prova 1 (EE1) foi aplicada em 13/10/2026, cobrindo as Semanas 1–7. A Prova 2 (EE2) foi aplicada em 17/11/2026, cobrindo todo o conteúdo do semestre. A segunda chamada foi aplicada em 01/12/2026, cobrindo todo o conteúdo do semestre (versão única, com questões do EE1 e do EE2). As provas finais não são publicadas.
+**Registro 2026.2:** a Prova 1 (EE1) foi aplicada em 13/10/2026, cobrindo as Semanas 1–7. A Prova 2 (EE2) foi aplicada em 17/11/2026, cobrindo todo o conteúdo do semestre. A segunda chamada foi aplicada em 01/12/2026, cobrindo todo o conteúdo do semestre (versão única, com questões do EE1 e do EE2). A prova final foi marcada para 14/12/2026. As provas finais não são publicadas.
 
 ## Visão do semestre (README)
 
@@ -207,4 +212,4 @@ O semestre percorre quatro fases, conduzidas como ciclos ágeis baseados em spri
 | **Sprint 2** — Features core do MVP | 8–9 | Testes (Vitest e Playwright), BDD · Sprint 2 Review |
 | **Sprint 3** — Qualidade e evolução | 10–11 | Refactoring, manutenção, dívida técnica · Sprint 3 Review |
 | **Sprint 4** — Estabilização e entrega | 12–13 | Code review avançado, documentação, containerização · Sprint 4 Review |
-| **Encerramento** — Entrega e Reflexão | 14–16 | Entrega formal ao stakeholder, apresentações, provas |
+| **Encerramento** — Entrega e Reflexão | 14–17 | Entrega formal ao stakeholder, Sprint 5 Review, apresentações, provas |

@@ -54,11 +54,14 @@ Dados em [`calendario.csv`](calendario.csv).
 | [14](semana-14.md) | 19/11 | qui | — | Reservado (qui): Entrega formal ao stakeholder (feira) |
 | 15 | 23/11 | seg | — | Sem tema na planilha |
 | 15 | 24/11 | ter | — | Sem tema na planilha |
-| 15 | 26/11 | qui | — | Planilha: 'Sprint 4 Review + Estabilização' (repete a Sem 13; confirmar) |
+| 15 | 26/11 | qui | — | Reservado (qui): desenvolvimento e consolidação do MVP |
 | 15 | 30/11 | seg | — | Sem tema na planilha; semana sem rótulo |
 | 15 | 01/12 | ter | — | Segunda chamada |
-| 16 | 03/12 | qui | — | Apresentações acadêmicas (planilha: Sem 16, na mesma semana de 01/12 rotulada Sem 15) |
-| 16 | 07/12 | seg | — | PROVA FINAL |
+| 16 | 03/12 | qui | — | Reservado (qui): Sprint 5 Review + estabilização final do MVP |
+| 16 | 07/12 | seg | — | Sem tema na planilha |
 | 16 | 08/12 | ter | — | Sem tema na planilha |
-| 16 | 10/12 | qui | — | Sem tema na planilha |
+| 16 | 10/12 | qui | — | Reservado (qui): Apresentações acadêmicas |
 | 16 | 12/12 | sab | — | Último dia de atividade acadêmica 2026.2 |
+| 17 | 14/12 | seg | — | PROVA FINAL |
+| 17 | 15/12 | ter | — | Sem tema na planilha |
+| 17 | 17/12 | qui | — | Sem tema na planilha |
