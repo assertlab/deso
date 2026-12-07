@@ -4,7 +4,7 @@
 
 ---
 
-> **Como usar esta rubrica:** Aplique a cada Pull Request que você revisar. Avalie cada dimensão, registre comentários no próprio PR do GitHub e informe a decisão final ao final da revisão. O objetivo não é punir — é garantir que o código que entra no repositório principal atende a um padrão acordado por toda a equipe.
+> **Como usar esta rubrica:** Aplique a cada Pull Request que você revisar. Avalie cada dimensão, registre comentários no próprio PR (no GitLab, merge request) e informe a decisão final ao final da revisão. O objetivo não é punir — é garantir que o código que entra no repositório principal atende a um padrão acordado por toda a equipe.
 >
 > A rubrica é usada pelo revisor. O autor do PR não preenche — ele responde aos comentários.
 
@@ -158,7 +158,7 @@ A forma como você comenta importa tanto quanto o que você comenta. Siga estas 
 
 ---
 
-## Escala de severidade dos comentários no GitHub
+## Escala de severidade dos comentários no PR
 
 Use etiquetas nos comentários para clareza:
 

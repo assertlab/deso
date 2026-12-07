@@ -48,7 +48,7 @@ Ao final do laboratório, a equipe será capaz de:
 - **[QUA-02 (Medição de qualidade e cultura de qualidade contínua)](QUA-02-medicao-cultura-qualidade.md):** qualidade contínua e o que é uma Definition of Done. Cada pessoa traz uma proposta de Definition of Done, como pedido no fim da aula.
 - **[REQ-02 (User Stories, backlog e priorização formal)](../req/REQ-02-user-stories-backlog-priorizacao.md):** user stories e critérios de aceitação no formato Dado/Quando/Então.
 - **No repositório e no quadro da equipe:** as histórias com dois critérios de aceitação e o campo **MoSCoW**, de [REQ-05 (Oficina de backlog: user stories, MoSCoW e recorte do MVP)](../req/REQ-05-oficina-backlog.md); os registros dos encontros com o stakeholder em `docs/contatos/`; `docs/canvas-visao.md`, se a equipe já tem.
-- **No computador:** acesso ao repositório e ao quadro da equipe no GitHub. Uma pessoa com o repositório clonado, para o pull request do fechamento.
+- **No computador:** acesso ao repositório e ao quadro da equipe. Uma pessoa com o repositório clonado, para o pull request do fechamento.
 
 ---
 
