@@ -402,15 +402,11 @@ Resposta revisada (se mudou):
 
 ---
 
-## 12. Para o próximo encontro (laboratório — Sprint 1 Review)
+## 12. Para o laboratório
 
-No **laboratório**, vocês têm o **Sprint 1 Review com o parceiro**. Isso significa:
+Os diagramas do projeto são desenhados em equipe no [ARQ-07 (Workshop de C4 e ADR no repositório)](ARQ-07-workshop-c4-adr.md): o N1 e o N2 em Mermaid, num pull request para `docs/arquitetura.md`. O N3 é opcional.
 
-- O **Diagrama de Contexto (N1)** deve estar pronto para mostrar ao parceiro — ele não sabe programar, mas consegue validar se os atores e conexões fazem sentido
-- O **Diagrama de Contêiner (N2)** deve estar no repositório — commitado, não só no papel
-- A **demo do produto** deve mostrar pelo menos uma feature funcional de ponta a ponta
-
-📋 **Entregável desta semana:** Diagramas C4 N1 e N2 commitados no repositório + esboço do N3
+📋 **Tragam as respostas das seções 4 e 5** ("Agora faça para o SEU projeto"). Elas são o ponto de partida do workshop. Não é preciso commitar nada antes dele.
 
 ---
 

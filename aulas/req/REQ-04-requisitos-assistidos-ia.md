@@ -223,7 +223,7 @@ Ao final da aula, sua equipe deve ter:
 
 ## 7. Para o laboratório — Tarefa de transferência
 
-🎯 **Agora vale para o seu projeto real.** Aplique o processo que treinou no PetFood — mas com uma diferença importante: o escopo do seu projeto **já foi aprovado pelo stakeholder** (Canvas de Visão, no Sprint 0). Você **não vai recriá-lo** — vai **auditá-lo e refiná-lo** com apoio de IA, e então gerar o backlog.
+🎯 **Agora vale para o seu projeto real.** Aplique o processo que treinou no PetFood — mas com uma diferença importante: o escopo do seu projeto **já foi aprovado pelo stakeholder** (Canvas de Visão, no Sprint 0). Você **não vai recriá-lo** — vai **auditá-lo e refiná-lo** com apoio de IA, e fazer o mesmo com o backlog que já existe.
 
 **Parte 1 — Auditoria do escopo (não recriação):**
 
@@ -231,12 +231,12 @@ Ao final da aula, sua equipe deve ter:
 - Use a IA para **auditar** o Canvas: que personas ficaram de fora? que requisito não funcional está implícito e não foi dito? a fronteira do MVP tem ambiguidades?
 - Registre o que a auditoria revelou (sem alterar o escopo aprovado — isso se conversa com o stakeholder)
 
-**Parte 2 — Backlog do projeto real:**
+**Parte 2 — Auditoria do backlog do projeto real:**
 
-- Um backlog inicial de **5–8 histórias**, dentro da fronteira do MVP aprovada, cada uma com:
+- Escolham **5–8 histórias da coluna Backlog** do quadro, começando pelas Must que a equipe vai construir em seguida, e auditem cada uma:
   - avaliação INVEST
-  - pelo menos 1 critério de aceitação em Gherkin **com caso de falha**
-  - classificação MoSCoW
+  - pelo menos 1 critério de aceitação em Gherkin **com caso de falha** (escrevam o que faltar)
+  - classificação MoSCoW confirmada
 - Uma lista de **perguntas em aberto** para levar ao stakeholder no laboratório (as lacunas que a auditoria e a elicitação assistida revelaram)
 
 **Entregar antes da sessão de laboratório.**
