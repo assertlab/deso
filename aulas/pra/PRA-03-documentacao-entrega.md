@@ -169,7 +169,7 @@ Anote aqui:
 
 ### Exemplo B
 
-```markdown
+````markdown
 # Sistema de Gestão de Reservas — ONG Recife Verde
 
 Plataforma web para gerenciamento de reservas de espaços comunitários,
@@ -222,6 +222,7 @@ docs/
 ```
 [Lista de membros e contatos]
 ```
+````
 
 **O que este README faz bem?**
 
