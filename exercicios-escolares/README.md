@@ -59,7 +59,7 @@ O tipo D é o mais instrutivo para estudo: compare-o com o A e observe como **um
 
 ## Como estudar com este material
 
-1. **Resolva antes de olhar o espelho.** Escolha um tipo, cronometre o tempo da prova (2026.2 — EE1: 2h; EE2 e segunda chamada: 1h40; 2026.1 — EE1 e EE2: 2h; segunda chamada: 1h50) e responda sem consulta, como na prova real.
+1. **Resolva antes de olhar o espelho.** Se a prova tiver tipos (A–D), escolha um; cronometre o tempo da prova (2026.2 — EE1: 2h; EE2 e segunda chamada: 1h40; 2026.1 — EE1 e EE2: 2h; segunda chamada: 1h50) e responda sem consulta, como na prova real.
 2. **Corrija pelo espelho.** Para cada alternativa, o espelho indica se é verdadeira ou falsa e **por quê**. Leia as justificativas mesmo das alternativas que você acertou: acertar pelo motivo errado também é um erro. Nas provas dissertativas (EE1 e EE2 de 2026.1), o espelho traz uma resposta modelo por questão, não V/F.
 3. **Resolva outro tipo da mesma questão**, principalmente o D, e veja se o seu raciocínio se sustenta quando o cenário muda.
 4. **Leve para o projeto.** Os cenários são análogos fictícios ao projeto de extensão (ONG Raízes Urbanas) e ao estudo de caso PetFood. Pergunte-se onde a mesma decisão aparece no trabalho da sua equipe.
