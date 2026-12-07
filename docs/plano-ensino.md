@@ -209,8 +209,7 @@ Ver §3.
 1. MARTIN, R. C. *Clean Code: A Handbook of Agile Software Craftsmanship.* Prentice Hall, 2008.
 2. EVANS, E. *Domain-Driven Design.* Alta Books, 3ª ed.
 3. SMART, J. *BDD in Action.* Manning Publications, 1st ed.
-4. **GARCIA, V. C.; MEDEIROS, R. P.** *Sinfonia: Metodologia para Desenvolvimento de Produtos de IA.* TDS Books, 2025.
-5. FORSGREN, N.; HUMBLE, J.; KIM, G. *Accelerate.* IT Revolution Press, 2018.
+4. FORSGREN, N.; HUMBLE, J.; KIM, G. *Accelerate.* IT Revolution Press, 2018.
 
 ### 7.3 Stack Tecnológica e Ferramentas
 

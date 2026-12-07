@@ -1,6 +1,6 @@
 # Canvas de Visão do Projeto — Template
 
-**CIN0136: Desenvolvimento de Software · Mini-Sinfonia · Sprint 0**
+**CIN0136: Desenvolvimento de Software · Sprint 0**
 
 ---
 

@@ -197,7 +197,6 @@ Para seguir o semestre, comece por [`semestres/2026-2/`](semestres/2026-2/). Par
 6. EVANS, E. *Domain-Driven Design.* Alta Books, 3ª ed.
 7. SMART, J. *BDD in Action.* Manning Publications, 1st ed.
 8. FORSGREN, N.; HUMBLE, J.; KIM, G. *Accelerate.* IT Revolution Press, 2018.
-9. GARCIA, V. C.; MEDEIROS, R. P. *Sinfonia: Metodologia para Desenvolvimento de Produtos de IA.* TDS Books, 2025.
 
 ### Referências de apoio (temas fora dos livros-texto)
 - NYGARD, M. *Documenting Architecture Decisions.* 2011. — cognitect.com/blog/2011/11/15/documenting-architecture-decisions
