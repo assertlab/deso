@@ -1,6 +1,6 @@
 # Rubrica de Code Review
 
-**CIN0136: Desenvolvimento de Software · CIn-UFPE · 2026.1**
+**CIN0136: Desenvolvimento de Software · CIn-UFPE**
 
 ---
 
@@ -68,7 +68,7 @@
 
 | Critério | ✅ OK | ⚠️ Ajuste necessário | ❌ Bloqueante |
 |----------|-------|---------------------|--------------|
-| Nomes de variáveis, funções e arquivos são descritivos e em inglês | | | |
+| Nomes de variáveis, funções e arquivos são descritivos e consistentes com a convenção da equipe | | | |
 | Funções têm uma responsabilidade clara (não fazem "tudo") | | | |
 | Não há código comentado ou `console.log` de debug esquecido | | | |
 | Não há duplicação de lógica que poderia ser extraída | | | |
@@ -172,4 +172,4 @@ Use etiquetas nos comentários para clareza:
 
 ---
 
-*CIN0136 — Desenvolvimento de Software · CIn-UFPE · 2026.1*
+*CIN0136 — Desenvolvimento de Software · CIn-UFPE*

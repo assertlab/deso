@@ -1,6 +1,6 @@
 # Formulário de Feedback do Stakeholder — Entrega Final
 
-**CIN0136: Desenvolvimento de Software · CIn-UFPE · 2026.1**
+**CIN0136: Desenvolvimento de Software · CIn-UFPE**
 
 ---
 
@@ -22,7 +22,7 @@
 
 **Equipe que atendeu seu projeto:** _______________________________________________
 
-**Data da entrega formal:** _____ / _____ / 2026
+**Data da entrega formal:** _____ / _____ / _____
 
 ---
 
@@ -175,7 +175,7 @@
 
 **Assinatura:** _______________________________________________
 
-**Data:** _____ / _____ / 2026
+**Data:** _____ / _____ / _____
 
 ---
 
@@ -183,5 +183,5 @@
 
 ---
 
-*CIN0136 — Desenvolvimento de Software · CIn-UFPE · 2026.1*
+*CIN0136 — Desenvolvimento de Software · CIn-UFPE*
 *Projeto de Extensão — curricularização conforme Resolução CNE/CES nº 7/2018*

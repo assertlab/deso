@@ -4,6 +4,8 @@
 **Professores:** Kiev Santos da Gama e Vinicius Cardoso Garcia
 
 > Este arquivo é atualizado no início do semestre após a formação das equipes e alocação dos projetos (Semana 1, terça-feira).
+>
+> Cada equipe registra os seus acordos em `docs/acordos.md` no próprio repositório, a partir do [template de acordos de equipe](projeto/acordos-equipe-template.md).
 
 ---
 

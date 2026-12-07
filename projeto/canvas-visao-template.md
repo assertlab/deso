@@ -4,7 +4,7 @@
 
 ---
 
-> **Como usar este canvas:** Preencha em equipe ao final da Semana 5, após a validação do protótipo hi-fi com o stakeholder. Cada campo deve ser conciso — uma ou duas frases são suficientes para a maioria. O objetivo é alinhar a equipe e o stakeholder em torno de uma visão compartilhada antes de começar a construir.
+> **Como usar este canvas:** A equipe rascunha as seções 1 a 4 na [REQ-05 (Oficina de backlog: user stories, MoSCoW e recorte do MVP)](../aulas/req/REQ-05-oficina-backlog.md) e as valida com o stakeholder na [PRJ-06 (Validação do protótipo e fechamento de escopo)](../aulas/prj/PRJ-06-validacao-prototipo-escopo.md), que também preenche a seção 8. Cada campo deve ser conciso — uma ou duas frases são suficientes para a maioria. O objetivo é alinhar a equipe e o stakeholder em torno de uma visão compartilhada antes de começar a construir.
 >
 > O canvas preenchido deve ser versionado no repositório da equipe em `docs/canvas-visao.md` e atualizado se o escopo mudar significativamente após qualquer Sprint Review.
 
@@ -68,13 +68,13 @@
 - [ ] `[Funcionalidade 4]`
 - [ ] `[Funcionalidade 5]`
 
-### 🔜 Fora do MVP, mas identificado (Could have — próximas versões)
+### 🔜 Fora do MVP, mas identificado (Should e Could have — próximas versões)
 
 - `[Item 1]`
 - `[Item 2]`
 - `[Item 3]`
 
-### ❌ Fora do escopo (Won't have — não será feito neste semestre)
+### ❌ Fora do escopo (Won't have — não será feito nesta versão)
 
 - `[Item 1]`
 - `[Item 2]`
@@ -108,31 +108,31 @@
 
 ---
 
-## 📅 7. Marcos do Semestre
+## 📅 7. Marcos do projeto
 
-> *Visão de alto nível do que será entregue em cada sprint. Será refinada com o backlog completo.*
+> *Visão de alto nível do que será entregue em cada sprint. Será refinada com o backlog completo. As datas estão na página do semestre; copiem-nas para a coluna "Data".*
 
 | Marco | Data | O que será entregue |
 |-------|------|-------------------|
-| ✅ Review Sprint 0 | 09/04 (Qui) | Protótipo hi-fi validado + backlog priorizado + escopo fechado |
-| ✅ Review Sprint 1 | 30/04 (Qui) | Primeiras funcionalidades funcionando |
-| ✅ Review Sprint 2 | 14/05 (Qui) | Features core do MVP |
-| ✅ Review Sprint 3 | 28/05 (Qui) | Qualidade e refactoring aplicados |
-| ✅ Review Sprint 4 | 11/06 (Qui) | MVP estabilizado, documentado e pronto para entrega |
-| 🎯 Entrega formal | 18/06 (Qui) | Produto entregue ao stakeholder |
-| 🎤 Apresentação | 29–30/06 | Apresentação acadêmica final |
+| ✅ Review Sprint 0 | | Protótipo hi-fi validado + backlog priorizado + escopo fechado |
+| ✅ Review Sprint 1 | | Primeiras funcionalidades funcionando |
+| ✅ Review Sprint 2 | | Features core do MVP |
+| ✅ Review Sprint 3 | | Qualidade e refactoring aplicados |
+| ✅ Review Sprint 4 | | MVP estabilizado, documentado e pronto para entrega |
+| 🎯 Entrega formal | | Produto entregue ao stakeholder |
+| 🎤 Apresentação | | Apresentação acadêmica final |
 
 ---
 
 ## ✍️ 8. Validação do Stakeholder
 
-> *Este canvas foi apresentado e validado com o stakeholder na Semana 5 (09/04).*
+> *Este canvas foi apresentado e validado com o stakeholder no fechamento de escopo (PRJ-06).*
 
 **Stakeholder:** _______________________________________________
 
 **Organização:** _______________________________________________
 
-**Data da validação:** _____ / _____ / 2026
+**Data da validação:** _____ / _____ / _____
 
 **O stakeholder aprovou o escopo?** ☐ Sim ☐ Sim, com ajustes ☐ Não (ver observações)
 
@@ -159,4 +159,4 @@
 ---
 
 *Canvas de Visão — adaptado da Metodologia Sinfonia (Garcia & Medeiros, 2025) para o contexto do 2º período*
-*CIN0136 — Desenvolvimento de Software · CIn-UFPE · 2026.1*
+*CIN0136 — Desenvolvimento de Software · CIn-UFPE*
