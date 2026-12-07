@@ -18,7 +18,7 @@
 | 2026.2 | [EE2](2026-2/EE2/) | 17/11/2026 | Todo o conteúdo do semestre | Somatório · 10 questões + 2 bônus · 4 tipos (A–D) | [PDF](2026-2/EE2/CIN0136_2026_2_EE2.pdf) | [PDF](2026-2/EE2/CIN0136_2026_2_EE2_Espelho.pdf) |
 | 2026.2 | [Segunda chamada](2026-2/SegundaChamada/) | 01/12/2026 | Todo o conteúdo do semestre | Somatório · 10 questões + 2 bônus · versão única, questões do EE1 e do EE2 | [PDF](2026-2/SegundaChamada/CIN0136_2026_2_Segunda_Chamada.pdf) | [PDF](2026-2/SegundaChamada/CIN0136_2026_2_Segunda_Chamada_Espelho.pdf) |
 
-> Uma avaliação só é publicada aqui **depois** de aplicada e corrigida.
+> Uma avaliação só é publicada aqui **depois** de aplicada e corrigida. As provas finais não são publicadas.
 
 ---
 
