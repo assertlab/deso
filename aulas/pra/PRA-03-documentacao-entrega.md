@@ -235,7 +235,7 @@ Anote aqui:
 ---
 
 ## 5. Checklist de entrega — documentação
-```
+
 Use este checklist antes do laboratório:
 
 **README**
@@ -258,7 +258,7 @@ Use este checklist antes do laboratório:
 **Código**
 - [ ] Sem comentários `// TODO` ou `// fix this later` não resolvidos na entrega
 - [ ] Sem código comentado sem justificativa
-```
+
 ---
 
 ## 6. A pergunta que mais importa
