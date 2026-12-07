@@ -23,7 +23,7 @@ fontes:
 
 ---
 
-Neste laboratório a equipe sente na prática por que um processo existe. Primeiro, vocês constroem algo para um "cliente" sem nenhum plano. Depois, constroem de novo com backlog, quadro e ciclos curtos, e comparam. No segundo bloco, vocês montam o quadro Kanban da equipe no GitHub Projects e estimam histórias com planning poker.
+Neste laboratório a equipe sente na prática por que um processo existe. Primeiro, vocês constroem algo para um "cliente" sem nenhum plano. Depois, constroem de novo com backlog, quadro e ciclos curtos, e comparam. No segundo bloco, vocês montam o quadro Kanban da equipe (GitHub Projects ou Issue boards do GitLab) e estimam histórias com planning poker.
 
 São dois blocos de 50 minutos, com a equipe formada em [FUN-02 (Ecossistema do desenvolvimento de software)](../fun/FUN-02-ecossistema-desenvolvimento-software.md). O quadro que sai daqui recebe o backlog construído com o stakeholder em [PRJ-05 (Construção do backlog com o stakeholder)](../prj/PRJ-05-construcao-backlog-stakeholder.md).
 
@@ -34,7 +34,7 @@ São dois blocos de 50 minutos, com a equipe formada em [FUN-02 (Ecossistema do 
 Ao final do laboratório, você será capaz de:
 
 1. Descrever, a partir da própria experiência, o que muda quando a equipe trabalha com backlog, quadro e ciclos curtos
-2. Configurar um quadro Kanban no GitHub Projects com colunas de fluxo e um campo de estimativa
+2. Configurar um quadro Kanban (GitHub Projects ou Issue boards do GitLab) com colunas de fluxo e um campo de estimativa
 3. Escrever um item de backlog como cartão, com título claro e descrição curta
 4. Estimar itens com planning poker e explicar por que a equipe discute as estimativas diferentes
 

@@ -88,7 +88,7 @@ Os papéis seguem `docs/acordos.md`. Na revisão, a equipe se divide em duas dup
 |---|---|
 | **Facilitador** | Cuida do tempo; na consolidação, lê os comentários da equipe antes do envio; conduz a conversa com a equipe parceira |
 | **Dupla do README** | Testa o README num computador que nunca teve o projeto; depois, revisa Funcionalidade e Testes |
-| **Dupla do código** | Revisa Legibilidade, Arquitetura e Documentação a partir da aba **Files changed** |
+| **Dupla do código** | Revisa Legibilidade, Arquitetura e Documentação a partir da aba **Files changed** (no GitLab, **Changes**) |
 | **Escriba** | No Bloco 2, anota o destino de cada comentário recebido e escreve a seção do registro |
 
 Com cinco pessoas, a terceira fica na dupla do código. Com três, a dupla do README revisa as cinco dimensões e a terceira pessoa testa o README. O facilitador e o escriba também revisam: o papel soma tarefas, não tira ninguém da revisão.
@@ -181,7 +181,7 @@ src/services/horas.js:15:export function calcularDuracaoMinutos(inicio, fim) {
 
 A mudança chega à rota `POST /time-entry` (`src/app.js:20`), e o PR não tem teste dessa rota com o formato novo. É um comentário.
 
-**Como comentar.** Na aba **Files changed**, passem o mouse sobre a linha, cliquem no **+** e escrevam. Escolham **Start a review**, não **Add single comment**: os comentários ficam pendentes até o envio. Cada comentário começa com uma etiqueta da [rubrica de code review](../../projeto/rubrica-code-review.md):
+**Como comentar.** Na aba **Files changed**, passem o mouse sobre a linha, cliquem no **+** e escrevam. Escolham **Start a review**, não **Add single comment**: os comentários ficam pendentes até o envio. No GitLab, na aba **Changes**, passem o mouse sobre o número da linha para comentar; escolham **Start a review**, não **Add comment now**, e enviem em **Your review → Submit review**. Cada comentário começa com uma etiqueta da [rubrica de code review](../../projeto/rubrica-code-review.md):
 
 | Etiqueta | Quando usar |
 |---|---|
@@ -339,7 +339,7 @@ Exemplo, com o Compasso:
 | A equipe parceira recebe 404 ao abrir o repositório | Convite não aceito, ou enviado para o usuário errado | O convite chega por e-mail (no GitHub, também em github.com/notifications); confiram o nome de usuário em **Settings** → **Collaborators** (no GitLab, **Manage → Members**) |
 | O comentário aparece na hora, um por um, e não como revisão | Foi usado **Add single comment** | Para os próximos, usem **Start a review**. Os que já foram ficam valendo |
 | `git switch <branch>` responde "invalid reference" | O clone foi feito antes de a branch subir, ou o nome tem erro de digitação | `git fetch` e copiem o nome da branch do topo do PR |
-| O projeto não sobe em 15 minutos | O README não basta | Parem: esse é o resultado do teste. Anotem onde travaram e sigam a revisão pela aba **Files changed** |
+| O projeto não sobe em 15 minutos | O README não basta | Parem: esse é o resultado do teste. Anotem onde travaram e sigam a revisão pela aba **Files changed** (no GitLab, **Changes**) |
 | O PR tem mais de 400 linhas | Muitas mudanças juntas | Revisem os arquivos de `src/` e os testes; comentem `[sugestão]` sobre o tamanho (rubrica, dimensão 5) |
 | A equipe autora quer discutir cada comentário | Leitura como ataque | Na conversa, discutam só os comentários anotados na leitura. O resto se resolve com a resposta escrita no PR |
 

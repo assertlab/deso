@@ -282,7 +282,7 @@ O `git status` entre o `add` e o `commit` mostra `All conflicts fixed but you ar
 [docs/equipe-bruno 95d882a] Merge remote-tracking branch 'origin/main' into docs/equipe-bruno
 ```
 
-Depois do `push`, o PR no GitHub deixa de mostrar o conflito. O revisor confere a aba **Files changed** (só a linha nova da pessoa deve aparecer), aprova e faz o merge.
+Depois do `push`, o PR deixa de mostrar o conflito. O revisor confere a aba **Files changed** (no GitLab, **Changes**; só a linha nova da pessoa deve aparecer), aprova e faz o merge.
 
 A próxima pessoa da ordem repete o Passo 3: `git fetch origin`, `git merge origin/main`, resolve, `add`, `commit --no-edit`, `push`. Quem já resolveu um conflito ajuda a próxima pessoa.
 
