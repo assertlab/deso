@@ -1,0 +1,39 @@
+name: Erro no material
+description: Link quebrado, comando que não funciona, trecho errado ou que contradiz outro.
+title: "[erro] <ID>: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Esta issue é pública.** Não escreva dados pessoais (seus ou de colegas, stakeholders ou professores) nem cole conteúdo do repositório da sua equipe. Descreva só o erro no material deste repositório.
+  - type: input
+    id: id
+    attributes:
+      label: ID da aula
+      description: O ID no nome do arquivo, por exemplo REQ-02. Se o erro não está numa aula, escreva "—".
+      placeholder: REQ-02
+    validations:
+      required: true
+  - type: input
+    id: caminho
+    attributes:
+      label: Caminho do arquivo
+      description: Caminho a partir da raiz do repositório.
+      placeholder: aulas/req/REQ-02-user-stories-backlog-priorizacao.md
+    validations:
+      required: true
+  - type: textarea
+    id: trecho
+    attributes:
+      label: Trecho com o erro
+      description: Copie o trecho, o link ou o comando. Se for um comando, cole também a mensagem de erro.
+      render: markdown
+    validations:
+      required: true
+  - type: textarea
+    id: correcao
+    attributes:
+      label: O que deveria ser
+      description: O que você esperava encontrar, ou a correção que propõe.
+    validations:
+      required: true
