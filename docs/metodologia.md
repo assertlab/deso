@@ -58,8 +58,8 @@ A estrutura semanal tem três momentos:
 | Momento | Quando | Propósito | Modo |
 |---------|--------|-----------|------|
 | **Preparação** | Antes da aula | Aquisição de conteúdo | Leitura individual do livro-texto ou fontes curadas |
-| **Debate e análise** | Encontros teóricos (segunda e terça) | Aprofundamento crítico | Debates estruturados, questões estruturantes, cenários de decisão |
-| **Prática e projeto** | Encontro prático (quinta, 4h) | Consolidação pela ação | Laboratórios, workshops, interação com stakeholder |
+| **Debate e análise** | Aulas teóricas | Aprofundamento crítico | Debates estruturados, questões estruturantes, cenários de decisão |
+| **Prática e projeto** | Laboratório (4h) | Consolidação pela ação | Laboratórios, workshops, interação com stakeholder |
 
 ### O papel do professor
 

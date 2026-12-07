@@ -46,12 +46,12 @@
 
 | Tema | Onde estudar |
 |------|--------------|
-| Fundamentos de ES, processos, Scrum e Kanban (Q1–Q3) | [Sem 1](../../../semanas/sem01/) · [Sem 2](../../../semanas/sem02/) |
-| Requisitos e User Stories (Q4–Q5) | [Sem 3](../../../semanas/sem03/) |
-| Escopo e requisitos assistidos por IA (Q7) | [Sem 4](../../../semanas/sem04/) |
-| Qualidade de software (Q6) | [Sem 5](../../../semanas/sem05/) |
-| Arquitetura, princípios de design, C4 e ADR (Q8–Q10) | [Sem 6](../../../semanas/sem06/) · [Sem 7](../../../semanas/sem07/) · [Template de ADR](../../../projeto/adr-template.md) |
-| Git e Pull Requests (Q11) | [Sem 4](../../../semanas/sem04/) · [EI1 — Portfólio Git](../../../exercicios/EI1-portfolio-git.md) |
+| Fundamentos de ES, processos, Scrum e Kanban (Q1–Q3) | [Semana 1](../../../semestres/2026-2/semana-01.md) · [Semana 2](../../../semestres/2026-2/semana-02.md) |
+| Requisitos e User Stories (Q4–Q5) | [Semana 3](../../../semestres/2026-2/semana-03.md) |
+| Escopo e requisitos assistidos por IA (Q7) | [Semana 5](../../../semestres/2026-2/semana-05.md) |
+| Qualidade de software (Q6) | [Semana 4](../../../semestres/2026-2/semana-04.md) |
+| Arquitetura, princípios de design, C4 e ADR (Q8–Q10) | [Semana 6](../../../semestres/2026-2/semana-06.md) · [Semana 7](../../../semestres/2026-2/semana-07.md) · [Template de ADR](../../../projeto/adr-template.md) |
+| Git e Pull Requests (Q11) | [Semana 5](../../../semestres/2026-2/semana-05.md) · [EI1 — Portfólio Git](../../../exercicios/EI1-portfolio-git.md) |
 
 ---
 

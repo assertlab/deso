@@ -47,15 +47,15 @@
 
 | Tema | Onde estudar |
 |------|--------------|
-| Scrum e Kanban (Q1) | [Sem 2](../../../semanas/sem02/) |
-| User stories e backlog (Q2) | [Sem 3](../../../semanas/sem03/) |
-| Escopo e requisitos assistidos por IA (Q3) | [Sem 4](../../../semanas/sem04/) |
-| Testes (Q4) | [Sem 9](../../../semanas/sem09/) |
-| Refactoring (Q5) | [Sem 10](../../../semanas/sem10/) |
-| Design e SOLID, debugging (Q6–Q7) | [Sem 11](../../../semanas/sem11/) |
-| Code review e documentação (Q8–Q9) | [Sem 12](../../../semanas/sem12/) |
+| Scrum e Kanban (Q1) | [Semana 2](../../../semestres/2026-2/semana-02.md) |
+| User stories e backlog (Q2) | [Semana 3](../../../semestres/2026-2/semana-03.md) |
+| Escopo e requisitos assistidos por IA (Q3) | [Semana 5](../../../semestres/2026-2/semana-05.md) |
+| Testes (Q4) | [Semana 8](../../../semestres/2026-2/semana-08.md) |
+| Refactoring (Q5) | [Semana 10](../../../semestres/2026-2/semana-10.md) |
+| Design e SOLID, debugging (Q6–Q7) | [Semana 11](../../../semestres/2026-2/semana-11.md) |
+| Code review e documentação (Q8–Q9) | [Semana 12](../../../semestres/2026-2/semana-12.md) |
 | Integradora: uma feature de ponta a ponta (Q10) | [Materiais por semana](../../../README.md#materiais-por-semana) |
-| Docker e Docker Compose (Q11–Q12) | [Sem 14](../../../semanas/sem14/) |
+| Docker e Docker Compose (Q11–Q12) | [Semana 13](../../../semestres/2026-2/semana-13.md) |
 
 ---
 

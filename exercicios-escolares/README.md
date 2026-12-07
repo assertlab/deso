@@ -63,7 +63,7 @@ O tipo D é o mais instrutivo para estudo: compare-o com o A e observe como **um
 
 ## Para professores e profissionais
 
-Fique à vontade para usar, adaptar e redistribuir as questões, nos termos da [licença MIT](../LICENSE) do repositório; agradecemos a citação da fonte. Algumas notas de uso:
+Fique à vontade para usar, adaptar e redistribuir as questões, nos termos da licença [CC BY-NC-SA 4.0](../LICENSE) do repositório (atribuição, uso não comercial e compartilhamento pela mesma licença); agradecemos a citação da fonte. Algumas notas de uso:
 
 - **Distratores plausíveis.** As alternativas falsas são inteiramente falsas (sem "premissa verdadeira + conclusão falsa"), mas costumam invocar princípios reais aplicados fora do seu domínio de validade.
 - **Ruído informacional.** Os cenários incluem detalhes irrelevantes de propósito; filtrar o que importa faz parte da competência avaliada. O espelho identifica esses ruídos.

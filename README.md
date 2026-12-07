@@ -6,7 +6,7 @@
 
 **Professores:** Kiev Gama e Vinicius Cardoso Garcia
 
-**Horários:** Segunda 18:50–20:30 (E132) · Terça 17:00–18:40 (E132) · Quinta 17:00–20:30 (Grad04)
+**Encontros:** duas aulas teóricas e um laboratório por semana. Dias, horários e salas do semestre corrente: [semestres/2026-2/](semestres/2026-2/).
 
 ---
 
@@ -78,17 +78,7 @@ flowchart TB
 
 ## Visão do semestre
 
-O semestre percorre quatro fases, conduzidas como ciclos ágeis baseados em sprints:
-
-| Fase | Semanas | Foco |
-|------|---------|------|
-| **Sprint 0** — Descoberta e Preparação | 1–4 | Entender o problema, elicitar requisitos, prototipar, fechar escopo |
-| **Sprint Week** — Ponte (evento) | 5 | Primeiras features de forma autônoma; qualidade como postura |
-| **Sprint 1** — Arquitetura e primeiras entregas | 6–7 | Design, arquitetura, C4, UML e ADR · Sprint 1 Review |
-| **Sprint 2** — Features core do MVP | 8–9 | Testes (Vitest e Playwright), BDD · Sprint 2 Review |
-| **Sprint 3** — Qualidade e evolução | 10–11 | Refactoring, manutenção, dívida técnica · Sprint 3 Review |
-| **Sprint 4** — Estabilização e entrega | 12–13 | Code review avançado, documentação, containerização · Sprint 4 Review |
-| **Encerramento** — Entrega e Reflexão | 14–16 | Entrega formal ao stakeholder, apresentações, provas |
+Calendário, datas e sequência do semestre corrente: [semestres/2026-2/](semestres/2026-2/).
 
 > Cada sprint de construção encerra com uma **Sprint Review** com o stakeholder. As datas exatas de reviews, provas e entregas estão na planilha de plano de aulas do semestre corrente.
 
@@ -138,43 +128,26 @@ Este README e o [plano de ensino](docs/plano-ensino.md) descrevem a estrutura e 
 ## Como navegar neste repositório
 
 ```
-cin0136-2026-1/
-│
-├── README.md                  ← Você está aqui
-├── equipes.md                 ← Equipes, stakeholders e contatos
-│
-├── docs/
-│   ├── plano-ensino.md        ← Plano de ensino completo
-│   ├── metodologia.md         ← Os 3 eixos e os ciclos de sprint em detalhe
-│   ├── avaliacao.md           ← Critérios, pesos e rubricas
-│   └── codigo-conduta.md      ← Código de Conduta e Ética
-│
-├── semanas/
-│   ├── sem01/                 ← Uma pasta por semana
-│   │   ├── README.md          ← Visão da semana (objetivos, leituras, entregáveis)
-│   │   ├── seg-material-aluno.md
-│   │   └── ter-material-aluno.md
-│   └── ...
-│
-├── projeto/
-│   ├── roteiro-primeiro-contato.md
-│   ├── formulario-feedback-stakeholder.md
-│   ├── adr-template.md
-│   └── rubrica-code-review.md
-│
-├── exercicios/
-│   ├── EI1-portfolio-git.md
-│   ├── EI2-documento-requisitos.md
-│   ├── EI3-testes-js.md
-│   └── EI4-reflexao-tecnica.md
-│
-└── exercicios-escolares/      ← Provas já aplicadas + espelhos de correção
-    ├── README.md
-    └── 2026-2/
-        ├── EE1/
-        ├── EE2/
-        └── SegundaChamada/
+deso/
+├── README.md              ← Você está aqui
+├── docs/                  ← Plano de ensino, metodologia, avaliação, código de conduta
+├── aulas/<area>/          ← Conteúdo das aulas por ID: ID-slug.md (material do aluno) + ID-slug.pdf (slides)
+├── semestres/2026-2/      ← Ordem e datas do semestre: calendário, índice e uma página por semana
+├── exemplos/              ← ADRs e Canvas de Visão de referência
+├── projeto/               ← Templates do projeto de extensão
+├── exercicios/            ← Exercícios individuais (EI1–EI4)
+└── exercicios-escolares/  ← Provas já aplicadas + espelhos de correção
 ```
+
+Para seguir o semestre, comece por [`semestres/2026-2/`](semestres/2026-2/). Para achar uma aula pelo tema, use [`aulas/`](aulas/).
+
+## Convenções
+
+- **IDs de conteúdo.** Cada aula tem um ID `AAA-NN` (ex.: `REQ-03`): prefixo de área + número. O número não indica ordem; a ordem de cada semestre vive em `semestres/<semestre>/`. ID descontinuado nunca é reaproveitado.
+- **Áreas:** `FUN` fundamentos · `PRO` processos · `REQ` requisitos e escopo · `QUA` qualidade · `ARQ` design e arquitetura · `TES` testes · `MAN` manutenção e debugging · `PRA` práticas colaborativas · `OPS` entrega e operação · `PRJ` projeto e encerramento.
+- **Nomes de arquivo:** `ID-slug.md`, com slug em minúsculas, sem acento e com hífen.
+- **Front matter.** Todo arquivo de `aulas/` começa com `id`, `titulo`, `tipo` (seg, ter, qui, apoio), `publico`, `status` (ativo, descontinuado) e `fontes`. Em que semestres cada aula foi usada fica no calendário de cada semestre.
+- **PDFs** não têm front matter: herdam os metadados do `.md` de mesmo nome.
 
 ---
 
@@ -200,31 +173,15 @@ cin0136-2026-1/
 
 ### Exercícios escolares (provas aplicadas)
 - ✏️ [Exercícios Escolares + espelhos de correção](exercicios-escolares/) · material de estudo e banco de questões comentadas
-- [EE1 — 2026.2](exercicios-escolares/2026-2/EE1/) · Semanas 1–7 · prova (tipos A–D) + espelho
-- [EE2 — 2026.2](exercicios-escolares/2026-2/EE2/) · Todo o conteúdo do semestre · prova (tipos A–D) + espelho
-- [Segunda chamada — 2026.2](exercicios-escolares/2026-2/SegundaChamada/) · Todo o conteúdo do semestre · prova (versão única, questões do EE1 e do EE2) + espelho
+- [EE1 — 2026.2](exercicios-escolares/2026-2/EE1/) · prova (tipos A–D) + espelho
+- [EE2 — 2026.2](exercicios-escolares/2026-2/EE2/) · prova (tipos A–D) + espelho
+- [Segunda chamada — 2026.2](exercicios-escolares/2026-2/SegundaChamada/) · prova (versão única, questões do EE1 e do EE2) + espelho
 
 ### Materiais por semana
-| Semana | Tema central |
-|--------|-------------|
-| [Sem 1](semanas/sem01/) | Fundamentos de ES · Ecossistema · Workshop Ágil · 👤 Backlog |
-| [Sem 2](semanas/sem02/) | Processos ágeis · 👤 Fechamento de escopo · ✅ Sprint 0 |
-| [Sem 3](semanas/sem03/) | Requisitos · User Stories · Nivelamento JS · 👤 Stakeholder |
-| [Sem 4](semanas/sem04/) | Strateegia: escopo e backlog · 👤 Refinamento |
-| [Sem 5](semanas/sem05/) | 🏃 Sprint Week (evento) · Qualidade de Software |
-| [Sem 6](semanas/sem06/) | Design e Arquitetura (Parte 1): camadas, APIs, princípios |
-| [Sem 7](semanas/sem07/) | Arquitetura (Parte 2) · C4 · UML · ADR · 👤 ✅ Sprint 1 |
-| [Sem 8](semanas/sem09/) | Testes: pirâmide, cobertura, BDD · Lab Vitest (sem material próprio: ver Sem 9) |
-| [Sem 9](semanas/sem09/) | ✏️ **Prova 1** · Testes de aceitação (Playwright) · 👤 ✅ Sprint 2 |
-| [Sem 10](semanas/sem10/) | Refactoring · Manutenção · Dívida técnica |
-| [Sem 11](semanas/sem11/) | Qualidade arquitetural · Debugging · 👤 ✅ Sprint 3 |
-| [Sem 12](semanas/sem12/) | Code Review avançado · Documentação |
-| [Sem 13](semanas/sem14/) | Containerização (Docker) · Estabilização · 👤 ✅ Sprint 4 |
-| [Sem 14](semanas/sem13/) | Reflexão · ✏️ **Prova 2** · 👤 Entrega formal (feira) |
-| [Sem 15](semanas/sem15/) | 🎤 Apresentações acadêmicas · Segunda-chamada |
-| Sem 16 | ✏️ Prova Final *(sem material de aula)* |
+- 📅 [Calendário do semestre corrente](semestres/2026-2/) · semana, data e aula de cada encontro, com links para o material
+- 📚 [Aulas por área](aulas/) · conteúdo por ID, independente de semestre
 
-> As semanas das provas são as previstas. Elas podem mudar conforme o andamento do semestre, mas a Prova 1 cobre sempre as Semanas 1–7 e a Prova 2, todo o conteúdo do semestre. Ver [docs/avaliacao.md](docs/avaliacao.md#3-provas--40-2--20).
+> Escopo e data de cada prova estão no [plano semanal do semestre](semestres/2026-2/plano-semanal.md#provas). Estrutura e pesos: [docs/avaliacao.md](docs/avaliacao.md#3-provas--40-2--20).
 
 ---
 
@@ -244,6 +201,15 @@ cin0136-2026-1/
 - NYGARD, M. *Documenting Architecture Decisions.* 2011. — cognitect.com/blog/2011/11/15/documenting-architecture-decisions
 - *Architecture Decision Records* — adr.github.io
 - *Docker Documentation* — docs.docker.com
+
+---
+
+## Licença
+
+- **Conteúdo** (aulas, slides, documentos da disciplina, exercícios e provas publicadas): [CC BY-NC-SA 4.0](LICENSE). Pode ser usado e adaptado com atribuição, sem uso comercial, e as adaptações devem ser distribuídas sob a mesma licença.
+- **Código** das pastas prontas dos laboratórios (`aulas/<area>/ID-<nome>-lab/`) e trechos de código dentro dos `.md`: [MIT](LICENSE-CODE). Esses trechos podem ser copiados para o projeto da equipe sem as restrições da licença do conteúdo.
+
+Atribuição sugerida: "CIN0136 Desenvolvimento de Software, ASSERT Lab / CIn-UFPE — https://github.com/assertlab/deso", indicando o que foi modificado.
 
 ---
 

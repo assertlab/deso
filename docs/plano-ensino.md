@@ -2,18 +2,20 @@
 
 ## Bacharelado em Sistemas de Informação | Centro de Informática — UFPE
 
-**Período Letivo:** 2026.1 | **Semestre Ideal:** 2º  
+**Semestre Ideal:** 2º  
 **Carga Horária:** 120h (60h Teóricas + 60h Práticas)  
 **Créditos:** 6  
 **Pré-requisito:** Introdução à Programação  
 **Projeto de Extensão Vinculado:** Sim — curricularização da extensão conforme diretrizes MEC  
-**Horários:**
+**Encontros semanais:**
 
-| Dia | Horário | Duração | Natureza |
-|-----|---------|---------|----------|
-| Segunda-feira | 17:00–18:40 | 2h | Teórica — Conceitos, leituras, debates |
-| Terça-feira | 18:50–20:30 | 2h | Teórica — Aprofundamento, estudos de caso, questões estruturantes |
-| Quinta-feira | 17:00–20:30 | 4h | Prática — Consolidação, workshops, laboratórios, projeto com stakeholder |
+| Encontro | Duração | Natureza |
+|----------|---------|----------|
+| Aula teórica | 2h | Teórica — Conceitos, leituras, debates |
+| Aula teórica | 2h | Teórica — Aprofundamento, estudos de caso, questões estruturantes |
+| Laboratório | 4h | Prática — Consolidação, workshops, laboratórios, projeto com stakeholder |
+
+Dias, horários e salas de cada semestre: [`semestres/`](../semestres/2026-2/README.md).
 
 ---
 
@@ -35,7 +37,7 @@ Este plano de ensino foi construído a partir de quatro premissas fundamentais:
 
 A disciplina opera sobre três eixos metodológicos integrados:
 
-**Eixo 1 — Sala de Aula Invertida.** Antes de cada encontro teórico (segunda e terça), os alunos realizam leituras preparatórias a partir dos capítulos do livro-texto *Engenharia de Software em Dimensões* (Garcia, 2025). O tempo presencial é dedicado a debates estruturados, análise crítica, questões estruturantes e cenários de decisão — nunca a aulas meramente expositivas. O professor atua como facilitador e provocador.
+**Eixo 1 — Sala de Aula Invertida.** Antes de cada aula teórica, os alunos realizam leituras preparatórias a partir dos capítulos do livro-texto *Engenharia de Software em Dimensões* (Garcia, 2025). O tempo presencial é dedicado a debates estruturados, análise crítica, questões estruturantes e cenários de decisão — nunca a aulas meramente expositivas. O professor atua como facilitador e provocador.
 
 **Eixo 2 — Projeto Integrador com Stakeholder Real (Extensão).** As equipes trabalham em projetos reais demandados por parceiros externos, dentro do projeto de extensão vinculado à disciplina. Isso atende à curricularização da extensão conforme diretrizes do MEC e oferece aos alunos vivência profissional autêntica: comunicação com não-técnicos, negociação de escopo, entregas incrementais com feedback real.
 
@@ -45,13 +47,13 @@ A disciplina opera sobre três eixos metodológicos integrados:
 
 A estrutura semanal segue uma progressão deliberada que respeita os diferentes tempos de aprendizagem:
 
-| Tempo | Dia | Metáfora | Função Pedagógica |
+| Tempo | Encontro | Metáfora | Função Pedagógica |
 |-------|-----|----------|-------------------|
-| 1 — Exposição | Segunda (2h) | "Abrir a partitura" | Introduzir conceitos novos a partir de leituras prévias. O professor contextualiza, provoca e debate. Foco em *o quê* e *por quê*. |
-| 2 — Aprofundamento | Terça (2h) | "Estudar os compassos" | Aprofundar com estudos de caso, questões estruturantes do livro, cenários de decisão. Foco em *e se?* e *depende de quê?*. |
-| 3 — Consolidação e Projeto | Quinta (4h) | "Ensaiar a peça" | Prática guiada, workshops, laboratórios e **trabalho no projeto real com stakeholder**. Foco em *fazer*, *entregar* e *aprender fazendo*. |
+| 1 — Exposição | Aula teórica (2h) | "Abrir a partitura" | Introduzir conceitos novos a partir de leituras prévias. O professor contextualiza, provoca e debate. Foco em *o quê* e *por quê*. |
+| 2 — Aprofundamento | Aula teórica (2h) | "Estudar os compassos" | Aprofundar com estudos de caso, questões estruturantes do livro, cenários de decisão. Foco em *e se?* e *depende de quê?*. |
+| 3 — Consolidação e Projeto | Laboratório (4h) | "Ensaiar a peça" | Prática guiada, workshops, laboratórios e **trabalho no projeto real com stakeholder**. Foco em *fazer*, *entregar* e *aprender fazendo*. |
 
-Essa cadência garante que nenhum conceito seja cobrado na prática sem antes ter sido discutido e analisado criticamente. A quinta-feira é o "dia do projeto" desde a Semana 1 — o espaço onde a teoria ganha corpo, os erros são esperados e o aprendizado é consolidado pela experiência concreta.
+Essa cadência garante que nenhum conceito seja cobrado na prática sem antes ter sido discutido e analisado criticamente. O laboratório é o "dia do projeto" desde o início — o espaço onde a teoria ganha corpo, os erros são esperados e o aprendizado é consolidado pela experiência concreta.
 
 ### 1.4 Stack Tecnológica
 
@@ -67,7 +69,7 @@ A disciplina utiliza o ecossistema JavaScript, alinhado às oportunidades de mer
 | Linter/Formatter | ESLint + Prettier | Qualidade e consistência de código desde o dia 1 |
 | Banco de dados | SQLite | Banco local, zero-config, versionável junto ao repositório; elimina dependência de serviços gerenciados externos e mantém o foco no 2º período |
 | Deploy | Vercel (frontend) + Render ou Railway (backend) | Free tiers generosos; deploy simples |
-| Containerização | Docker (ou podman) + Docker Compose (ou podman-compose) | Paridade de ambiente; padrão de mercado; introduzido na Semana 14 |
+| Containerização | Docker (ou podman) + Docker Compose (ou podman-compose) | Paridade de ambiente; padrão de mercado; introduzido em [Do código ao container: introdução ao Docker (OPS-01)](../aulas/ops/OPS-01-docker.md) |
 
 **Nota sobre Next.js:** Embora seja uma ferramenta excelente e dominante no mercado, a mistura de server/client components e as convenções de roteamento de Next.js adicionam complexidade conceitual que compete com o foco da disciplina (engenharia de software, não domínio de framework). React via Vite mantém a separação frontend/backend explícita, reforçando os conceitos de modularização e arquitetura. Next.js é apresentado como "o que vocês encontrarão no mercado" — e poderá ser explorado na ESAIA.
 
@@ -78,7 +80,7 @@ A disciplina utiliza o ecossistema JavaScript, alinhado às oportunidades de mer
 | Componente | Peso | Descrição |
 |------------|------|-----------|
 | Projeto em Equipe | 60% | Sprint 0 review + 4 sprint reviews com stakeholder + entrega formal + apresentação acadêmica |
-| Provas (2 × 20%) | 40% | Duas provas escritas individuais (previstas para as Semanas 9 e 14; a semana pode mudar conforme o calendário, mas a Prova 1 cobre sempre as Semanas 1–7 e a Prova 2, todo o semestre) |
+| Provas (2 × 20%) | 40% | Duas provas escritas individuais. Escopo e data de cada prova estão no plano semanal do semestre |
 | Participação, Exercícios Individuais e Missões | +10% *(extra)* | Engajamento nos debates, 4 exercícios individuais (EI1–EI4) e missões opcionais ao longo do semestre |
 
 > A nota base é formada pelo Projeto (60%) e pelas Provas (40%). O componente extra é adicional podendo ser apicado ou não, a critérios dos professores. Detalhamento completo em `docs/avaliacao.md`.
@@ -89,63 +91,31 @@ A disciplina utiliza o ecossistema JavaScript, alinhado às oportunidades de mer
 
 O semestre é organizado em torno do ciclo de vida do projeto real, com a teoria servindo ao projeto:
 
-```
-┌─────────────────────────────────────────────────────────────────────────┐
-│                   SPRINT 0 — Descoberta e Preparação                    │
-│                         Semanas 1–4 (4 semanas)                         │
-│                                                                         │
-│  Sem 1: Acolhimento + Fundamentos de ES + Backlog com stakeholder       │
-│  Sem 2: Processos ágeis + Validação do protótipo + Fechamento de escopo │
-│  Sem 3: Requisitos + User Stories + Nivelamento JS + 1º contato         │
-│  Sem 4: Strateegia (escopo e backlog) + Refinamento com stakeholder     │
-│                                                                         │
-│  → Entrega: Protótipo hi-fi validado + Backlog priorizado + Escopo      │
-├─────────────────────────────────────────────────────────────────────────┤
-│                   SPRINTS 1–4 — Construção Incremental                  │
-│                       Semanas 5–13 (~2 sem/sprint)                      │
-│                                                                         │
-│  Semana CBSOFT (Sem 5): Desenvolvimento autônomo — primeiras features   │
-│  Sprint 1 (Sem 5–7):  Qualidade + Arquitetura/C4 + Sprint 1 Review      │
-│  Sprint 2 (Sem 8–9):  Testes (Vitest/Playwright) + Features core        │
-│  Sprint 3 (Sem 10–11): Refactoring + Manutenção + Features complementar │
-│  Sprint 4 (Sem 12–13): Code Review + Docker + Estabilização             │
-│                                                                         │
-│  → Cada sprint: Review com stakeholder na quinta da semana de fecho     │
-├─────────────────────────────────────────────────────────────────────────┤
-│                    ENCERRAMENTO — Entrega e Reflexão                    │
-│                        Semanas 14–16 (3 semanas)                        │
-│                                                                         │
-│  Sem 14: Reflexão + Prova 2 + Entrega formal ao stakeholder (feira)     │
-│  Sem 15: Estabilização + Apresentações Acadêmicas + Segunda-chamada     │
-│  Sem 16: Apresentações + Prova Final                                    │
-│                                                                         │
-│  → Entrega: Produto funcional + Feedback + Reflexão individual          │
-└─────────────────────────────────────────────────────────────────────────┘
-```
+As fases do projeto estão na §2.1. A distribuição por semana de cada semestre fica em `semestres/<semestre>/` (semestre corrente: [plano semanal](../semestres/2026-2/plano-semanal.md)).
 
 ### 2.1 Mapeamento das Fases do Projeto
 
-| Fase do Projeto | Foco | Semanas | Artefato de Saída |
-|-----------------|------|---------|-------------------|
-| **Sprint 0** — Descoberta e Preparação | Entender o problema, elicitar requisitos, prototipar e fechar escopo | 1–4 | Protótipo hi-fi validado + Backlog priorizado + Escopo fechado com stakeholder |
-| **Sprint Week (CBSOFT)** — Ponte | Primeiras features de forma autônoma; gerar dores de código que motivam Arquitetura | 5 | Mínimo 2 features funcionando + registro de decisões técnicas |
-| **Sprints 1–4** — Construção Incremental | Arquitetura, testes, refactoring, code review e estabilização | 6–13 | MVP funcional, testado e documentado |
-| **Encerramento** — Entrega e Reflexão | Entrega formal, apresentações e reflexão | 14–16 | Produto entregue ao stakeholder + Feedback formal + Documento de Reflexão individual |
+| Fase do Projeto | Foco | Artefato de Saída |
+|-----------------|------|-------------------|
+| **Sprint 0** — Descoberta e Preparação | Entender o problema, elicitar requisitos, prototipar e fechar escopo | Protótipo hi-fi validado + Backlog priorizado + Escopo fechado com stakeholder |
+| **Sprint de desenvolvimento autônomo** — Ponte | Primeiras features de forma autônoma; gerar dores de código que motivam Arquitetura | Mínimo 2 features funcionando + registro de decisões técnicas |
+| **Sprints 1–4** — Construção Incremental | Arquitetura, testes, refactoring, code review e estabilização | MVP funcional, testado e documentado |
+| **Encerramento** — Entrega e Reflexão | Entrega formal, apresentações e reflexão | Produto entregue ao stakeholder + Feedback formal + Documento de Reflexão individual |
 
-### 2.2 Correspondência Ementa → Livro-Texto → Semanas
+### 2.2 Correspondência Ementa → Livro-Texto → Aulas
 
-| Conteúdo Programático (Ementa) | Capítulo(s) do Livro | Semana(s) |
+| Conteúdo Programático (Ementa) | Capítulo(s) do Livro | Aulas |
 |-------------------------------|---------------------|-----------|
-| Introdução ao gerenciamento de projetos e à Engenharia de Software | Cap. 1 — Fundamentos de ES | 1 |
-| Metodologias ágeis de desenvolvimento | **Cap. 4 — Processos de Software** | 2 |
-| Engenharia de Requisitos ágil (requisitos, user stories, Gherkin) | **Cap. 6 e Cap. 7 — Requisitos e User Stories** | **3–4** |
-| Qualidade de software (atributos, medição) | **Cap. 8 — Qualidade de Software** | **5** |
-| Design, arquitetura de software e modularização | **Cap. 14 — Arquitetura, C4 Model, qualidade arquitetural** | **6–7, 11** |
-| **Modelagem com UML (Classe, ER, Sequência) e documentação de decisões (ADR)** | **Cap. 14 (C4 e complementos)** | **7** |
-| Controle de versão, PRs e Code Review | **Cap. 3 — Versionamento, Git, PRs, Code Review** | **1, 12** |
-| Testes de software (unitário, integração, aceitação, BDD) | **Cap. 9 — Testes** | **8–9** |
-| Refactoring, manutenção e dívida técnica | **Cap. 19 — Manutenção, refactoring, dívida técnica** | **10, 12** |
-| Containerização e deploy | Documentação oficial do Docker e Docker Compose | **13** |
+| Introdução ao gerenciamento de projetos e à Engenharia de Software | Cap. 1 — Fundamentos de ES | [FUN-01](../aulas/fun/FUN-01-mundo-alem-do-codigo.md), [FUN-02](../aulas/fun/FUN-02-ecossistema-desenvolvimento-software.md) |
+| Metodologias ágeis de desenvolvimento | **Cap. 4 — Processos de Software** | [PRO-01](../aulas/pro/PRO-01-modelos-de-processo.md), [PRO-02](../aulas/pro/PRO-02-scrum-kanban-escolha-processo.md) |
+| Engenharia de Requisitos ágil (requisitos, user stories, Gherkin) | **Cap. 6 e Cap. 7 — Requisitos e User Stories** | [REQ-01](../aulas/req/REQ-01-requisitos-e-elicitacao.md), [REQ-02](../aulas/req/REQ-02-user-stories-backlog-priorizacao.md), [REQ-03](../aulas/req/REQ-03-escopo-produto-assistido-ia.md), [REQ-04](../aulas/req/REQ-04-requisitos-assistidos-ia.md) |
+| Qualidade de software (atributos, medição) | **Cap. 8 — Qualidade de Software** | [QUA-01](../aulas/qua/QUA-01-o-que-e-qualidade.md), [QUA-02](../aulas/qua/QUA-02-medicao-cultura-qualidade.md) |
+| Design, arquitetura de software e modularização | **Cap. 14 — Arquitetura, C4 Model, qualidade arquitetural** | [ARQ-01](../aulas/arq/ARQ-01-introducao-arquitetura-web.md), [ARQ-02](../aulas/arq/ARQ-02-apis-principios-design.md), [ARQ-03](../aulas/arq/ARQ-03-estilos-arquiteturais.md), [ARQ-04](../aulas/arq/ARQ-04-c4-uml-documentacao-arquitetura.md), [ARQ-05](../aulas/arq/ARQ-05-impacto-design-na-qualidade.md) |
+| **Modelagem com UML (Classe, ER, Sequência) e documentação de decisões (ADR)** | **Cap. 14 (C4 e complementos)** | [ARQ-04](../aulas/arq/ARQ-04-c4-uml-documentacao-arquitetura.md) |
+| Controle de versão, PRs e Code Review | **Cap. 3 — Versionamento, Git, PRs, Code Review** | [PRA-01](../aulas/pra/PRA-01-fundamentos-git.md), [PRA-02](../aulas/pra/PRA-02-code-review.md) |
+| Testes de software (unitário, integração, aceitação, BDD) | **Cap. 9 — Testes** | [TES-01](../aulas/tes/TES-01-fundamentos-de-teste.md), [TES-02](../aulas/tes/TES-02-aceitacao-bdd-gherkin.md) |
+| Refactoring, manutenção e dívida técnica | **Cap. 19 — Manutenção, refactoring, dívida técnica** | [MAN-01](../aulas/man/MAN-01-refactoring.md), [MAN-02](../aulas/man/MAN-02-manutencao-divida-tecnica.md), [PRA-03](../aulas/pra/PRA-03-documentacao-entrega.md) |
+| Containerização e deploy | Documentação oficial do Docker e Docker Compose | [OPS-01](../aulas/ops/OPS-01-docker.md), [OPS-02](../aulas/ops/OPS-02-docker-compose.md) |
 
 ### 2.3 Mapa de Leitura por Livro-Texto
 
@@ -153,95 +123,42 @@ Enquanto a §2.2 mostra onde cada item da ementa é tratado, esta seção oferec
 
 **Garcia — *Engenharia de Software em Dimensões* (2025):**
 
-| Capítulo | Tema | Semanas |
+| Capítulo | Tema | Aulas |
 |---------|------|---------|
-| Cap. 1 (1.1–1.7) | Fundamentos de ES, ecossistema, carreiras | 1 |
-| Cap. 4 (4.1–4.5) | Processos de software, modelos, Scrum, Kanban | 2 |
-| Cap. 6 (6.1–6.2) | Requisitos funcionais e não funcionais, elicitação | 3–4 |
-| Cap. 7 (7.1.2–7.2.4) | User Stories, backlog, MoSCoW, WSJF | 3–4 |
-| Cap. 8 (8.1–8.3) | Qualidade de software, critérios, medição | 5 |
-| Cap. 14 (14.1–14.8) | Arquitetura, C4 Model, UML, ADR, qualidade arquitetural | 6–7, 11 |
-| Cap. 9 (9.1–9.4) | Testes: tipos, pirâmide, cobertura, aceitação | 8–9 |
-| Cap. 3 (3.1–3.7) | Versionamento, Git, PRs, Code Review, licenças | 12 |
-| Cap. 19 (19.1–19.4) | Manutenção, refactoring, dívida técnica, documentação | 10, 12 |
+| Cap. 1 (1.1–1.7) | Fundamentos de ES, ecossistema, carreiras | [FUN-01](../aulas/fun/FUN-01-mundo-alem-do-codigo.md), [FUN-02](../aulas/fun/FUN-02-ecossistema-desenvolvimento-software.md) |
+| Cap. 4 (4.1–4.5) | Processos de software, modelos, Scrum, Kanban | [PRO-01](../aulas/pro/PRO-01-modelos-de-processo.md), [PRO-02](../aulas/pro/PRO-02-scrum-kanban-escolha-processo.md) |
+| Cap. 6 (6.1–6.2) | Requisitos funcionais e não funcionais, elicitação | [REQ-01](../aulas/req/REQ-01-requisitos-e-elicitacao.md), [REQ-03](../aulas/req/REQ-03-escopo-produto-assistido-ia.md) |
+| Cap. 7 (7.1.2–7.2.4) | User Stories, backlog, MoSCoW, WSJF | [REQ-02](../aulas/req/REQ-02-user-stories-backlog-priorizacao.md), [REQ-04](../aulas/req/REQ-04-requisitos-assistidos-ia.md) |
+| Cap. 8 (8.1–8.3) | Qualidade de software, critérios, medição | [QUA-01](../aulas/qua/QUA-01-o-que-e-qualidade.md), [QUA-02](../aulas/qua/QUA-02-medicao-cultura-qualidade.md) |
+| Cap. 14 (14.1–14.8) | Arquitetura, C4 Model, UML, ADR, qualidade arquitetural | [ARQ-01](../aulas/arq/ARQ-01-introducao-arquitetura-web.md), [ARQ-02](../aulas/arq/ARQ-02-apis-principios-design.md), [ARQ-03](../aulas/arq/ARQ-03-estilos-arquiteturais.md), [ARQ-04](../aulas/arq/ARQ-04-c4-uml-documentacao-arquitetura.md), [ARQ-05](../aulas/arq/ARQ-05-impacto-design-na-qualidade.md) |
+| Cap. 9 (9.1–9.4) | Testes: tipos, pirâmide, cobertura, aceitação | [TES-01](../aulas/tes/TES-01-fundamentos-de-teste.md), [TES-02](../aulas/tes/TES-02-aceitacao-bdd-gherkin.md) |
+| Cap. 3 (3.1–3.7) | Versionamento, Git, PRs, Code Review, licenças | [PRA-01](../aulas/pra/PRA-01-fundamentos-git.md), [PRA-02](../aulas/pra/PRA-02-code-review.md) |
+| Cap. 19 (19.1–19.4) | Manutenção, refactoring, dívida técnica, documentação | [MAN-01](../aulas/man/MAN-01-refactoring.md), [MAN-02](../aulas/man/MAN-02-manutencao-divida-tecnica.md), [PRA-03](../aulas/pra/PRA-03-documentacao-entrega.md) |
 
 **Valente — *Engenharia de Software Moderna* (2022):**
 
-| Capítulo | Tema | Semanas |
+| Capítulo | Tema | Aulas |
 |---------|------|---------|
-| Cap. 1 — Introdução | Contexto histórico, panorama da ES | 1 |
-| Cap. 2 — Processos | Manifesto Ágil, Scrum, Kanban | 2 |
-| Cap. 3 — Requisitos | Histórias de Usuário, MVP, priorização | 3–4 |
-| Cap. 8 — Testes | Unidade, integração, sistema, cobertura, TDD | 5, 8–9 |
-| Cap. 5 — Princípios de Projeto | Coesão, acoplamento, SOLID | 6–7, 11 |
-| Cap. 7 — Arquitetura | Camadas, MVC, microsserviços, trade-offs | 6–7 |
-| Cap. 9 — Refactoring | Catálogo, code smells, prática | 10, 12 |
-| Cap. 10 — DevOps | Controle de versões, integração contínua, deploy | 12 |
+| Cap. 1 — Introdução | Contexto histórico, panorama da ES | [FUN-01](../aulas/fun/FUN-01-mundo-alem-do-codigo.md), [FUN-02](../aulas/fun/FUN-02-ecossistema-desenvolvimento-software.md) |
+| Cap. 2 — Processos | Manifesto Ágil, Scrum, Kanban | [PRO-01](../aulas/pro/PRO-01-modelos-de-processo.md), [PRO-02](../aulas/pro/PRO-02-scrum-kanban-escolha-processo.md) |
+| Cap. 3 — Requisitos | Histórias de Usuário, MVP, priorização | [REQ-01](../aulas/req/REQ-01-requisitos-e-elicitacao.md), [REQ-02](../aulas/req/REQ-02-user-stories-backlog-priorizacao.md), [REQ-03](../aulas/req/REQ-03-escopo-produto-assistido-ia.md), [REQ-04](../aulas/req/REQ-04-requisitos-assistidos-ia.md) |
+| Cap. 8 — Testes | Unidade, integração, sistema, cobertura, TDD | [QUA-01](../aulas/qua/QUA-01-o-que-e-qualidade.md), [QUA-02](../aulas/qua/QUA-02-medicao-cultura-qualidade.md), [TES-01](../aulas/tes/TES-01-fundamentos-de-teste.md), [TES-02](../aulas/tes/TES-02-aceitacao-bdd-gherkin.md) |
+| Cap. 5 — Princípios de Projeto | Coesão, acoplamento, SOLID | [ARQ-02](../aulas/arq/ARQ-02-apis-principios-design.md), [ARQ-04](../aulas/arq/ARQ-04-c4-uml-documentacao-arquitetura.md), [ARQ-05](../aulas/arq/ARQ-05-impacto-design-na-qualidade.md) |
+| Cap. 7 — Arquitetura | Camadas, MVC, microsserviços, trade-offs | [ARQ-01](../aulas/arq/ARQ-01-introducao-arquitetura-web.md), [ARQ-03](../aulas/arq/ARQ-03-estilos-arquiteturais.md) |
+| Cap. 9 — Refactoring | Catálogo, code smells, prática | [MAN-01](../aulas/man/MAN-01-refactoring.md), [PRA-02](../aulas/pra/PRA-02-code-review.md) |
+| Cap. 10 — DevOps | Controle de versões, integração contínua, deploy | [PRA-01](../aulas/pra/PRA-01-fundamentos-git.md), [PRA-02](../aulas/pra/PRA-02-code-review.md) |
 
-> **Containerização (Semana 13):** Docker e Docker Compose não são cobertos por nenhum dos livros-texto. A referência primária é a documentação oficial ([docs.docker.com](https://docs.docker.com)). Ver também §7.4.
-
----
-
-## 3. CRONOGRAMA DETALHADO — VISÃO GERAL
-
-> **Fonte de verdade operacional:** o cronograma detalhado aula a aula (datas, salas, leituras por seção, blocos de laboratório e entregáveis) é mantido na **planilha de plano de aulas** do semestre vigente, versionada no repositório da disciplina. Esta seção apresenta apenas a estrutura macro e a lógica das fases; para o detalhe de cada encontro, consulte a planilha.
-
-O semestre é organizado em **quatro fases**, conduzidas como ciclos ágeis baseados em sprints:
-
-**Sprint 0 — Descoberta e Preparação (Semanas 1–4).** Acolhimento, formação de equipes, primeiro contato com o stakeholder, elicitação de requisitos, escrita de user stories com critérios de aceitação em Gherkin, prototipagem e fechamento de escopo. Os fundamentos de ES, processos ágeis e requisitos são introduzidos a serviço do projeto. Encerra com escopo validado e backlog priorizado.
-
-**Sprint Week (Semana 5) — Ponte.** Semana de desenvolvimento autônomo, coincidente com o feriado de 7/9 e o CBSOFT. As equipes implementam as primeiras features guiadas pelos critérios Gherkin, sem aula presencial. O propósito é deliberado: gerar as primeiras dores de organização de código que motivarão o conteúdo de arquitetura da fase seguinte. A teoria de Qualidade de Software é vista nesta semana e alimenta reflexivamente o Sprint 1.
-
-**Sprints 1–4 — Construção Incremental (Semanas 6–13).** Construção do MVP em ciclos de ~2 semanas, cada um encerrado por uma *review* com o stakeholder. A teoria de cada quinzena é calibrada para o que a equipe precisa naquele momento: arquitetura e C4 (Sprint 1), testes (Sprint 2), refactoring e manutenção (Sprint 3), code review e containerização (Sprint 4).
-
-**Encerramento — Entrega e Reflexão (Semanas 14–16).** Entrega formal do produto ao stakeholder em formato feira, apresentações acadêmicas, provas e reflexão individual sobre a jornada.
-
-### 3.1 Estrutura Semana a Semana
-
-| Semana | Tema Central | Fase | Entregável-Chave |
-|--------|--------------|------|------------------|
-| 1 | Fundamentos de ES + Backlog com stakeholder | Sprint 0 | Kanban + backlog inicial + EI1 (Portfólio Git) |
-| 2 | Processos ágeis + Fechamento de escopo | Sprint 0 | Backlog MoSCoW + protótipo validado + escopo aprovado · ✅ Review Sprint 0 |
-| 3 | Requisitos + User Stories + Nivelamento JS | Sprint 0 | Ambiente JS + 1º contato com stakeholder + EI2 (Requisitos) |
-| 4 | Strateegia: escopo e backlog do produto | Sprint 0 | Backlog refinado com feedback do stakeholder |
-| 5 | Sprint Week (CBSOFT) + Qualidade de Software | Ponte | Mínimo 2 features + registro de decisões técnicas |
-| 6 | Design e Arquitetura (Parte 1): camadas, APIs, princípios | Sprint 1 | Arquitetura mapeada + features em progresso |
-| 7 | Arquitetura (Parte 2): estilos, C4, UML e ADR | Sprint 1 | Diagramas C4 + ADRs no repositório · ✅ Review Sprint 1 |
-| 8 | Testes: pirâmide, cobertura, BDD + Lab Vitest | Sprint 2 | Vitest configurado + mínimo 10 testes |
-| 9 | Prova 1 + Testes de aceitação (Playwright) | Sprint 2 | Testes e2e + EI3 (Testes em JS) · ✅ Review Sprint 2 |
-| 10 | Refactoring + Manutenção e dívida técnica | Sprint 3 | Refatorações aplicadas com testes verdes |
-| 11 | Qualidade arquitetural + Debugging | Sprint 3 | Features complementares · ✅ Review Sprint 3 |
-| 12 | Code Review avançado + Documentação | Sprint 4 | Code review cruzado + documentação atualizada |
-| 13 | Containerização (Docker/Compose) + Estabilização | Sprint 4 | MVP estabilizado + EI4 (Reflexão) · ✅ Review Sprint 4 |
-| 14 | Reflexão + Prova 2 + Entrega formal (feira) | Encerramento | Produto entregue + feedback do stakeholder |
-| 15 | Estabilização + Apresentações Acadêmicas | Encerramento | Apresentação formal + peer evaluation |
-| 16 | Apresentações + Prova Final | Encerramento | — |
-
-> **Feriados de segunda-feira em 2026.2:** 07/09 (Independência), 12/10 (N. Sra. Aparecida) e 02/11 (Finados). Os ajustes de calendário decorrentes estão refletidos na planilha de plano de aulas.
+> **Containerização (OPS-01 e OPS-02):** Docker e Docker Compose não são cobertos por nenhum dos livros-texto. A referência primária é a documentação oficial ([docs.docker.com](https://docs.docker.com)). Ver também §7.4.
 
 ---
+
+## 3. CRONOGRAMA
+
+O cronograma de cada semestre (semana a semana, datas, salas e entregáveis) fica em `semestres/<semestre>/`. Para o semestre corrente: [plano semanal](../semestres/2026-2/plano-semanal.md) e [calendário com as aulas por ID](../semestres/2026-2/README.md). A fonte operacional é a planilha de plano de aulas do semestre.
 
 ## 4. VISÃO CONSOLIDADA DO CRONOGRAMA
 
-| Sem | Fase | Segunda (2h) | Terça (2h) | Quinta (4h) | Marco |
-|-----|------|-------------|-----------|-------------|-------|
-| 1 | Sprint 0 | Abertura: mundo além do código | Ecossistema + Intro Sinfonia | Workshop Ágil + 👤 Backlog com stakeholder | — |
-| 2 | Sprint 0 | Modelos de processo | Metodologias ágeis | Consolidação ágil + Refinamento do backlog | — |
-| 3 | Sprint 0 | Requisitos e elicitação | User Stories e priorização | 👤 Validação protótipo + Fechamento escopo | **✅ R-S0** / **EI2** |
-| 4 | Sprint 0 | Princípios de design | C4 Model | Workshop de Arquitetura | — |
-| 5 | Sprint 0 | Fundamentos de Git | Branches e estratégias | Lab Git + Setup repositório do projeto real | **EI1** |
-| 6 | Sprint 0 | PR e Code Review | Licenças e ética | Lab Code Review + 👤 Prototipagem com stakeholder | — |
-| 7 | Sprint 1 | Qualidade de software | Medição de qualidade | Início do desenvolvimento Sprint 1 | — |
-| 8 | Sprint 1 | Tipos de teste e pirâmide | Cobertura e estratégias | Desenvolvimento + 👤 Sprint 1 Review | **✅ R-S1** |
-| 9 | Sprint 2 | Testes de aceitação | Ética, sociedade e cultura digital | Lab Testes (Vitest) + Desenvolvimento Sprint 2 | — |
-| 10 | Sprint 2 | Refactoring | Manutenção e dívida técnica | Desenvolvimento + 👤 Sprint 2 Review | **✅ R-S2** / **EI3** |
-| 11 | Sprint 3 | Impacto do design na qualidade | Debugging e robustez | Lab Refactoring + Desenvolvimento Sprint 3 | — |
-| 12 | Sprint 3 | Code Review revisitado | Documentação e entrega | 👤 Sprint 3 Review + Retrospectiva | **✅ R-S3** |
-| 13 | Sprint 4 | Reflexão: da ideia ao produto | Preparação apresentações | Code Review cruzado + Estabilização final | **EI4** |
-| 14 | Encerramento | O que você entregou? (reflexão) | Como você conta essa história? (roteiro) | 👤 Entrega formal ao stakeholder — formato feira | **✅ Enc. Extensão** |
-| 15 | Encerramento | 🎤 Apresentações — Bloco 1 | 🎤 Apresentações — Bloco 2 | Retrospectiva final + Encerramento | **✅ Final** |
-
-> Legenda: **👤** = interação com stakeholder | **✅ R-Sn** = Review do Sprint n | **EI** = Exercício Individual | **🎤** = Apresentação
+Ver §3.
 
 ---
 
@@ -249,17 +166,17 @@ O semestre é organizado em **quatro fases**, conduzidas como ciclos ágeis base
 
  stakeholder participa de **momentos formais** distribuídos ao longo de todo o projeto, garantindo que ele nunca se distancie das necessidades reais:
 
-| Momento | Fase | Referência aproximada | Propósito |
-|---------|------|----------------------|-----------|
-| Construção do backlog | Sprint 0 | ~ Semana 1 | Entender contexto e problema; priorizar funcionalidades juntos |
-| Fechamento de escopo | Sprint 0 | ~ Semana 2 | Validar protótipo hi-fi e aprovar o MVP · ✅ Review Sprint 0 |
-| Primeiro contato estruturado | Sprint 0 | ~ Semana 3 | Aprofundar entendimento das necessidades com roteiro guiado |
-| Refinamento do backlog (Strateegia) | Sprint 0 | ~ Semana 4 | Apresentar visão de escopo e user stories; coletar feedback estruturado |
-| Sprint 1 Review | Sprint 1 | ~ Semana 7 | Validar primeiras funcionalidades sobre a arquitetura definida |
-| Sprint 2 Review | Sprint 2 | ~ Semana 9 | Validar features core do MVP |
-| Sprint 3 Review | Sprint 3 | ~ Semana 11 | Validar qualidade e ajustes |
-| Sprint 4 Review | Sprint 4 | ~ Semana 13 | Validar estabilização do MVP |
-| Entrega formal (feira) | Encerramento | ~ Semana 14 | Entrega do produto + feedback estruturado do demandante |
+| Momento | Fase | Propósito |
+|---------|------|-----------|
+| Construção do backlog | Sprint 0 | Entender contexto e problema; priorizar funcionalidades juntos |
+| Fechamento de escopo | Sprint 0 | Validar protótipo hi-fi e aprovar o MVP · ✅ Review Sprint 0 |
+| Primeiro contato estruturado | Sprint 0 | Aprofundar entendimento das necessidades com roteiro guiado |
+| Refinamento do backlog (Strateegia) | Sprint 0 | Apresentar visão de escopo e user stories; coletar feedback estruturado |
+| Sprint 1 Review | Sprint 1 | Validar primeiras funcionalidades sobre a arquitetura definida |
+| Sprint 2 Review | Sprint 2 | Validar features core do MVP |
+| Sprint 3 Review | Sprint 3 | Validar qualidade e ajustes |
+| Sprint 4 Review | Sprint 4 | Validar estabilização do MVP |
+| Entrega formal (feira) | Encerramento | Entrega do produto + feedback estruturado do demandante |
 
 ---
 
@@ -326,7 +243,7 @@ O semestre é organizado em **quatro fases**, conduzidas como ciclos ágeis base
 
 **Política de uso de IA:** Os alunos podem usar ferramentas de IA como auxiliares de aprendizagem (tirar dúvidas, entender conceitos, explorar alternativas de código), mas **todo código entregue deve ser compreendido, explicado e testado pelo aluno**. O uso de IA sem compreensão do output será tratado como equivalente a plágio. Os alunos devem documentar quando e como usaram IA nos seus commits e PRs.
 
-**Conexão com o futuro:** Em momentos estratégicos (Semanas 1, 6, 9, 14), o professor contextualiza como as práticas aprendidas serão transformadas pela IA nos semestres seguintes, criando um arco narrativo que culmina na disciplina ESAIA (IF1015) no 6º período. A mensagem central é: "Os fundamentos que vocês estão construindo aqui — Git, testes, arquitetura, requisitos, qualidade — não serão substituídos pela IA; serão amplificados por ela."
+**Conexão com o futuro:** Em momentos estratégicos (abertura da disciplina, início dos sprints de construção, testes e encerramento), o professor contextualiza como as práticas aprendidas serão transformadas pela IA nos semestres seguintes, criando um arco narrativo que culmina na disciplina ESAIA (IF1015) no 6º período. A mensagem central é: "Os fundamentos que vocês estão construindo aqui — Git, testes, arquitetura, requisitos, qualidade — não serão substituídos pela IA; serão amplificados por ela."
 
 ---
 
