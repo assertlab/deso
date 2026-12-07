@@ -204,5 +204,14 @@ Para seguir o semestre, comece por [`semestres/2026-2/`](semestres/2026-2/). Par
 
 ---
 
+## Licença
+
+- **Conteúdo** (aulas, slides, documentos da disciplina, exercícios e provas publicadas): [CC BY-NC-SA 4.0](LICENSE). Pode ser usado e adaptado com atribuição, sem uso comercial, e as adaptações devem ser distribuídas sob a mesma licença.
+- **Código** das pastas prontas dos laboratórios (`aulas/<area>/ID-<nome>-lab/`) e trechos de código dentro dos `.md`: [MIT](LICENSE-CODE). Esses trechos podem ser copiados para o projeto da equipe sem as restrições da licença do conteúdo.
+
+Atribuição sugerida: "CIN0136 Desenvolvimento de Software, ASSERT Lab / CIn-UFPE — https://github.com/assertlab/deso", indicando o que foi modificado.
+
+---
+
 *CIN0136 — Desenvolvimento de Software · CIn-UFPE*
 *Última atualização: 10/08/2026*
