@@ -171,7 +171,7 @@ Ver §3.
 | Construção do backlog | Sprint 0 | Entender contexto e problema; priorizar funcionalidades juntos |
 | Fechamento de escopo | Sprint 0 | Validar protótipo hi-fi e aprovar o MVP · ✅ Review Sprint 0 |
 | Primeiro contato estruturado | Sprint 0 | Aprofundar entendimento das necessidades com roteiro guiado |
-| Refinamento do backlog (Strateegia) | Sprint 0 | Apresentar visão de escopo e user stories; coletar feedback estruturado |
+| Refinamento do backlog (no quadro da equipe, ou no Strateegia, se a turma usar) | Sprint 0 | Apresentar visão de escopo e user stories; coletar feedback estruturado |
 | Sprint 1 Review | Sprint 1 | Validar primeiras funcionalidades sobre a arquitetura definida |
 | Sprint 2 Review | Sprint 2 | Validar features core do MVP |
 | Sprint 3 Review | Sprint 3 | Validar qualidade e ajustes |
